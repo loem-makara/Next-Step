@@ -1205,3 +1205,7 @@ body:has(.login-container) {
         font-size: 22px;
     }
 }
+
+.form-select{
+    width: 20% !important ;
+}

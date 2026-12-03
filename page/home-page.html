@@ -23,10 +23,10 @@
 </head>
 <style>
     .nav-link.active {
-    color: blue;
-    font-weight: bold;
-    border-bottom: 2px solid blue;
-}
+        color: blue;
+        font-weight: bold;
+        border-bottom: 2px solid blue;
+    }
 </style>
 
 <body>
@@ -250,6 +250,7 @@
                                     <img src="../asset/css/photo/profile.png" alt="" class="rounded-circle"
                                         style="width: 40px;height: 40px;object-fit: cover;">
                                 </div>
+                                <a href="../admin/login-to-admin.html" class="btn btn-primary disabled" >Admin</a>
 
                                 <!-- After Login -->
                                 <div id="userMenu" class="d-none align-items-center gap-3">
@@ -567,40 +568,12 @@
                         <h4>
                             <i class="bi bi-star-fill "></i>សាកលវិទ្យាល័យពេញនិយម
                         </h4>
-                        <!-- <div class="d-flex ">
-                         <p class="mx-2"><a href="#" class="btn btn-secondary opacity-25">រដ្ឋ</a></p>
-                        <P ><a href="#" class="btn btn-secondary opacity-25">ឯកជន</a></P>
-                    </div> -->
-                        <!-- Scholarship Dropdown -->
-                        <li class="nav-item dropdown">
-                            <a class="nav-link dropdown-toggle" href="scholoship.html" role="button"
-                                data-bs-toggle="dropdown" aria-expanded="false">
-                                <i class="bi bi-mortarboard"></i>
-                                សាកលវិទ្យាល័យទាំងអស់
-                            </a>
-
-                            <ul class="dropdown-menu">
-                                <li>
-                                    <a class="dropdown-item border-bottom border-secondary-subtle" href="#"
-                                        id="publicUniversity">
-                                        រដ្ឋ
-                                    </a>
-                                </li>
-
-                                <li>
-                                    <a class="dropdown-item border-bottom border-secondary-subtle" href="#"
-                                        id="privateUniversity">
-                                        ឯកជន
-                                    </a>
-                                </li>
-
-                                <li>
-                                    <a class="dropdown-item" href="#" id="allUniversity">
-                                        សាកលវិទ្យាល័យទាំងអស់
-                                    </a>
-                                </li>
-                            </ul>
-                        </li>
+                        <select class="form-select" aria-label="Default select example" id="schoolFilter">
+                           <option value="all" selected>សាកលវិទ្យាល័យទាំងអស់</option>
+                            <option value="public">សាកលវិទ្យាល័យរដ្ឋ</option>
+                            <option value="private"> សាកលវិទ្យាល័យឯកជន</option>
+                            
+                        </select>
                     </div>
 
                     <!-- Card 1: RUPP -->
@@ -631,7 +604,7 @@
                     </div>
 
                     <!-- Card 2: ITC -->
-                    <div data-aos="fade-up" data-aos-duration="700" class="col-12 col-md-6 col-lg-3">
+                    <div data-aos="fade-up" data-aos-duration="550" class="col-12 col-md-6 col-lg-3">
                         <div class="card" data-type="public">
 
                             <img src="../asset/css/photo/ITC.jpg" alt="វិទ្យាស្ថានបច្ចេកវិទ្យាកម្ពុជា"
@@ -655,7 +628,7 @@
                         </div>
 
                     </div>
-                    <div data-aos="fade-up" data-aos-duration="900" class="col-12 col-md-6 col-lg-3">
+                    <div data-aos="fade-up" data-aos-duration="600" class="col-12 col-md-6 col-lg-3">
                         <div class="card" data-type="public">
 
                             <img src="../asset/css/photo/UHS.jpg" alt="វិទ្យាស្ថានបច្ចេកវិទ្យាកម្ពុជា"
@@ -679,7 +652,7 @@
                         </div>
 
                     </div>
-                    <div data-aos="fade-up" data-aos-duration="1100" class="col-12 col-md-6 col-lg-3">
+                    <div data-aos="fade-up" data-aos-duration="650" class="col-12 col-md-6 col-lg-3">
                         <div class="card" data-type="public">
 
                             <img src="../asset/css/photo/Rule.jpg" alt="វិទ្យាស្ថានបច្ចេកវិទ្យាកម្ពុជា"
@@ -703,7 +676,7 @@
                         </div>
 
                     </div>
-                    <div data-aos="fade-up" data-aos-duration="500" class="col-12 col-md-6 col-lg-3">
+                    <div data-aos="fade-up" data-aos-duration="700" class="col-12 col-md-6 col-lg-3">
                         <div class="card" data-type="public">
 
                             <img src="https://www.aub.edu.kh/tc/assets/image/banner-A-1.jpg"
@@ -728,7 +701,7 @@
 
                         </div>
                     </div>
-                    <div data-aos="fade-up" data-aos-duration="700" class="col-12 col-md-6 col-lg-3">
+                    <div data-aos="fade-up" data-aos-duration="750" class="col-12 col-md-6 col-lg-3">
                         <div class="card" data-type="private">
 
                             <img src="../asset/css/photo/Num.jpg" alt="សាកលវិទ្យាល័យភូមិន្ទភ្នំពេញ"
@@ -753,7 +726,7 @@
 
                         </div>
                     </div>
-                    <div data-aos="fade-up" data-aos-duration="900" class="col-12 col-md-6 col-lg-3">
+                    <div data-aos="fade-up" data-aos-duration="800" class="col-12 col-md-6 col-lg-3">
                         <div class="card" data-type="public">
 
                             <img src="../asset/css/photo/ckk2.jpg" alt="សាកលវិទ្យាល័យភូមិន្ទភ្នំពេញ"
@@ -778,7 +751,7 @@
 
                         </div>
                     </div>
-                    <div data-aos="fade-up" data-aos-duration="1100" class="col-12 col-md-6 col-lg-3">
+                    <div data-aos="fade-up" data-aos-duration="850" class="col-12 col-md-6 col-lg-3">
                         <div class="card" data-type="public">
 
                             <img src="https://www.puthisastra.edu.kh/wp-content/uploads/2018/09/Campus-Information-570-x-300_570x300.jpg"
@@ -803,7 +776,7 @@
 
                         </div>
                     </div>
-                    <div data-aos="fade-up" data-aos-duration="500" class="col-12 col-md-6 col-lg-3">
+                    <div data-aos="fade-up" data-aos-duration="900" class="col-12 col-md-6 col-lg-3">
                         <div class="card" data-type="private">
 
                             <img src="https://www.aupp.edu.kh/wp-content/uploads/AUPP-Building.jpg"
@@ -828,7 +801,7 @@
 
                         </div>
                     </div>
-                    <div data-aos="fade-up" data-aos-duration="700" class="col-12 col-md-6 col-lg-3">
+                    <div data-aos="fade-up" data-aos-duration="950" class="col-12 col-md-6 col-lg-3">
                         <div class="card" data-type="private">
 
                             <img src="https://www.beltei.edu.kh/asset/img/school/campus/school-B17.jpg"
@@ -853,7 +826,7 @@
 
                         </div>
                     </div>
-                    <div data-aos="fade-up" data-aos-duration="900" class="col-12 col-md-6 col-lg-3">
+                    <div data-aos="fade-up" data-aos-duration="1000" class="col-12 col-md-6 col-lg-3">
                         <div class="card" data-type="private">
 
                             <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRh5Ka-j2AACRIXiy8_YLpYg9lDUTLbqgAHpBgXA5kWlBTtDp2SV8edzps&s=10"
@@ -878,7 +851,7 @@
 
                         </div>
                     </div>
-                    <div data-aos="fade-up" data-aos-duration="1100" class="col-12 col-md-6 col-lg-3">
+                    <div data-aos="fade-up" data-aos-duration="1050" class="col-12 col-md-6 col-lg-3">
                         <div class="card" data-type="private">
 
                             <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/The-main-CamEd-Building.jpg/250px-The-main-CamEd-Building.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail"
@@ -1008,48 +981,33 @@
     <script type="module" src="../asset/bootstrap/js/auth.js"></script>
 
     <script>
-        // University filter
-        const publicUniversity = document.getElementById("publicUniversity");
-        const privateUniversity = document.getElementById("privateUniversity");
-        const allUniversity = document.getElementById("allUniversity");
+       
+document.addEventListener("DOMContentLoaded", function () {
 
-        // Select cards that have a public/private data-type
-        const universityCards = document.querySelectorAll(".card[data-type]");
+    const schoolFilter = document.getElementById("schoolFilter");
 
-        function filterUniversity(type) {
-            universityCards.forEach(function (card) {
-                const universityColumn = card.closest(".col-12");
+    const schoolCards = document.querySelectorAll(".card[data-type]");
 
-                if (!universityColumn) return;
+    schoolFilter.addEventListener("change", function () {
 
-                if (type === "all" || card.dataset.type === type) {
-                    universityColumn.style.display = "";
-                } else {
-                    universityColumn.style.display = "none";
-                }
-            });
-        }
+        const selectedType = this.value;
 
-        if (publicUniversity) {
-            publicUniversity.addEventListener("click", function (e) {
-                e.preventDefault();
-                filterUniversity("public");
-            });
-        }
+        schoolCards.forEach(function (card) {
 
-        if (privateUniversity) {
-            privateUniversity.addEventListener("click", function (e) {
-                e.preventDefault();
-                filterUniversity("private");
-            });
-        }
+            const cardType = card.getAttribute("data-type");
 
-        if (allUniversity) {
-            allUniversity.addEventListener("click", function (e) {
-                e.preventDefault();
-                filterUniversity("all");
-            });
-        }
+            if (selectedType === "all" || cardType === selectedType) {
+                card.parentElement.style.display = "";
+            } else {
+                card.parentElement.style.display = "none";
+            }
+
+        });
+
+    });
+
+});
+
     </script>
 
 </body>
