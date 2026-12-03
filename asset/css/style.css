@@ -1236,15 +1236,13 @@ body:has(.login-container) {
     .login-container .toggle-panel h1 {
         font-size: 22px;
     }
-<<<<<<< HEAD
+
 }
 
 .form-select{
     width: 20% !important ;
 }
-=======
-<<<<<<< HEAD
-}
+
 .location{
     width: 550px;
     height:auto;
