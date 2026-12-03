@@ -268,7 +268,6 @@ section {
     position: absolute;
     top: 19%;
     left: 4%;
-    text-align: center;
     padding: 20px;
     border-radius: 8px;
     width: 50%;
@@ -1166,6 +1165,39 @@ body:has(.login-container) {
         padding: 10px 43px 10px 14px;
         font-size: 14px;
     }
+
+    /* Forgot Password */
+    .login-container .form-box.forgot-password {
+        width: 100%;
+        height: 70%;
+        right: 0;
+        top: 100%;
+        padding: 25px;
+    }
+
+    .login-container.show-forgot .form-box.forgot-password {
+        right: 0;
+        top: 30%;
+    }
+
+}
+
+.image-box1{
+    width: 550px;
+    height: auto;
+    object-fit: cover;
+
+
+    .login-container.show-forgot .form-box.login {
+        right: 0;
+        top: -70%;
+    }
+
+    .login-container.show-forgot .form-box.register {
+        right: 0;
+        top: 100%;
+    }
+
 }
 
 /* =====================================
@@ -1204,8 +1236,31 @@ body:has(.login-container) {
     .login-container .toggle-panel h1 {
         font-size: 22px;
     }
+<<<<<<< HEAD
 }
 
 .form-select{
     width: 20% !important ;
+}
+=======
+<<<<<<< HEAD
+}
+.location{
+    width: 550px;
+    height:auto;
+}
+.location iframe{
+    width: 100%;
+    height:80%;
+    border-radius: 10px;
+   
+}
+.contact-link{
+    text-decoration:none;
+    color: #475569;
+}
+.contact-link:hover{
+    text-decoration:underline;
+    color: #0a2035;
+    text-underline-offset:3px;
 }
