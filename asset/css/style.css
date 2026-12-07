@@ -1241,7 +1241,12 @@ body:has(.login-container) {
 .form-select{
     width: 20% !important ;
 }
+
+
+.form-select{
+    width: 20% !important ;
 }
+
 .location{
     width: 550px;
     height:auto;
@@ -1261,4 +1266,3 @@ body:has(.login-container) {
     color: #0a2035;
     text-underline-offset:3px;
 }
-

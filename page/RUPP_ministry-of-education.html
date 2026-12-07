@@ -259,6 +259,7 @@
         color: var(--ns-blue);
     }
 
+
     .section-title {
         color: var(--primary-navy);
         font-weight: 700;
@@ -289,6 +290,7 @@
     }
 
 
+
     /* សម្រាប់ទូរស័ព្ទដៃ និង Tablet */
     @media (max-width: 991px) {
         .scholarship-layout {
@@ -309,10 +311,10 @@
 </style>
 
 <body>
-    <!-- ================= NAVBAR ================= -->
     <header>
         <!-- ================= NAVBAR ================= -->
         <header>
+
              <nav class="navbar navbar-expand-lg bg-light sticky-top py-1">
             <div class="container">
 
@@ -429,12 +431,125 @@
 
                                 <!-- Before Login -->
                                 <!-- <div id="guestMenu" class="d-flex gap-2">
-                                    <a href="login.html" class="btn btn-outline-primary">
-                                        Login
+            <nav class="navbar navbar-expand-lg bg-light sticky-top py-1">
+                <div class="container">
+
+                    <!-- Logo -->
+                    <a class="navbar-brand" href="home-page.html">
+                        <img src="../asset/css/photo/logo.png" alt="LOGO" class="logo">
+                    </a>
+
+                    <!-- Mobile Toggle -->
+                    <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas"
+                        data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar"
+                        aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+
+                    <!-- Navbar Menu -->
+                    <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasNavbar"
+                        aria-labelledby="offcanvasNavbarLabel">
+
+                        <div class="offcanvas-header">
+                            <a class="navbar-brand" href="home-page.html">
+                                <img src="../asset/css/photo/logo.png" alt="LOGO" class="logo">
+                            </a>
+                            <button type="button" class="btn-close" data-bs-dismiss="offcanvas"
+                                aria-label="Close"></button>
+                        </div>
+
+                        <div class="offcanvas-body">
+
+                            <!-- Menu Center -->
+                            <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+
+                                <!-- Home -->
+                                <li class="nav-item">
+                                    <a class="nav-link" href="home-page.html">
+                                        <i class="bi bi-house"></i>
+                                        ទំព័រដើម
+                                    </a>
+                                </li>
+
+                                <!-- UNIVERSITY -->
+                                <li class="nav-item">
+                                    <a class="nav-link" href="university-navbar.html">
+                                        <i class="bi bi-building"></i>
+                                        សាកលវិទ្យាល័យ
+                                    </a>
+                                </li>
+
+                                <!-- Skill -->
+                                <li class="nav-item">
+                                    <a class="nav-link" href="skill.html">
+                                        <i class="bi bi-tools"></i>
+                                        ជំនាញ
+                                    </a>
+                                </li>
+
+                                <!-- Scholarship Dropdown -->
+                                <li class="nav-item dropdown">
+                                    <a class="nav-link dropdown-toggle" href="scholoship.html" role="button"
+                                        data-bs-toggle="dropdown" aria-expanded="false">
+                                        <i class="bi bi-mortarboard"></i>
+                                        អាហារូបករណ៍
                                     </a>
 
+                                    <ul class="dropdown-menu">
+                                        <li>
+                                            <a class="dropdown-item border-bottom border-secondary-subtle"
+                                                href="somdach.html">
+                                                អាហារូបករណ៍ សម្ដេចតេជោ
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a class="dropdown-item border-bottom border-secondary-subtle"
+                                                href="university.html">
+                                                សាកលវិទ្យាល័យ
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a class="dropdown-item" href="ministry-of-edu.html">
+                                                ក្រសួងអប់រំ យុវជន និងកីឡា
+                                            </a>
+                                        </li>
+                                    </ul>
+                                </li>
 
-                                </div> -->
+                                <!-- About -->
+                                <li class="nav-item">
+                                    <a class="nav-link" href="about-us.html">
+                                        <i class="bi bi-info-circle"></i>
+                                        អំពីយើង
+                                    </a>
+                                </li>
+
+                            </ul>
+
+                            <!-- Right Icons and Button -->
+                            <div class="navbar-actions d-flex align-items-center gap-3 ">
+
+                                <div class="search-container">
+                                    <input type="text" class="search-input" placeholder="Type to search...">
+
+                                    <button class="search-icon-btn" aria-label="Search">
+                                        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                            <path
+                                                d="M10.5 3a7.5 7.5 0 1 0 5.035 13.064l5.258 5.258 1.414-1.414-5.258-5.258A7.5 7.5 0 0 0 10.5 3zm0 2a5.5 5.5 0 1 1 0 11 5.5 5.5 0 0 1 0-11z" />
+                                        </svg>
+                                    </button>
+                                </div>
+
+                                <a href="notification.html" class="nav-icon" aria-label="Notifications">
+                                    <i class="bi bi-bell"></i>
+                                </a>
+
+                                <!-- User Authentication -->
+                                <div id="authArea" class="d-flex align-items-center gap-2">
+
+                                    <!-- Before Login -->
+                                    <!-- <div id="guestMenu" class="d-flex gap-2">
+
                                 <div>
                                     <img src="../asset/css/photo/logo-email2.jpg" alt="" class="rounded-circle"
                                         style="width: 40px;height: 40px;object-fit: cover;">
@@ -514,11 +629,110 @@
         <main>
             <section class="scholarship-page">
                 <div class="breadcrumb"><a href="home-page.html">ទំព័រដើម</a><span>›</span><a href="somdach.html">អាហារូបករណ៍សម្ដេចតេជោ</a><span>›</span><span>RUPP Scholarship</span></div>
+                                    <div>
+                                        <img src="../asset/css/photo/logo.png" alt="" class="rounded-circle"
+                                            style="width: 40px;height: 40px;object-fit: cover;">
+                                    </div>
+
+                                    <!-- After Login -->
+                                    <div id="userMenu" class="d-none align-items-center gap-3">
+
+                                        <!-- Notification -->
+                                        <a href="#" class="text-dark position-relative">
+                                            <i class="bi bi-bell fs-5"></i>
+                                        </a>
+
+                                        <!-- Profile Dropdown -->
+                                        <div class="dropdown">
+
+                                            <button class="btn border-0 dropdown-toggle d-flex
+                                                align-items-center gap-2" data-bs-toggle="dropdown">
+
+                                                <img id="userPhoto" src="https://placehold.co/40x40"
+                                                    class="rounded-circle" width="38" height="38"
+                                                    style="object-fit: cover;">
+
+                                                <span id="userName">User</span>
+
+                                            </button>
+
+                                            <ul class="dropdown-menu dropdown-menu-end">
+
+                                                <li class="px-3 py-2">
+                                                    <strong id="profileName">User</strong>
+                                                    <br>
+                                                    <small id="profileEmail" class="text-muted">
+                                                        user@gmail.com
+                                                    </small>
+                                                </li>
+
+                                                <li>
+                                                    <hr class="dropdown-divider">
+                                                </li>
+
+                                                <li>
+                                                    <a class="dropdown-item" href="profile.html">
+                                                        <i class="bi bi-person me-2"></i>
+                                                        My Profile
+                                                    </a>
+                                                </li>
+
+                                                <li>
+                                                    <a class="dropdown-item" href="saved.html">
+                                                        <i class="bi bi-bookmark me-2"></i>
+                                                        Saved Universities
+                                                    </a>
+                                                </li>
+
+                                                <li>
+                                                    <hr class="dropdown-divider">
+                                                </li>
+
+                                                <li>
+                                                    <button class="dropdown-item text-danger" id="logoutBtn">
+                                                        <i class="bi bi-box-arrow-right me-2"></i>
+                                                        Logout
+                                                    </button>
+                                                </li>
+
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </nav>
+        </header>
+        <main>
+            <section class="scholarship-page">
+                <div class="breadcrumb"><a href="home-page.html">ទំព័រដើម</a><span>›</span><a
+                        href="ministry-of-edu.html">អាហារូបករណ៍ក្រសួងអប់រំ យុវជន
+                        និងកីឡា</a><span>›</span><span>សាកលវិទ្យាល័យភូមិន្ទភ្នំពេញ</span></div>
+=======
+>>>>>>> 76af89ef1827886925c6d5fdbc129c3fd5520a7e
                 <div class="scholarship-layout">
                     <!-- ជួរឈរបញ្ឈរចុះក្រោម (Poster + គន្លឹះ + ទំនាក់ទំនង) -->
                     <aside class="scholarship-sidebar">
                         <!-- ប្រអប់ Poster -->
                         <div class="scholarship-poster">
+<<<<<<< HEAD
+<<<<<<< HEAD
+                            <img src="../asset/css/photo/scholoarship_AUPP.jpeg" alt="Poster អាហារូបករណ៍">
+                        </div>
+                        <!-- ប្រអប់គន្លឹះ -->
+                        <section class="info-card">
+                            <h4>💡 គន្លឹះសម្រាប់អ្នកដាក់ពាក្យ</h4>
+                            <ul class="check-list">
+                                <li>អានលក្ខខណ្ឌជ្រើសរើសឱ្យបានច្បាស់លាស់។</li>
+                                <li>រៀបចំឯកសារចាំបាច់ជាមុន។</li>
+                                <li>ពិនិត្យថ្ងៃផុតកំណត់ និងព័ត៌មានថ្មីៗពីប្រភពផ្លូវការ។</li>
+                                <li>រក្សាទុកភស្តុតាងនៃការដាក់ពាក្យ។</li>
+=======
+=======
+>>>>>>> 76af89ef1827886925c6d5fdbc129c3fd5520a7e
                             <img src="../asset/css/photo/Rupp_logo.png" alt="Poster អាហារូបករណ៍">
                         </div>
                         <!-- ប្រអប់គន្លឹះ -->
@@ -532,12 +746,204 @@
                                 <li>អាទិភាពសិស្សពូកែទូទាំងប្រទេសផ្នែក គណិតវិទ្យា រូបវិទ្យា និងអក្សរសាស្ត្រខ្មែរ</li>
                                 <li>អាទិភាពសិស្សថ្នាក់ ពីរភាសាបារាំង-ខ្មែរ</li>
                                 <li>អាទិភាពសិស្សពិការ</li>
+<<<<<<< HEAD
+>>>>>>> e2d6f2de04c753beb49c0dacad060df6ce4d4c00
+=======
+>>>>>>> 76af89ef1827886925c6d5fdbc129c3fd5520a7e
                             </ul>
                         </section>
                         <!-- ប្រអប់ទំនាក់ទំនង -->
                         <section class="info-card">
                             <h4>ព័ត៌មានទំនាក់ទំនង</h4>
                             <div class="contact-line"><span>🏛️</span>
+<<<<<<< HEAD
+<<<<<<< HEAD
+                                <div><small>សាកលវិទ្យាល័យ</small><b>សាកលវិទ្យាល័យអាមេរិកាំង</b></div>
+                            </div>
+                            <div class="contact-line"><span>📍</span>
+                                <div><small>ទីតាំង</small><b>អាគារលេខ ២៧៨H, ផ្លូវ ២០១R ភូមិក្រោលគោ,
+                                        សង្កាត់គីទ្បូម៉ែត្រលេខ៦,ខណ្ឌឬស្សីកែវ, រាជធានីភ្នំពេញ</b>
+                                </div>
+                            </div>
+                            <div class="contact-line"><span>🌐</span>
+                                <div><small>គេហទំព័រ</small><a href="https://www.rufa.edu.kh/" target="_blank"
+                                        rel="noopener">www.rufa.edu.kh ↗</a></div>
+                            </div>
+                        </section>
+                    </aside>
+                    <!-- ប្រអប់លម្អិតអាហារូបករណ៍ (រត់ទទឹងធំទូលាយ) -->
+                    <article class="scholarship-info">
+                       <div class="table-responsive">
+                        <table class="table table-hover table-bordered table-majors mb-0" id="majorsTable">
+                            <thead>
+                                <tr>
+                                    <th style="width: 6%;">#</th>
+                                    <th style="width: 34%;">មុខជំនាញសិក្សា</th>
+                                    <th style="width: 24%;">មហាវិទ្យាល័យ</th>
+                                    <th style="width: 14%;" class="text-center">ចំនួនសរុប</th>
+                                    <th style="width: 22%;">មុខវិជ្ជាគោល</th>
+                                </tr>
+                            </thead>
+                            <tbody class="info-card">
+                                <!-- Science -->
+                                <tr data-faculty="science">
+                                    <td>១</td>
+                                    <td>រូបវិទ្យា</td>
+                                    <td>វិទ្យាសាស្ត្រ</td>
+                                    <td class="text-center"><span class="badge bg-success-subtle text-success">៤០ នាក់</span></td>
+                                    <td>គណិតវិទ្យា, រូបវិទ្យា</td>
+                                </tr>
+                                <tr data-faculty="science">
+                                    <td>២</td>
+                                    <td>គណិតវិទ្យា</td>
+                                    <td>វិទ្យាសាស្ត្រ</td>
+                                    <td class="text-center"><span class="badge bg-success-subtle text-success">៣០ នាក់</span></td>
+                                    <td>គណិតវិទ្យា, រូបវិទ្យា</td>
+                                </tr>
+                                <tr data-faculty="science">
+                                    <td>៣</td>
+                                    <td>គីមីវិទ្យា</td>
+                                    <td>វិទ្យាសាស្ត្រ</td>
+                                    <td class="text-center"><span class="badge bg-success-subtle text-success">២៥ នាក់</span></td>
+                                    <td>គីមីវិទ្យា, គណិតវិទ្យា</td>
+                                </tr>
+                                <tr data-faculty="science">
+                                    <td>៤</td>
+                                    <td>ជីវវិទ្យា</td>
+                                    <td>វិទ្យាសាស្ត្រ</td>
+                                    <td class="text-center"><span class="badge bg-success-subtle text-success">២៥ នាក់</span></td>
+                                    <td>ជីវវិទ្យា, គីមីវិទ្យា</td>
+                                </tr>
+                                <tr data-faculty="science">
+                                    <td>៥</td>
+                                    <td>បរិស្ថាន</td>
+                                    <td>វិទ្យាសាស្ត្រ</td>
+                                    <td class="text-center"><span class="badge bg-success-subtle text-success">២០ នាក់</span></td>
+                                    <td>ជីវវិទ្យា, គីមីវិទ្យា</td>
+                                </tr>
+                                <!-- Engineering -->
+                                <tr data-faculty="engineering">
+                                    <td>៦</td>
+                                    <td>វិស្វកម្មព័ត៌មានវិទ្យា</td>
+                                    <td>វិស្វកម្ម</td>
+                                    <td class="text-center"><span class="badge bg-success-subtle text-success">៣៥ នាក់</span></td>
+                                    <td>គណិតវិទ្យា, រូបវិទ្យា</td>
+                                </tr>
+                                <tr data-faculty="engineering">
+                                    <td>៧</td>
+                                    <td>វិស្វកម្មទូរគមនាគមន៍ និងអេឡិចត្រូនិក</td>
+                                    <td>វិស្វកម្ម</td>
+                                    <td class="text-center"><span class="badge bg-success-subtle text-success">២៥ នាក់</span></td>
+                                    <td>គណិតវិទ្យា, រូបវិទ្យា</td>
+                                </tr>
+                                <tr data-faculty="engineering">
+                                    <td>៨</td>
+                                    <td>វិស្វកម្មជីវសាស្ត្រ</td>
+                                    <td>វិស្វកម្ម</td>
+                                    <td class="text-center"><span class="badge bg-success-subtle text-success">២០ នាក់</span></td>
+                                    <td>ជីវវិទ្យា, គីមីវិទ្យា</td>
+                                </tr>
+                                <!-- Social Sciences & Humanities -->
+                                <tr data-faculty="ssh">
+                                    <td>៩</td>
+                                    <td>អក្សរសាស្ត្រខ្មែរ</td>
+                                    <td>សង្គមសាស្ត្រ និងមនុស្សសាស្ត្រ</td>
+                                    <td class="text-center"><span class="badge bg-success-subtle text-success">៣០ នាក់</span></td>
+                                    <td>អក្សរសាស្ត្រខ្មែរ, ប្រវត្តិវិទ្យា</td>
+                                </tr>
+                                <tr data-faculty="ssh">
+                                    <td>១០</td>
+                                    <td>ប្រព័ន្ធផ្សព្វផ្សាយ និងសារគមនាគមន៍</td>
+                                    <td>សង្គមសាស្ត្រ និងមនុស្សសាស្ត្រ</td>
+                                    <td class="text-center"><span class="badge bg-success-subtle text-success">១៥ នាក់</span></td>
+                                    <td>អក្សរសាស្ត្រខ្មែរ, ភាសាបរទេស</td>
+                                </tr>
+                                <tr data-faculty="ssh">
+                                    <td>១១</td>
+                                    <td>ចិត្តវិទ្យា</td>
+                                    <td>សង្គមសាស្ត្រ និងមនុស្សសាស្ត្រ</td>
+                                    <td class="text-center"><span class="badge bg-success-subtle text-success">២០ នាក់</span></td>
+                                    <td>អក្សរសាស្ត្រខ្មែរ, ជីវវិទ្យា</td>
+                                </tr>
+                                <tr data-faculty="ssh">
+                                    <td>១២</td>
+                                    <td>ទេសចរណ៍</td>
+                                    <td>សង្គមសាស្ត្រ និងមនុស្សសាស្ត្រ</td>
+                                    <td class="text-center"><span class="badge bg-success-subtle text-success">២៥ នាក់</span></td>
+                                    <td>ភូមិវិទ្យា, ភាសាបរទេស</td>
+                                </tr>
+                                <tr data-faculty="ssh">
+                                    <td>១៣</td>
+                                    <td>គ្រប់គ្រងពាណិជ្ជកម្មអន្តរជាតិ</td>
+                                    <td>សង្គមសាស្ត្រ និងមនុស្សសាស្ត្រ</td>
+                                    <td class="text-center"><span class="badge bg-success-subtle text-success">២៥ នាក់</span></td>
+                                    <td>ភូមិវិទ្យា, គណិតវិទ្យា</td>
+                                </tr>
+                                <tr data-faculty="ssh">
+                                    <td>១៤</td>
+                                    <td>ភូមិវិទ្យានិងរៀបចំដែនដី</td>
+                                    <td>សង្គមសាស្ត្រ និងមនុស្សសាស្ត្រ</td>
+                                    <td class="text-center"><span class="badge bg-success-subtle text-success">២៥ នាក់</span></td>
+                                    <td>ភូមិវិទ្យា, គណិតវិទ្យា</td>
+                                </tr>
+                                <!-- IFL -->
+                                <tr data-faculty="ifl">
+                                    <td>១៤</td>
+                                    <td>ភាសាអង់គ្លេស</td>
+                                    <td>វិទ្យាស្ថានភាសាបរទេស</td>
+                                    <td class="text-center"><span class="badge bg-success-subtle text-success">៣០ នាក់</span></td>
+                                    <td>ភាសាអង់គ្លេស, អក្សរសាស្ត្រខ្មែរ</td>
+                                </tr>
+                                <tr data-faculty="ifl">
+                                    <td>១៥</td>
+                                    <td>ភាសាចិន</td>
+                                    <td>វិទ្យាស្ថានភាសាបរទេស</td>
+                                    <td class="text-center"><span class="badge bg-success-subtle text-success">២០ នាក់</span></td>
+                                    <td>ភាសាអង់គ្លេស, ប្រវត្តិវិទ្យា</td>
+                                </tr>
+                                <tr data-faculty="ifl">
+                                    <td>១៦</td>
+                                    <td>ភាសាបារាំង</td>
+                                    <td>វិទ្យាស្ថានភាសាបរទេស</td>
+                                    <td class="text-center"><span class="badge bg-success-subtle text-success">២០ នាក់</span></td>
+                                    <td>ភាសាបរទេស,អក្សរសាស្ត្រខ្មែរ</td>
+                                </tr>
+                                <tr data-faculty="ifl">
+                                    <td>១៧</td>
+                                    <td>ភាសាកូរ៉េ</td>
+                                    <td>វិទ្យាស្ថានភាសាបរទេស</td>
+                                    <td class="text-center"><span class="badge bg-success-subtle text-success">២០ នាក់</span></td>
+                                    <td>ភាសាបរទេស,អក្សរសាស្ត្រខ្មែរ</td>
+                                </tr>
+                                <tr data-faculty="ifl">
+                                    <td>១៨</td>
+                                    <td>ភាសាជប៉ុន</td>
+                                    <td>វិទ្យាស្ថានភាសាបរទេស</td>
+                                    <td class="text-center"><span class="badge bg-success-subtle text-success">២០ នាក់</span></td>
+                                    <td>ភាសាបរទេស,អក្សរសាស្ត្រខ្មែរ</td>
+                                </tr>
+                                <!-- Faculty of Development Studies -->
+                                <tr data-faculty="fs">
+                                    <td>១៨</td>
+                                    <td>អភិវឌ្ឍន៍សហគមន៍</td>
+                                    <td>សិក្សាអភិវឌ្ឍន៍</td>
+                                    <td class="text-center"><span class="badge bg-success-subtle text-success">២០ នាក់</span></td>
+                                    <td>គណិតវិទ្យា,ភូមិវិទ្យា</td>
+                                </tr>
+                                <!-- Faculty of Education -->
+                                 <tr data-faculty="fs">
+                                    <td>១៨</td>
+                                    <td>សិក្សាពេញមួយជីវិត</td>
+                                    <td>សិក្សាអភិវឌ្ឍន៍</td>
+                                    <td class="text-center"><span class="badge bg-success-subtle text-success">២០ នាក់</span></td>
+                                    <td>គណិតវិទ្យា,ភូមិវិទ្យា</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+=======
+=======
+>>>>>>> 76af89ef1827886925c6d5fdbc129c3fd5520a7e
                                 <div><small>សាកលវិទ្យាល័យ</small><b>សាកលវិទ្យាល័យភូមិន្ទភ្នំពេញ</b></div>
                             </div>
                             <div class="contact-line"><span>📍</span>
@@ -839,6 +1245,10 @@
                                 </tbody>
                             </table>
                         </div>
+<<<<<<< HEAD
+>>>>>>> e2d6f2de04c753beb49c0dacad060df6ce4d4c00
+=======
+>>>>>>> 76af89ef1827886925c6d5fdbc129c3fd5520a7e
 
                         <a href="https://reg.amt.live/en/web/signup" target="_blank" rel="noopener"
                             class="scholarship-apply">
