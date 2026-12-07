@@ -1165,7 +1165,6 @@ body:has(.login-container) {
         padding: 10px 43px 10px 14px;
         font-size: 14px;
     }
-<<<<<<< HEAD
 
     /* Forgot Password */
     .login-container .form-box.forgot-password {
@@ -1199,8 +1198,6 @@ body:has(.login-container) {
         top: 100%;
     }
 
-=======
->>>>>>> 4b78af11fec6a238880862eb75d4f2a9b911169a
 }
 
 /* =====================================
@@ -1239,7 +1236,11 @@ body:has(.login-container) {
     .login-container .toggle-panel h1 {
         font-size: 22px;
     }
-<<<<<<< HEAD
+}
+
+.form-select{
+    width: 20% !important ;
+}
 }
 .location{
     width: 550px;
@@ -1260,6 +1261,4 @@ body:has(.login-container) {
     color: #0a2035;
     text-underline-offset:3px;
 }
-=======
-}
->>>>>>> 4b78af11fec6a238880862eb75d4f2a9b911169a
+
