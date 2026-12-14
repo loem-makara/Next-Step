@@ -97,7 +97,7 @@ section {
 }
 
 .img-logo {
-    width: 200px;
+    width: 250px;
     height: auto;
 }
 
@@ -936,6 +936,11 @@ body:has(.login-container) {
     z-index: 4;
 }
 
+.background-banner{
+    background: #2333b3;
+    background: linear-gradient(90deg, #0d1685 0%, #2333b3 50%, #0AB2FA 100%);
+}
+
 .login-container .form-box.forgot-password h1,
 .login-container .form-box.forgot-password p,
 .login-container .form-box.forgot-password a {
@@ -1225,4 +1230,42 @@ body:has(.login-container) {
     .login-container .toggle-panel h1 {
         font-size: 22px;
     }
+}
+.image-school{
+    width: 550px;
+    height: auto;
+}
+.img-techno{
+    width: 150px;
+    height: auto;
+}
+.img-rule{
+    width: 580px;
+    height: auto;
+}
+.img-npic{
+    width: 600px;
+    height: auto;
+}
+.img-aub{
+    width: 360px;
+    height: auto;
+}
+.line{
+    width: 90px;
+    height: 6px;
+     background: #2333b3;
+    background: linear-gradient(50deg, #52cafd 100%,#52cafd 100%, #52cafd 100%);
+    margin: 10px auto;
+}
+.department{
+    border-bottom: 1px solid rgb(215, 207, 207);
+}
+.card-department{
+    width: 250px;
+    height: auto;
+
+}
+.read-more-btn[aria-expanded="true"] {
+    display: none !important;
 }

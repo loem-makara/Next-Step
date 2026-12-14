@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="../asset/bootstrap/css/bootstrap.css">
+    <!-- Your CSS -->
+    <link rel="stylesheet" href="../asset/css/style.css">
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Kantumruy+Pro:wght@100;200;300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <!-- FONT ICON -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="../asset/css/swiper.css">
+    <link rel="stylesheet" href="asset/css/theme.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<!-- ================= NAVBAR ================= -->
+<header>
+
+    <nav class="navbar navbar-expand-lg bg-light sticky-top py-1">
+        <div class="container">
+
+            <!-- Logo -->
+            <a class="navbar-brand" href="home-page.html">
+                <img src="../asset/css/photo/logo.png" alt="LOGO" class="logo">
+            </a>
+
+            <!-- Mobile Toggle -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar"
+                aria-controls="offcanvasNavbar" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Navbar Menu -->
+            <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasNavbar"
+                aria-labelledby="offcanvasNavbarLabel">
+
+                <div class="offcanvas-header">
+                    <a class="navbar-brand" href="home-page.html">
+
+                        <img src="../asset/css/photo/logo.png" alt="LOGO" class="logo">
+                    </a>
+                    <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+                </div>
+
+                <div class="offcanvas-body">
+
+                    <!-- Menu Center -->
+                    <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+
+                        <!-- Home -->
+                        <li class="nav-item">
+                            <a class="nav-link" href="home-page.html">
+                                <i class="bi bi-house"></i>
+                                ទំព័រដើម
+                            </a>
+                        </li>
+
+                        <!-- Skill -->
+                        <li class="nav-item">
+                            <a class="nav-link" href="skill.html">
+                                <i class="bi bi-tools"></i>
+                                ជំនាញ
+                            </a>
+                        </li>
+
+                        <!-- Scholarship Dropdown -->
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="scholoship.html" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">
+                                <i class="bi bi-mortarboard"></i>
+                                អាហារូបករណ៍
+                            </a>
+
+                            <ul class="dropdown-menu">
+                                <li>
+                                    <a class="dropdown-item border-bottom border-secondary-subtle" href="somdach.html">
+                                        អាហារូបករណ៍ សម្ដេចតេជោ
+                                    </a>
+                                </li>
+                                <li>
+                                    <a class="dropdown-item border-bottom border-secondary-subtle"
+                                        href="university.html">
+                                        សាកលវិទ្យាល័យ
+                                    </a>
+                                </li>
+                                <li>
+                                    <a class="dropdown-item" href="ministry-of-edu.html">
+                                        ក្រសួងអប់រំ យុវជន និងកីឡា
+                                    </a>
+                                </li>
+                            </ul>
+                        </li>
+
+                        <!-- About -->
+                        <li class="nav-item">
+                            <a class="nav-link" href="about-us.html">
+                                <i class="bi bi-info-circle"></i>
+                                អំពីយើង
+                            </a>
+                        </li>
+
+                    </ul>
+
+                    <!-- Right Icons and Button -->
+                    <div class="navbar-actions d-flex align-items-center gap-3 ">
+
+                        <div class="search-container">
+                            <input type="text" class="search-input" placeholder="Type to search...">
+
+                            <button class="search-icon-btn" aria-label="Search">
+                                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M10.5 3a7.5 7.5 0 1 0 5.035 13.064l5.258 5.258 1.414-1.414-5.258-5.258A7.5 7.5 0 0 0 10.5 3zm0 2a5.5 5.5 0 1 1 0 11 5.5 5.5 0 0 1 0-11z" />
+                                </svg>
+                            </button>
+                        </div>
+
+                        <a href="notification.html" class="nav-icon" aria-label="Notifications">
+                            <i class="bi bi-bell"></i>
+                        </a>
+
+                        <!-- User Authentication -->
+                        <div id="authArea" class="d-flex align-items-center gap-2">
+
+                            <!-- Before Login -->
+                            <!-- <div id="guestMenu" class="d-flex gap-2">
+                                    <a href="login.html" class="btn btn-outline-primary">
+                                        Login
+                                    </a>
+
+
+                                </div> -->
+                            <div>
+                                <img src="../asset/css/photo/logo-email2.jpg" alt="" class="rounded-circle"
+                                    style="width: 40px;height: 40px;object-fit: cover;">
+                            </div>
+
+                            <!-- After Login -->
+                            <div id="userMenu" class="d-none align-items-center gap-3">
+
+                                <!-- Notification -->
+                                <a href="#" class="text-dark position-relative">
+                                    <i class="bi bi-bell fs-5"></i>
+                                </a>
+
+                                <!-- Profile Dropdown -->
+                                <div class="dropdown">
+
+                                    <button class="btn border-0 dropdown-toggle d-flex
+                                                align-items-center gap-2" data-bs-toggle="dropdown">
+
+                                        <img id="userPhoto" src="https://placehold.co/40x40" class="rounded-circle"
+                                            width="38" height="38" style="object-fit: cover;">
+
+                                        <span id="userName">User</span>
+
+                                    </button>
+
+                                    <ul class="dropdown-menu dropdown-menu-end">
+
+                                        <li class="px-3 py-2">
+                                            <strong id="profileName">User</strong>
+                                            <br>
+                                            <small id="profileEmail" class="text-muted">
+                                                user@gmail.com
+                                            </small>
+                                        </li>
+
+                                        <li>
+                                            <hr class="dropdown-divider">
+                                        </li>
+
+                                        <li>
+                                            <a class="dropdown-item" href="profile.html">
+                                                <i class="bi bi-person me-2"></i>
+                                                My Profile
+                                            </a>
+                                        </li>
+
+                                        <li>
+                                            <a class="dropdown-item" href="saved.html">
+                                                <i class="bi bi-bookmark me-2"></i>
+                                                Saved Universities
+                                            </a>
+                                        </li>
+
+                                        <li>
+                                            <hr class="dropdown-divider">
+                                        </li>
+
+                                        <li>
+                                            <button class="dropdown-item text-danger" id="logoutBtn">
+                                                <i class="bi bi-box-arrow-right me-2"></i>
+                                                Logout
+                                            </button>
+                                        </li>
+
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </nav>
+</header>
+<main>
+    <section class=" p-3 ">
+        <div class="container text-bg-primary rounded-3 shadow-sm ">
+            <div class="d-flex align-items-center ">
+                <img src="https://upload.wikimedia.org/wikipedia/en/6/66/UHS_Cambodia_logo.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original"
+                    alt="" class="img-logo p-3">
+                <div class="title">
+                    <h2 class=" text-light">សាកលវិទ្យាល័យវិទ្យាសាស្ត្រសុខាភិបាល </h2>
+                    <p class=" text-light fs-5">University of Health Sciences - Cambodia</p>
+
+                    <span class=" badge text-primary bg-body  p-1 px-2 "><i
+                            class="bi bi-mortarboard mx-1 fs-6"></i>សាលារដ្ឋ</span>
+                    <span class=" badge text-primary bg-body px-2 mx-2"><i
+                            class="bi bi-geo-alt-fill px-1 fs-6 "></i>ភ្នំពេញ</span>
+
+                </div>
+            </div>
+        </div>
+    </section>
+    <section>
+        <div class="container ">
+            <div class="title text-banner">
+                <p> <a href="home-page.html"><i class="bi bi-house"></i>ទំព័រដើម</a> <i
+                        class="bi bi-chevron-right"></i>សាកលវិទ្យាល័យវិទ្យាសាស្ត្រសុខាភិបាល </p>
+            </div>
+        </div>
+    </section>
+    <section>
+        <div class="container">
+            <div class="row d-flex justify-content-between">
+                <div class="col-5">
+                    <h4 class="card-title text-banner "><i class="bi bi-info-circle px-2"></i>អំពីសាកលវិទ្យាល័យ</h4>
+                    <p class="card-text ">សាកលវិទ្យាល័យវិទ្យាសាស្ត្រសុខាភិបាល (UHS) ឬត្រូវបានគេស្គាល់ជាទូទៅថា
+                        «សាលាក្រហម» គឺជាគ្រឹះស្ថានឧត្តមសិក្សាសាធារណៈឈានមុខគេ
+                        និងចំណាស់ជាងគេនៅកម្ពុជាលើវិស័យវេជ្ជសាស្ត្រ និងសុខាភិបាល។
+                        ឈ្មោះហៅក្រៅនេះមានប្រភពចេញពីអគារសិក្សាបុរាណពណ៌ក្រហម-ឥដ្ឋដ៏លេចធ្លោរបស់សាលាដែលស្ថិតនៅតាមបណ្តោយមហាវិថីព្រះមុនីវង្ស។
+                        សាកលវិទ្យាល័យនេះត្រូវបានបង្កើតឡើងក្នុងឆ្នាំ ១៩៤៦ ក្រោមឈ្មោះថា «សាលាមន្ត្រីសុខាភិបាល»
+                        និងបានវិវត្តជាបន្តបន្ទាប់រហូតក្លាយជាគ្រឹះស្ថានសាធារណៈរដ្ឋបាលដែលមានស្តង់ដារអន្តរជាតិ
+                        ក្រោមកិច្ចសហប្រតិបត្តិការយ៉ាងជិតស្និទ្ធជាមួយបណ្តាញសាកលវិទ្យាល័យវេជ្ជសាស្ត្រប្រទេសបារាំង។</p>
+                    <p><i class="bi bi-check-circle px-1 text-primary"></i>ស្រាវជ្រាវវិទ្យាសាស្ត្រ
+                        នវានុវត្តន៍ផ្នែកសុខាភិបាលកម្រិតតំបន់ និងអន្តរជាតិ</p>
+                    <p><i
+                            class="bi bi-check-circle px-1 text-primary"></i>អភិវឌ្ឍប្រព័ន្ធសុខភាពសាធារណៈនិងសេវាថែទាំសុខភាពប្រកបដោយចីរភាព
+                    </p>
+                    <p><i class="bi bi-check-circle px-1 text-primary"></i>ការអប់រំផ្នែកវេជ្ជសាស្ត្រប្រកបដោយឧត្តមភាព
+                    </p>
+                </div>
+                <div class="col-7 p-5" data-aos="fade-up" data-aos-duration="3000">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSv9G6vUdzNVI--awmBirJjCvDmXkpaeu1WHKQe4sX4n4uXY6QP06229Ng&s=10"
+                        alt="" class="image-school shadow-sm rounded-3 ">
+                </div>
+            </div>
+        </div>
+    </section>
+    <section>
+        <div class="container p-5 ">
+            <div class="row g-4 ">
+                <!-- student -->
+                <div class="col text-center ">
+                    <div class="icon-box shadow-sm bg-body rounded-3 pt-2">
+                        <i class="bi bi-people-fill fs-3"></i>
+                        <div>
+                            <h3>៦,១៤០+</h3>
+                            <p class="text-center">សិស្ស</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- program -->
+                <div class="col text-center ">
+                    <div class="icon-box shadow-sm bg-body rounded-3 pt-2">
+                        <i class="bi bi-layers-fill fs-3"></i>
+                        <div>
+                            <h3>៤៧</h3>
+                            <p class="text-center">កម្មវិធីសិក្សា</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- faculties -->
+                <div class="col text-center ">
+                    <div class="icon-box shadow-sm bg-body rounded-3 pt-2">
+                        <i class="bi bi-buildings-fill fs-3"></i>
+                        <div>
+                            <h3>៦</h3>
+                            <p class="text-center">មហាវិទ្យាល័យ</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- institutes -->
+                <div class="col text-center ">
+                    <div class="icon-box shadow-sm bg-body rounded-3 pt-2">
+                        <i class="bi bi-building-fill fs-3"></i>
+                        <div>
+                            <h3>៣៤,៦៣៣+</h3>
+                            <p class="text-center">អតីតនិស្សិត</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- year -->
+                <div class="col text-center ">
+                    <div class="icon-box shadow-sm bg-body rounded-3 pt-2">
+                        <i class="bi bi-people-fill fs-3  "></i>
+                        <div>
+                            <h3>៨០+</h3>
+                            <p class="text-center">រយៈពេល (ឆ្នាំ)</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section>
+        <h3 class="text-banner text-center ">មហាវិទ្យាល័យ & និងជំនាញសិក្សា</h3>
+        <p class=" text-center">ស្វែងយល់ពីមហាវិទ្យាល័យ និងជំនាញសិក្សានៅសាកលវិទ្យាល័យវិទ្យាសាស្ត្រសុខាភិបាល។</p>
+        <div class="container py-3">
+            <div class="row d-flex justify-content-between" data-aos="fade-up" data-aos-duration="3000">
+                <!-- មហាវិទ្យាល័យវេជ្ជសាស្ត្រ -->
+                <div class="col-4">
+                    <div class="card shadow-sm">
+                        <a href="">
+                            <img src="https://www.uhs.edu.kh/assets/images/workshop/Leaflet_MED-01.jpeg" alt=""
+                                class="university-card ">
+                            <h5 class="p-2">មហាវិទ្យាល័យវេជ្ជសាស្ត្រ </h5>
+                        </a>
+                    </div>
+                </div>
+                <!-- មហាវិទ្យាល័យឱសថសាស្ត្រ -->
+                <div class="col-4">
+                    <div class="card shadow-sm">
+                        <a href="">
+                            <img src="https://scontent.fpnh10-1.fna.fbcdn.net/v/t39.30808-6/544805149_1237600078411508_6616294921685224037_n.jpg?stp=dst-jpg_tt6&cstp=mx2048x1309&ctp=s2048x1309&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_eui2=AeGoibEKyR14T4CglaMmE3gFfo3k62vEIw9-jeTra8QjDz5JMLSTwPGgf3opTH___X2MF8DoizXa2ozmtTdN9Uof&_nc_ohc=2Pd9UMYzvnYQ7kNvwGSR6v7&_nc_oc=Adob5EB4WbD3mYkERLV6yimcYY3T7NKZotXj9bPM4ERH_kh0JGPU1nOplUR0TSiQzEc&_nc_zt=23&_nc_ht=scontent.fpnh10-1.fna&_nc_gid=IwNr3ldWSvUG_7us-Ne9ZA&_nc_ss=7b2a8&oh=00_AQRsGFJ1AmoRejDRBl1zHZxXNWDClGZfwMm3X3evIa1i2Q&oe=6B02F061"
+                                alt="" class="university-card ">
+                            <h5 class="p-2">មហាវិទ្យាល័យឱសថសាស្ត្រ</h5>
+                        </a>
+                    </div>
+                </div>
+                <!-- មហាវិទ្យាល័យទន្តវទនសាស្ត្រ -->
+                <div class="col-4">
+                    <div class="card shadow-sm">
+                        <a href="">
+                            <img src="https://www.uhs.edu.kh/assets/images/workshop/Leaflet_Dentist-02.jpeg" alt=""
+                                class="university-card ">
+                            <h5 class="p-2">មហាវិទ្យាល័យទន្តវទនសាស្ត្រ</h5>
+                        </a>
+                    </div>
+                </div>
+                <section>
+                    <div class="container py-3">
+                        <div class="row d-flex justify-content-between" data-aos="fade-up" data-aos-duration="3000">
+                            <!-- មហាវិទ្យាល័យគិលានុបដ្ឋាក និង ឆ្មប -->
+                            <div class="col-4">
+                                <div class="card shadow-sm">
+                                    <a href="">
+                                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAYqqw_NS3p_aW79y94enwiai2v-L5Kgnss-ZEcztaw6Cg7ZgAZR8GFUo&s=10"
+                                            alt="" class="university-card">
+                                        <h5 class="p-2 ">មហាវិទ្យាល័យគិលានុបដ្ឋាកនិងឆ្មប</h5>
+                                    </a>
+                                </div>
+                            </div>
+                            <!-- មហាវិទ្យាល័យសុខភាពសាធារណៈ -->
+                            <div class="col-4">
+                                <div class="card shadow-sm">
+                                    <a href="">
+                                        <img src="https://scontent.fpnh10-1.fna.fbcdn.net/v/t39.99422-6/886520023_1635262624811309_9009317507003813260_n.png?stp=dst-jpg_tt6&cstp=mx1280x853&ctp=s1280x853&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeEgKIkPL4ro97GifhCbRCUvKfRkfvwpUiop9GR-_ClSKhAS5KvmuAEk2oazIpy3ir5Ck5LEYQgzqL3mF61rf9hX&_nc_ohc=vno7D8LvSx4Q7kNvwE_Lr8k&_nc_oc=AdoZvoS4y1xYa-NBbfW1gZUNeVX2z-PTeK2HOcYCxRXE1tBkB5p1tcOTsfPotJS4Q68&_nc_zt=14&_nc_ht=scontent.fpnh10-1.fna&_nc_gid=yue8jlqpYnvHrHvxKg6xWA&_nc_ss=7b2a8&oh=00_AQQWCEen54jH84mfm0CnSE0uui10zL0jHJF-vr2aq5XMag&oe=6B02F9CE"
+                                            alt="" class="university-card ">
+                                        <h5 class="p-2">មហាវិទ្យាល័យសុខភាពសាធារណៈ</h5>
+                                    </a>
+                                </div>
+                            </div>
+                            <!-- មហាវិទ្យាល័យទន្តវទនសាស្ត្រ -->
+                            <div class="col-4">
+                                <div class="card shadow-sm">
+                                    <a href="">
+                                        <img src="https://uhs.edu.kh/assets/images/news/0902202675419_photo_2026-08-31_10-31-24.jpg"
+                                            alt="" class="university-card">
+                                        <h5 class="p-2">មហាវិទ្យាល័យសម្ព័ន្ធសុខាភិបាល</h5>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <section>
+                    <div class="container">
+                        <h4 class="text-banner"><i class="bi bi-card-image fs-3 px-2 "></i>បរិយាកាសសាលា & ព្រឹត្តិការណ៌ថ្មីៗ</h4>
+                        <!-- Swiper -->
+                        <div class="col-12">
+                            <div class="swiper mySwiper">
+                                <div class="swiper-wrapper">
+                                    <div class="swiper-slide bg-transparent">
+                                        <div class="box d-flex justify-content-between me-3">
+                                            <div class="row">
+                                                <div class="col-3">
+                                                    <div class="  d-flex  justify-content-center py-3 ">
+                                                        <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Ro6ocSU3107QbHygmW2OxtEq9XlVde_J4TOVTLIDenJ88eEkdBswpAo3lkZk1RaEin5HcD8r80tFo3Ok_VUOOREioSoQPBetrCg74lOO2v5Zve0rSLTouMfMVQ5RSY4q5uDTBN=s1360-w1360-h1020-rw"
+                                                            alt="" class="image-slide ">
+                                                    </div>
+                                                </div>
+                                                <div class="col-3">
+                                                    <div class="d-flex justify-content-center py-3">
+                                                        <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Tq23f5q-MTg0V7gSZUs655XV_5vHEOM1tpgHbSnSpSDt5CywAnC2o8X9aA9_kD4FRME6TYVp__BsKGLfvxytLv5CzAm7_L_1lHVhObQFtljAYrXqA3tnbnFKYW1zJbyY6aKgg1=s1360-w1360-h1020-rw"
+                                                            alt="" class="image-slide">
+                                                    </div>
+                                                </div>
+                                                <div class="col-3">
+                                                    <div class="d-flex justify-content-center py-3">
+                                                        <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QXZkUB2eh5aMCGmGw4Bg3OxFeed5EPnDsAcp_3bDqErMsk048Cgmf4B42mfKm98RJkf-lceks3KMBMMU4PR7Wxp5THb8-R9QgNfBQjEXgoxfCvznQvU5heKCm-V4D7JoxkNWhP=s1360-w1360-h1020-rw"
+                                                            alt="" class="image-slide">
+                                                    </div>
+                                                </div>
+                                                <!-- nv  -->
+                                                <div class="col-3">
+                                                    <div class="d-flex justify-content-center py-3">
+                                                        <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TE1eGI2m2i6H5-Jv2S72vN0lij7UYg8H0C3GN7VLioyd1QVwt0gYqTYZMG0G8SY9FLEMqAx_U2ur4QIDWvfXrehp64YXw7PwIafzJC5rvxjAHLsuD5lrWJoP-RYuKPLxumuCTeOg=s1360-w1360-h1020-rw"
+                                                            alt="" class="image-slide">
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="swiper-slide bg-transparent">
+                                        <div class="box d-flex justify-content-between me-3">
+                                            <div class="row">
+                                                <div class="col-3">
+                                                    <div class="  d-flex  justify-content-center py-3">
+                                                        <img src="https://uhs.edu.kh/assets/images/news/0116202622455_photo_2026-01-12_15-16-29.jpg"
+                                                            alt="" class="image-slide ">
+                                                    </div>
+
+                                                </div>
+                                                <div class="col-3">
+                                                    <div class="d-flex justify-content-center py-3">
+                                                        <img src="https://uhs.edu.kh/assets/images/news/0102202684410_605315158_1339990601505788_6541275413990216537_n.jpg"
+                                                            alt="" class="image-slide">
+                                                    </div>
+
+                                                </div>
+                                                <div class="col-3">
+                                                    <div class="d-flex justify-content-center py-3">
+                                                        <img src="https://uhs.edu.kh/assets/images/news/1226202590947_photo_2025-12-21_11-15-40.jpg"
+                                                            alt="" class="image-slide">
+                                                    </div>
+
+                                                </div>
+                                                <div class="col-3">
+                                                    <div class="d-flex justify-content-center py-3">
+                                                        <img src="https://uhs.edu.kh/assets/images/news/1226202590856_photo_2025-12-21_11-19-11.jpg"
+                                                            alt="" class="image-slide">
+                                                    </div>
+
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="swiper-slide bg-transparent">
+                                        <div class="box d-flex justify-content-between me-3">
+                                            <div class="row">
+                                                <div class="col-3">
+                                                    <div class="  d-flex  justify-content-center py-3">
+                                                        <img src="https://uhs.edu.kh/assets/images/news/0102202684410_605315158_1339990601505788_6541275413990216537_n.jpg"
+                                                            alt="" class="image-slide ">
+                                                    </div>
+
+                                                </div>
+                                                <div class="col-3">
+                                                    <div class="d-flex justify-content-center py-3">
+                                                        <img src="https://uhs.edu.kh/assets/images/news/11162026103905_photo_2026-11-14_16-30-57.jpg"
+                                                            alt="" class="image-slide">
+                                                    </div>
+
+                                                </div>
+                                                <div class="col-3">
+                                                    <div class="d-flex justify-content-center py-3">
+                                                        <img src="https://uhs.edu.kh/assets/images/news/0814202692742_photo_2026-08-13_13-49-48.jpg"
+                                                            alt="" class="image-slide">
+                                                    </div>
+
+                                                </div>
+                                                <div class="col-3">
+                                                    <div class="d-flex justify-content-center py-3">
+                                                        <img src="https://uhs.edu.kh/assets/images/news/0116202622541_photo_2026-01-15_17-43-00.jpg"
+                                                            alt="" class="image-slide">
+                                                    </div>
+
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="swiper-pagination "></div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </section>
+    <section>
+        <div class="container g-5">
+            <div class="row d-flex justify-content-between ">
+                <div class="col-6">
+                    <div class=" bg-body px-4 rounded-3 py-4 shadow-sm">
+                        <h4 class="text-banner px-2">ទំនាក់ទំនង</h4>
+                        <h6 class="text-banner "><i class="bi bi-geo-alt-fill px-2"></i>អាសយដ្ឋាន</h6>
+                        <a href="https://maps.app.goo.gl/KNzZt2a9z5nhG91z8" target="_blank"
+                            class=" contact-link px-4 fw-normal">73 Preah Monivong Blvd (93), Phnom Penh</a>
+                        <h6 class="text-banner"><i class="bi bi-telephone-fill px-2"></i>លេខទូរស័ព្ទ</h6>
+                        <a href="tel:+85523724370" class="contact-link px-4 fw-normal">(+855) 23 430 559</a>
+                        <h6 class="text-banner"><i class="bi bi-envelope-fill px-2"></i>អ៊ីមែល</h6>
+                        <span class="px-4 ">
+                            <a href="https://share.google/zBEudXMgdxxjkHsRz" target="_blank"
+                                class="contact-link  fw-normal">
+                                 info@uhs.edu.kh
+                            </a>
+                        </span>
+                        <h6 class="text-banner "><i class="bi bi-globe2 px-2"></i>គេហទំព័រ</h6>
+                        <a href="https://uhs.edu.kh/" target="_blank"
+                            class="contact-link fw-normal px-4">https://uhs.edu.kh/</a>
+                    </div>
+                </div>
+                <div class="location shadow-sm py-4 bg-body rounded-3">
+                    <h4 class="text-banner">ទីតាំង ទី១</h4>
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d3908.6908789207405!2d104.9154001!3d11.5740037!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x310951425fa514cb%3A0x21d6d377507ccb54!2s73%20Preah%20Monivong%20Blvd%20(93)%2C%20Phnom%20Penh!5e0!3m2!1sen!2skh!4v1794970181552!5m2!1sen!2skh"
+                        width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                        referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<body>
+
+</body>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+    AOS.init();
+</script>
+<!-- ================= JAVASCRIPT ================= -->
+
+<!-- Swiper JS -->
+<script src="https://cdn.jsdelivr.net/npm/swiper@14.0.1/swiper-bundle.min.js"></script>
+<!-- JavaScript -->
+<script src="../asset/bootstrap/js/components.js"></script>
+
+<!-- Initialize Swiper -->
+<script>
+
+    var swiper = new Swiper('.mySwiper', {
+
+        spaceBetween: 30,
+
+        centeredSlides: true,
+
+        autoplay: {
+
+            delay: 2500,
+
+            disableOnInteraction: false
+
+        },
+
+        pagination: {
+
+            el: '.swiper-pagination',
+
+            clickable: true
+
+        },
+
+        navigation: {
+
+            nextEl: '.swiper-button-next',
+
+            prevEl: '.swiper-button-prev'
+
+        }
+
+    });
+
+</script>
+
+
+<!-- Bootstrap JS -->
+<!-- ONLY ONE Bootstrap JS -->
+<script src="asset/bootstrap/js/bootstrap.bundle.min.js"></script>
+<script>
+    AOS.init({
+
+    });
+</script>
+
+</html>
