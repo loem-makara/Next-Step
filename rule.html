@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="../asset/bootstrap/css/bootstrap.css">
+    <!-- Your CSS -->
+    <link rel="stylesheet" href="../asset/css/style.css">
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Kantumruy+Pro:wght@100;200;300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <!-- FONT ICON -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="../asset/css/swiper.css">
+    <link rel="stylesheet" href="asset/css/theme.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<!-- ================= NAVBAR ================= -->
+<header>
+
+    <nav class="navbar navbar-expand-lg bg-light sticky-top py-1">
+        <div class="container">
+
+            <!-- Logo -->
+            <a class="navbar-brand" href="home-page.html">
+                <img src="../asset/css/photo/logo.png" alt="LOGO" class="logo">
+            </a>
+
+            <!-- Mobile Toggle -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar"
+                aria-controls="offcanvasNavbar" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Navbar Menu -->
+            <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasNavbar"
+                aria-labelledby="offcanvasNavbarLabel">
+
+                <div class="offcanvas-header">
+                    <a class="navbar-brand" href="home-page.html">
+
+                        <img src="../asset/css/photo/logo.png" alt="LOGO" class="logo">
+                    </a>
+                    <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+                </div>
+
+                <div class="offcanvas-body">
+
+                    <!-- Menu Center -->
+                    <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+
+                        <!-- Home -->
+                        <li class="nav-item">
+                            <a class="nav-link" href="home-page.html">
+                                <i class="bi bi-house"></i>
+                                ទំព័រដើម
+                            </a>
+                        </li>
+
+                        <!-- Skill -->
+                        <li class="nav-item">
+                            <a class="nav-link" href="skill.html">
+                                <i class="bi bi-tools"></i>
+                                ជំនាញ
+                            </a>
+                        </li>
+
+                        <!-- Scholarship Dropdown -->
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="scholoship.html" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">
+                                <i class="bi bi-mortarboard"></i>
+                                អាហារូបករណ៍
+                            </a>
+
+                            <ul class="dropdown-menu">
+                                <li>
+                                    <a class="dropdown-item border-bottom border-secondary-subtle" href="somdach.html">
+                                        អាហារូបករណ៍ សម្ដេចតេជោ
+                                    </a>
+                                </li>
+                                <li>
+                                    <a class="dropdown-item border-bottom border-secondary-subtle"
+                                        href="university.html">
+                                        សាកលវិទ្យាល័យ
+                                    </a>
+                                </li>
+                                <li>
+                                    <a class="dropdown-item" href="ministry-of-edu.html">
+                                        ក្រសួងអប់រំ យុវជន និងកីឡា
+                                    </a>
+                                </li>
+                            </ul>
+                        </li>
+
+                        <!-- About -->
+                        <li class="nav-item">
+                            <a class="nav-link" href="about-us.html">
+                                <i class="bi bi-info-circle"></i>
+                                អំពីយើង
+                            </a>
+                        </li>
+
+                    </ul>
+
+                    <!-- Right Icons and Button -->
+                    <div class="navbar-actions d-flex align-items-center gap-3 ">
+
+                        <div class="search-container">
+                            <input type="text" class="search-input" placeholder="Type to search...">
+
+                            <button class="search-icon-btn" aria-label="Search">
+                                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M10.5 3a7.5 7.5 0 1 0 5.035 13.064l5.258 5.258 1.414-1.414-5.258-5.258A7.5 7.5 0 0 0 10.5 3zm0 2a5.5 5.5 0 1 1 0 11 5.5 5.5 0 0 1 0-11z" />
+                                </svg>
+                            </button>
+                        </div>
+
+                        <a href="notification.html" class="nav-icon" aria-label="Notifications">
+                            <i class="bi bi-bell"></i>
+                        </a>
+
+                        <!-- User Authentication -->
+                        <div id="authArea" class="d-flex align-items-center gap-2">
+
+                            <!-- Before Login -->
+                            <!-- <div id="guestMenu" class="d-flex gap-2">
+                                    <a href="login.html" class="btn btn-outline-primary">
+                                        Login
+                                    </a>
+
+
+                                </div> -->
+                            <div>
+                                <img src="../asset/css/photo/logo-email2.jpg" alt="" class="rounded-circle"
+                                    style="width: 40px;height: 40px;object-fit: cover;">
+                            </div>
+
+                            <!-- After Login -->
+                            <div id="userMenu" class="d-none align-items-center gap-3">
+
+                                <!-- Notification -->
+                                <a href="#" class="text-dark position-relative">
+                                    <i class="bi bi-bell fs-5"></i>
+                                </a>
+
+                                <!-- Profile Dropdown -->
+                                <div class="dropdown">
+
+                                    <button class="btn border-0 dropdown-toggle d-flex
+                                                align-items-center gap-2" data-bs-toggle="dropdown">
+
+                                        <img id="userPhoto" src="https://placehold.co/40x40" class="rounded-circle"
+                                            width="38" height="38" style="object-fit: cover;">
+
+                                        <span id="userName">User</span>
+
+                                    </button>
+
+                                    <ul class="dropdown-menu dropdown-menu-end">
+
+                                        <li class="px-3 py-2">
+                                            <strong id="profileName">User</strong>
+                                            <br>
+                                            <small id="profileEmail" class="text-muted">
+                                                user@gmail.com
+                                            </small>
+                                        </li>
+
+                                        <li>
+                                            <hr class="dropdown-divider">
+                                        </li>
+
+                                        <li>
+                                            <a class="dropdown-item" href="profile.html">
+                                                <i class="bi bi-person me-2"></i>
+                                                My Profile
+                                            </a>
+                                        </li>
+
+                                        <li>
+                                            <a class="dropdown-item" href="saved.html">
+                                                <i class="bi bi-bookmark me-2"></i>
+                                                Saved Universities
+                                            </a>
+                                        </li>
+
+                                        <li>
+                                            <hr class="dropdown-divider">
+                                        </li>
+
+                                        <li>
+                                            <button class="dropdown-item text-danger" id="logoutBtn">
+                                                <i class="bi bi-box-arrow-right me-2"></i>
+                                                Logout
+                                            </button>
+                                        </li>
+
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </nav>
+
+
+</header>
+
+<main>
+    <section class=" p-3 ">
+        <div class="container text-bg-primary rounded-3 shadow-sm p-3">
+
+            <img src="https://rule.edu.kh/themes/default/front/assets/uploads/logo/name.png" alt=""
+                class="img-rule px-3">
+            <div class="col-4">
+                <div class="d-flex justify-content-center">
+                    <span class=" badge text-primary bg-body  p-1 px-2 "><i
+                            class="bi bi-mortarboard mx-1 fs-6"></i>សាលារដ្ឋ</span>
+                    <span class=" badge text-primary bg-body px-2 mx-2"><i
+                            class="bi bi-geo-alt-fill px-1 fs-6 "></i>ភ្នំពេញ</span>
+
+                </div>
+            </div>
+
+        </div>
+    </section>
+    <section>
+        <div class="container ">
+            <div class="title text-banner">
+                <p> <a href="home-page.html"><i class="bi bi-house"></i> ទំព័រដើម</a> <i
+                        class="bi bi-chevron-right"></i>សាកលវិទ្យាល័យភូមិន្ទនីតិសាស្ត្រ</p>
+
+            </div>
+        </div>
+    </section>
+    <section>
+        <div class="container">
+            <div class="row d-flex justify-content-between">
+                <div class="col-5">
+                    <h4 class="card-title text-banner "><i class="bi bi-info-circle px-2"></i>អំពីសាកលវិទ្យាល័យ</h4>
+                    <p class="card-text ">
+                        សាកលវិទ្យាល័យភូមិន្ទនីតិសាស្ត្រ និងវិទ្យាសាស្ត្រសេដ្ឋកិច្ច (RULE)
+                        ផ្ដល់ការបណ្តុះបណ្តាលថ្នាក់បរិញ្ញាបត្រដល់បណ្ឌិតលើជំនាញច្បាប់ រដ្ឋបាលសាធារណៈ សេដ្ឋកិច្ច គ្រប់គ្រង
+                        និងព័ត៌មានវិទ្យា។ ក្រៅពីកម្មវិធីជាតិ
+                        ក៏មានកម្មវិធីសញ្ញាបត្រពីរអន្តរជាតិសហការជាមួយសាកលវិទ្យាល័យនៅអឺរ៉ុប។ </p>
+                    <p><i
+                            class="bi bi-check-circle px-2 text-primary"></i>បណ្តុះបណ្តាលស្តង់ដារជាតិនិងអន្តរជាតិជាមួយកម្មវិធីទ្វេសញ្ញាបត្រ
+                    </p>
+                    <p><i class="bi bi-check-circle px-2 text-primary"></i>ការស្រាវជ្រាវលើភាសាខ្មែរ
+                        និងវិទ្យាសាស្ត្រសង្គម</p>
+                    <p><i class="bi bi-check-circle px-2 text-primary"></i>មជ្ឈមណ្ឌលស្រាវជ្រាវ
+                        និងកិច្ចសហប្រតិបត្តិការជាមួយសាកលវិទ្យាល័យដៃគូនៅអឺរ៉ុបនិងអាស៊ាន</p>
+                </div>
+                <div class="col-7 ps-5" data-aos="fade-up" data-aos-duration="3000">
+                    <img src="https://ddprule.org/wp-content/uploads/2020/06/RULE-building-D-1024x558.jpg" alt=""
+                        class="image-school shadow-sm rounded-3 ">
+                </div>
+            </div>
+        </div>
+    </section>
+    <section>
+        <div class="container p-5 ">
+            <div class="row g-4 ">
+                <!-- student -->
+                <div class="col text-center ">
+                    <div class="icon-box shadow-sm bg-body rounded-3 pt-2">
+                        <i class="bi bi-people-fill fs-3"></i>
+                        <div>
+                            <h3>18,000+</h3>
+                            <p class="text-center">សិស្ស</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- program -->
+                <div class="col text-center ">
+                    <div class="icon-box shadow-sm bg-body rounded-3 pt-2">
+                        <i class="bi bi-layers-fill fs-3"></i>
+                        <div>
+                            <h3>30+</h3>
+                            <p class="text-center">កម្មវិធីសិក្សា</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- faculties -->
+                <div class="col text-center ">
+                    <div class="icon-box shadow-sm bg-body rounded-3 pt-2">
+                        <i class="bi bi-buildings-fill fs-3"></i>
+                        <div>
+                            <h3>4</h3>
+                            <p class="text-center">មហាវិទ្យាល័យ</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- institutes -->
+                <div class="col text-center ">
+                    <div class="icon-box shadow-sm bg-body rounded-3 pt-2">
+                        <i class="bi bi-building-fill fs-3"></i>
+                        <div>
+                            <h3>50,000+</h3>
+                            <p class="text-center">អតីតនិស្សិត</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- year -->
+                <div class="col text-center ">
+                    <div class="icon-box shadow-sm bg-body rounded-3 pt-2">
+                        <i class="bi bi-people-fill fs-3  "></i>
+                        <div>
+                            <h3>75+</h3>
+                            <p class="text-center">រយៈពេល (ឆ្នាំ)</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+    <section>
+        <h3 class="text-banner text-center ">មហាវិទ្យាល័យ & និងជំនាញសិក្សា</h3>
+        <p class=" text-center">ស្វែងយល់ពីកម្មវិធីសិក្សាសាកលវិទ្យាល័យភូមិន្ទនីតិសាស្ត្រ និងវិទ្យាសាស្ត្រសេដ្ឋកិច្ច។</p>
+        <div class="container py-3">
+            <div class="row d-flex justify-content-between" data-aos="fade-up" data-aos-duration="3000">
+                <!-- មហាវិទ្យាល័យ នីតិសាស្ត្រ -->
+                <div class="col-4">
+                    <div class="card shadow-sm">
+                        <a href="">
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEkobH9bJolWW_fg9MSmiBFqOyoiosoEyAvfbKkWLlPojVa_k6VOQIMeHF&s=10"
+                                alt="" class="university-card ">
+                            <h5 class="p-2">មហាវិទ្យាល័យ នីតិសាស្ត្រ</h5>
+                        </a>
+                    </div>
+                </div>
+                <!-- មហាវិទ្យាល័យរដ្ឋបាលសាធារណៈ -->
+                <div class="col-4">
+                    <div class="card shadow-sm">
+                        <a href="">
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTI2606arvvVnqxzawuV-3CDlgESlTTU7ZQXrlR2O3hcr4TMADCy7VPjnE&s=10"
+                                alt="" class="university-card ">
+                            <h5 class="p-2">មហាវិទ្យាល័យរដ្ឋបាលសាធារណៈ</h5>
+                        </a>
+                    </div>
+                </div>
+                <!-- វិទ្យាស្ថានសិក្សាអន្តរជាតិនិងគោលនយោបាយសាធារណៈ -->
+                <div class="col-4">
+                    <div class="card shadow-sm">
+                        <a href="">
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCuKAHhZvmPR0IzR8DD52cX83FO8JWVSn_hOZw-fvm6zYs5GmF6wabVuuO&s=10"
+                                alt="" class="university-card ">
+                            <h5 class="p-2 ">មហាវិទ្យាល័យសេដ្ឋកិច្ច និងគ្រប់គ្រង</h5>
+                        </a>
+                    </div>
+                </div>
+                <section>
+                    <div class="container py-3">
+                        <div class="row d-flex justify-content-between" data-aos="fade-up" data-aos-duration="3000">
+                            <!-- មហាវិទ្យាល័យសេដ្ឋកិច្ចព័ត៌មានវិទ្យា -->
+                            <div class="col-4">
+                                <div class="card shadow-sm">
+                                    <a href="">
+                                        <img src="https://scontent.fpnh7-2.fna.fbcdn.net/v/t39.30808-6/470187098_1303293294345513_9084311677309598062_n.jpg?stp=dst-jpg_tt6&cstp=mx1280x915&ctp=s1280x915&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_eui2=AeEvLUt21vQ07_8m-GRqUhGM1yzcuZwIdh7XLNy5nAh2Ho8Lx-9kfbPYA0TWdF6q_4OZf1oDflL6J8dcfWHRSUXh&_nc_ohc=T0TJfdYmzSkQ7kNvwGve1e8&_nc_oc=AdqyzjPLWEQEg60ZO2T2aAdX2PWjqysb6eRxoNKnL2KrvoQAc2RaQI3nr15bkhq-Mq8&_nc_zt=23&_nc_ht=scontent.fpnh7-2.fna&_nc_gid=1wpmwiOoRlJWj5Um5hYe0A&_nc_ss=7b2a8&oh=00_AQQ59r7Wpv37qKUhGhNxHvJbQzKDibA-fjkN-jwgZ0Wf8Q&oe=6B08BE18"
+                                            alt="" class="university-card">
+                                        <h5 class="p-2">មហាវិទ្យាល័យសេដ្ឋកិច្ចព័ត៌មានវិទ្យា</h5>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </section>
+    <section>
+        <div class="container">
+            <h4 class="text-banner"><i class="bi bi-card-image fs-3 px-2 "></i>បរិយាកាសសាលា</h4>
+            <!-- Swiper -->
+            <div class="col-12">
+                <div class="swiper mySwiper">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide bg-transparent">
+                            <div class="box d-flex justify-content-between me-3">
+                                <div class="row">
+                                    <div class="col-3">
+                                        <div class="  d-flex  justify-content-center py-3 ">
+                                            <img src="https://academics-bucket-sj19asxm-prod.s3.ap-southeast-1.amazonaws.com/4cf9a1f6-588d-4dfc-8eb5-cf7b22a061c5/9e9cb4db-4888-4a14-bafd-aff9995d01e4.jpg"
+                                                alt="" class="image-slide ">
+                                        </div>
+                                    </div>
+                                    <div class="col-3">
+                                        <div class="d-flex justify-content-center py-3">
+                                            <img src="https://academics-bucket-sj19asxm-prod.s3.ap-southeast-1.amazonaws.com/4cf9a1f6-588d-4dfc-8eb5-cf7b22a061c5/c0728043-e469-4ff7-a9c0-98f1bcceea6b.jpg"
+                                                alt="" class="image-slide">
+                                        </div>
+                                    </div>
+                                    <div class="col-3">
+                                        <div class="d-flex justify-content-center py-3">
+                                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSotv3EalmZRScB10MaBTCMn738UoLjsow4PpDcqo9kvaoGxpY6ORnujJWj&s=10"
+                                                alt="" class="image-slide">
+                                        </div>
+                                    </div>
+                                    <div class="col-3">
+                                        <div class="d-flex justify-content-center py-3">
+                                            <img src="https://scontent.fpnh7-2.fna.fbcdn.net/v/t39.30808-6/864479198_1543040441194502_1684508958206173492_n.jpg?stp=dst-jpg_tt6&cstp=mx2048x1365&ctp=s2048x1365&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_eui2=AeFVKjjTQTqqZ5e94Dh-j4sNU-BuO4-4aApT4G47j7hoClCMm7B2KCjL2nITVUeirOXIIG5bNlcu5oPYBKH8dhRN&_nc_ohc=wc3wd_fhgZAQ7kNvwFtK35X&_nc_oc=AdoI50LqBsuaSmwbcBgXfJXUj93zy9iOyTiVUaE-_WbFwQhLTK8GboDzzK0Q888cyDA&_nc_zt=23&_nc_ht=scontent.fpnh7-2.fna&_nc_gid=IQXs9MbG7cccFfuGYTEwLA&_nc_ss=7b2a8&oh=00_AQTRXqxbSmjQ_h2xy6rXElrexC3LDAFR5OfLfGvkE3xh3w&oe=6B08D700"
+                                                alt="" class="image-slide">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-slide bg-transparent">
+                            <div class="box d-flex justify-content-between me-3">
+                                <div class="row">
+                                    <div class="col-3">
+                                        <div class="  d-flex  justify-content-center py-3">
+                                            <img src="https://ddprule.org/wp-content/uploads/2022/06/image3-1024x768.jpg"
+                                                alt="" class="image-slide ">
+                                        </div>
+
+                                    </div>
+                                    <div class="col-3">
+                                        <div class="d-flex justify-content-center py-3">
+                                            <img src="https://academics-bucket-sj19asxm-prod.s3.ap-southeast-1.amazonaws.com/4cf9a1f6-588d-4dfc-8eb5-cf7b22a061c5/e101c237-33dd-4d0d-85b1-763e65579922.jpg"
+                                                alt="" class="image-slide">
+                                        </div>
+
+                                    </div>
+                                    <div class="col-3">
+                                        <div class="d-flex justify-content-center py-3">
+                                            <img src="https://ddprule.org/wp-content/uploads/2026/11/1-1024x683.jpg"
+                                                alt="" class="image-slide">
+                                        </div>
+
+                                    </div>
+                                    <div class="col-3">
+                                        <div class="d-flex justify-content-center py-3">
+                                            <img src="https://ddprule.org/wp-content/uploads/2024/03/MOLM1-1024x768.jpg"
+                                                alt="" class="image-slide">
+                                        </div>
+
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-pagination "></div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section>
+        <div class="container g-5">
+            <div class="row d-flex justify-content-between ">
+                <div class="col-6">
+                    <div class=" bg-body px-4 rounded-3 py-4 shadow-sm">
+                        <h4 class="text-banner px-2">ទំនាក់ទំនង</h4>
+                        <h6 class="text-banner "><i class="bi bi-geo-alt-fill px-2"></i>អាសយដ្ឋាន</h6>
+                        <a href="https://maps.app.goo.gl/zCvF6N683fDqMSn57" target="_blank"
+                            class=" contact-link px-4 fw-normal">Monivong Boulevard Phnom Penh, 12305</a>
+                        <h6 class="text-banner"><i class="bi bi-telephone-fill px-2"></i>លេខទូរស័ព្ទ</h6>
+                        <a href="tel:+85523724370" class="contact-link px-4 fw-normal">(+855) 23 215 703</a>
+                        <h6 class="text-banner"><i class="bi bi-envelope-fill px-2"></i>អ៊ីមែល</h6>
+                        <span class="px-4 ">
+                            <a href="mailto:iroffice@rule.edu.kh" target="_blank" class="contact-link  fw-normal">
+                                iroffice@rule.edu.kh
+
+                            </a>
+                        </span>
+                        <h6 class="text-banner "><i class="bi bi-globe2 px-2"></i>គេហទំព័រ</h6>
+                        <a href="https://rule.edu.kh/home/contact_us" target="_blank"
+                            class="contact-link fw-normal px-4">https://rule.edu.kh/home/contact_us</a>
+                    </div>
+                </div>
+                <div class="location shadow-sm py-4 bg-body rounded-3">
+                    <h4 class="text-banner">ទីតាំង</h4>
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d15636.901898046139!2d104.92797!3d11.535677!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x310950da4db34301%3A0x61232833a62cac36!2z4Z6f4Z624Z6A4Z6b4Z6c4Z634Z6R4Z-S4Z6Z4Z624Z6b4Z-Q4Z6Z4oCL4Z6X4Z684Z6Y4Z634Z6T4Z-S4Z6R4Z6T4Z644Z6P4Z634Z6f4Z624Z6f4Z-S4Z6P4Z-S4Z6aIOGek-Get-GehOGenOGet-GekeGfkuGemeGetuGen-GetuGen-GfkuGej-GfkuGemuGen-GfgeGeiuGfkuGei-GegOGet-GeheGfkuGehQ!5e0!3m2!1skm!2skh!4v1795355373207!5m2!1skm!2skh"
+                        width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                        referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<!-- Footer -->
+<div id="footer"></div>
+
+
+
+<body>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init();
+    </script>
+    <!-- ================= JAVASCRIPT ================= -->
+
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@14.0.1/swiper-bundle.min.js"></script>
+    <!-- JavaScript -->
+    <script src="../asset/bootstrap/js/components.js"></script>
+
+    <!-- Initialize Swiper -->
+    <script>
+
+        var swiper = new Swiper('.mySwiper', {
+
+            spaceBetween: 30,
+
+            centeredSlides: true,
+
+            autoplay: {
+
+                delay: 2500,
+
+                disableOnInteraction: false
+
+            },
+
+            pagination: {
+
+                el: '.swiper-pagination',
+
+                clickable: true
+
+            },
+
+            navigation: {
+
+                nextEl: '.swiper-button-next',
+
+                prevEl: '.swiper-button-prev'
+
+            }
+
+        });
+
+    </script>
+
+
+    <!-- Bootstrap JS -->
+    <!-- ONLY ONE Bootstrap JS -->
+    <script src="asset/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script>
+        AOS.init({
+
+        });
+    </script>
+</body>
+
+</html>

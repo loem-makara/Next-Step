@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="../asset/bootstrap/css/bootstrap.css">
+    <!-- Your CSS -->
+    <link rel="stylesheet" href="../asset/css/style.css">
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Kantumruy+Pro:wght@100;200;300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <!-- FONT ICON -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="../asset/css/swiper.css">
+    <link rel="stylesheet" href="asset/css/theme.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<!-- ================= NAVBAR ================= -->
+<header>
+
+    <nav class="navbar navbar-expand-lg bg-light sticky-top py-1">
+        <div class="container">
+
+            <!-- Logo -->
+            <a class="navbar-brand" href="home-page.html">
+                <img src="../asset/css/photo/logo.png" alt="LOGO" class="logo">
+            </a>
+
+            <!-- Mobile Toggle -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar"
+                aria-controls="offcanvasNavbar" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Navbar Menu -->
+            <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasNavbar"
+                aria-labelledby="offcanvasNavbarLabel">
+
+                <div class="offcanvas-header">
+                    <a class="navbar-brand" href="home-page.html">
+
+                        <img src="../asset/css/photo/logo.png" alt="LOGO" class="logo">
+                    </a>
+                    <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+                </div>
+
+                <div class="offcanvas-body">
+
+                    <!-- Menu Center -->
+                    <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+
+                        <!-- Home -->
+                        <li class="nav-item">
+                            <a class="nav-link" href="home-page.html">
+                                <i class="bi bi-house"></i>
+                                ទំព័រដើម
+                            </a>
+                        </li>
+
+                        <!-- Skill -->
+                        <li class="nav-item">
+                            <a class="nav-link" href="skill.html">
+                                <i class="bi bi-tools"></i>
+                                ជំនាញ
+                            </a>
+                        </li>
+
+                        <!-- Scholarship Dropdown -->
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="scholoship.html" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">
+                                <i class="bi bi-mortarboard"></i>
+                                អាហារូបករណ៍
+                            </a>
+
+                            <ul class="dropdown-menu">
+                                <li>
+                                    <a class="dropdown-item border-bottom border-secondary-subtle" href="somdach.html">
+                                        អាហារូបករណ៍ សម្ដេចតេជោ
+                                    </a>
+                                </li>
+                                <li>
+                                    <a class="dropdown-item border-bottom border-secondary-subtle"
+                                        href="university.html">
+                                        សាកលវិទ្យាល័យ
+                                    </a>
+                                </li>
+                                <li>
+                                    <a class="dropdown-item" href="ministry-of-edu.html">
+                                        ក្រសួងអប់រំ យុវជន និងកីឡា
+                                    </a>
+                                </li>
+                            </ul>
+                        </li>
+
+                        <!-- About -->
+                        <li class="nav-item">
+                            <a class="nav-link" href="about-us.html">
+                                <i class="bi bi-info-circle"></i>
+                                អំពីយើង
+                            </a>
+                        </li>
+
+                    </ul>
+
+                    <!-- Right Icons and Button -->
+                    <div class="navbar-actions d-flex align-items-center gap-3 ">
+
+                        <div class="search-container">
+                            <input type="text" class="search-input" placeholder="Type to search...">
+
+                            <button class="search-icon-btn" aria-label="Search">
+                                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M10.5 3a7.5 7.5 0 1 0 5.035 13.064l5.258 5.258 1.414-1.414-5.258-5.258A7.5 7.5 0 0 0 10.5 3zm0 2a5.5 5.5 0 1 1 0 11 5.5 5.5 0 0 1 0-11z" />
+                                </svg>
+                            </button>
+                        </div>
+
+                        <a href="notification.html" class="nav-icon" aria-label="Notifications">
+                            <i class="bi bi-bell"></i>
+                        </a>
+
+                        <!-- User Authentication -->
+                        <div id="authArea" class="d-flex align-items-center gap-2">
+
+                            <!-- Before Login -->
+                            <!-- <div id="guestMenu" class="d-flex gap-2">
+                                    <a href="login.html" class="btn btn-outline-primary">
+                                        Login
+                                    </a>
+
+
+                                </div> -->
+                            <div>
+                                <img src="../asset/css/photo/logo-email2.jpg" alt="" class="rounded-circle"
+                                    style="width: 40px;height: 40px;object-fit: cover;">
+                            </div>
+
+                            <!-- After Login -->
+                            <div id="userMenu" class="d-none align-items-center gap-3">
+
+                                <!-- Notification -->
+                                <a href="#" class="text-dark position-relative">
+                                    <i class="bi bi-bell fs-5"></i>
+                                </a>
+
+                                <!-- Profile Dropdown -->
+                                <div class="dropdown">
+
+                                    <button class="btn border-0 dropdown-toggle d-flex
+                                                align-items-center gap-2" data-bs-toggle="dropdown">
+
+                                        <img id="userPhoto" src="https://placehold.co/40x40" class="rounded-circle"
+                                            width="38" height="38" style="object-fit: cover;">
+
+                                        <span id="userName">User</span>
+
+                                    </button>
+
+                                    <ul class="dropdown-menu dropdown-menu-end">
+
+                                        <li class="px-3 py-2">
+                                            <strong id="profileName">User</strong>
+                                            <br>
+                                            <small id="profileEmail" class="text-muted">
+                                                user@gmail.com
+                                            </small>
+                                        </li>
+
+                                        <li>
+                                            <hr class="dropdown-divider">
+                                        </li>
+
+                                        <li>
+                                            <a class="dropdown-item" href="profile.html">
+                                                <i class="bi bi-person me-2"></i>
+                                                My Profile
+                                            </a>
+                                        </li>
+
+                                        <li>
+                                            <a class="dropdown-item" href="saved.html">
+                                                <i class="bi bi-bookmark me-2"></i>
+                                                Saved Universities
+                                            </a>
+                                        </li>
+
+                                        <li>
+                                            <hr class="dropdown-divider">
+                                        </li>
+
+                                        <li>
+                                            <button class="dropdown-item text-danger" id="logoutBtn">
+                                                <i class="bi bi-box-arrow-right me-2"></i>
+                                                Logout
+                                            </button>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+</header>
+
+<body>
+    <main>
+        <section>
+            <div class="container shadow-sm p-4 background-banner">
+                <div class="card-body">
+                    <h2 class="text-light text-center">មហាវិទ្យាល័យ វិស្វកម្ម</h2>
+                    <div class="line"></div>
+                </div>
+            </div>
+            <div class="container">
+                <div class="title text-banner p-2">
+                    <p>
+                        <a href="home-page.html"><i class="bi bi-house"></i> ទំព័រដើម</a>
+                        <a href="rupp.html"><i class="bi bi-chevron-right"></i>ជំនាញសិក្សា</a>
+                        <i class="bi bi-chevron-right"></i>សាកលវិទ្យាល័យភូមិន្ទភ្នំពេញ
+                    </p>
+                </div>
+            </div>
+        </section>
+        <div class="container  ">
+            <div class="row">
+                <div class="col-5">
+                    <div class="card-img h-100  ">
+                        <img src="https://admin.fe.rupp.edu.kh/uploads/dean_Img_7312162c1f.jpg" alt=""
+                            class="img-thumbnail rounded-4 shadow-sm  ">
+                        <div class="card-body text-center">
+                            <h6 class="card-title text-black">បណ្ឌិត នួនផាន់ ភក្តី </h6>
+                            <p class="card-text text-banner">ព្រឹទ្ធបុរសមហាវិទ្យាល័យវិស្វកម្ម</p>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="col-7 ">
+                    <div class="title ">
+                        <h3>សេចក្តីណែនាំ</h3>
+
+                        <!-- Vision -->
+                        <h5>
+                            <i class="bi bi-eye-fill px-1 text-primary"></i>
+                            ចក្ខុវិស័យ
+                        </h5>
+
+                        <p>
+                            ដើម្បីសម្រេចបាននូវឧត្តមភាពក្នុងការបង្រៀន
+                            ការស្រាវជ្រាវ និងការចូលរួមជាមួយសហគមន៍
+                            ក្នុងវិស័យអប់រំផ្នែកវិស្វកម្ម សំដៅដោះស្រាយបញ្ហាប្រឈមនានានៃសង្គម។
+                        </p>
+
+                        <!-- Mission -->
+                        <h5>
+                            <i class="bi bi-browser-safari text-primary px-1"></i>
+                            បេសកកម្ម
+                        </h5>
+
+                        <!-- Short text -->
+                        <p>
+                            <i class="bi bi-caret-right-fill text-primary"></i>
+                            ផ្តល់ការអប់រំដ៏ទូលំទូលាយ និងប្រកបដោយភាពស្វាហាប់
+                            ជំរុញការស្រាវជ្រាវ ការច្នៃប្រឌិត និងអភិវឌ្ឍជំនាញ
+                            ដើម្បីត្រៀមខ្លួនសម្រាប់វិស័យវិស្វកម្ម។
+                        </p>
+
+                        <!-- Read Full Message -->
+                        <!-- Hidden text -->
+                        <div class="collapse mt-3" id="missionMore">
+
+                            <p class="card-title px-3">
+                                <i class="bi bi-caret-right-fill text-primary"></i>
+                                <span class="text-black fw-bold">
+                                    ផ្តល់ការអប់រំដ៏ទូលំទូលាយ និងប្រកបដោយភាពស្វាហាប់ ៖
+                                </span>
+                                គ្របដណ្តប់លើគោលការណ៍ស្នូលនៃវិស្វកម្ម
+                                ប្រធានបទកម្រិតខ្ពស់ និងការសិក្សាពាក់ព័ន្ធនឹងមុខវិជ្ជាចម្រុះ
+                                ដើម្បីកសាងមូលដ្ឋានគ្រឹះដ៏រឹងមាំនៃចំណេះដឹង និងជំនាញ។
+                            </p>
+
+                            <p class="card-title px-3">
+                                <i class="bi bi-caret-right-fill text-primary"></i>
+                                <span class="text-black fw-bold">
+                                    ជំរុញវឌ្ឍនភាពក្នុងការស្រាវជ្រាវ ៖
+                                </span>
+                                លើកកម្ពស់ការច្នៃប្រឌិតថ្មី កិច្ចសហការ និងការអនុវត្តប្រកបដោយក្រមសីលធម៌។
+                                លើកទឹកចិត្តសាស្ត្រាចារ្យ និងនិស្សិតឱ្យគិតបែបច្នៃប្រឌិតថ្មី
+                                តាមរយៈការរៀនដោយផ្អែកលើគម្រោង និងការដោះស្រាយបញ្ហាជាក់ស្តែង។
+                            </p>
+
+                            <p class="card-title px-3">
+                                <i class="bi bi-caret-right-fill text-primary"></i>
+                                <span class="text-black fw-bold">
+                                    បណ្តុះទស្សនវិស័យសកល ៖
+                                </span>
+                                រៀបចំនិស្សិតឱ្យត្រៀមខ្លួនសម្រាប់វិស័យវិស្វកម្មក្នុងកម្រិតសកល
+                                តាមរយៈកម្មវិធីផ្លាស់ប្តូរនិស្សិតអន្តរជាតិ
+                                និងការកសាងកិច្ចសហការជាមួយស្ថាប័ននានានៅជុំវិញពិភពលោក។
+                            </p>
+                            <p class="card-title px-3">
+                                <i class="bi bi-caret-right-fill text-primary"></i>
+                                <span class="text-black fw-bold">
+                                    ពង្រឹងជំនាញទន់ (Soft Skills) ៖
+                                </span>
+                                អភិវឌ្ឍសមត្ថភាពរបស់និស្សិតលើផ្នែកទំនាក់ទំនង
+                                ការធ្វើការជាក្រុម ភាពជាអ្នកដឹកនាំ និងការដោះស្រាយបញ្ហា។
+                            </p>
+
+                            <p class="card-title px-3">
+                                <i class="bi bi-caret-right-fill text-primary"></i>
+                                <span class="text-black fw-bold">
+                                    លើកទឹកចិត្តឱ្យមានការរៀនសូត្រពេញមួយជីវិត ៖
+                                </span>
+                                ជំរុញការអប់រំបន្ត និងការអភិវឌ្ឍវិជ្ជាជីវៈ
+                                ដោយលើកទឹកចិត្តឱ្យនិស្សិតតាមដានបច្ចេកវិទ្យាថ្មីៗ។
+                            </p>
+
+                            <p class="card-title px-3">
+                                <i class="bi bi-caret-right-fill text-primary"></i>
+                                <span class="text-black fw-bold">
+                                    ចូលរួមជាមួយសហគមន៍ ៖
+                                </span>
+                                ផ្តល់ឱកាសឱ្យនិស្សិតចូលរួមក្នុងសកម្មភាពបម្រើសហគមន៍
+                                និងកម្មវិធីផ្សព្វផ្សាយនានា ដើម្បីបណ្តុះស្មារតីទំនួលខុសត្រូវសង្គម។
+                            </p>
+
+                        </div>
+
+                    </div>
+                    <a data-bs-toggle="collapse" href="#missionMore" role="button"
+                            class="text-primary fw-bold text-decoration-none">
+                            អានបន្ថែម
+                            <i class="bi bi-chevron-down"></i>
+                        </a>
+                </div>
+            </div>
+        </div>
+        <section class="p-4">
+            <div class="container  bg-body rounded-4 shadow-sm">
+
+                <div class=" department p-2">
+                    <h5>ដេប៉ាតឺម៉ង់ទាំងអស់</h5>
+                </div>
+
+                <div class=" row d-flex g-4 p-4">
+                    <div class="col-3 ">
+                        <div class="card shadow-sm">
+                            <img src="../asset/css/photo/01K9NSWR3J5SFD4YEANSQP30PT.png" alt="" class="card-department">
+                            <h6 class="m-2">វិស្វកម្មបច្ចេកវិទ្យាព័ត៏មាន</h6>
+                        </div>
+                    </div>
+                    <div class="col-3">
+                        <div class="card shadow-sm">
+                            <a href="">
+                                <img src="../asset/css/photo/01K9NTA2MSWKWARBTYY7MA2G66.png" alt=""
+                                    class="card-department">
+                                <h6 class="m-2">វិស្វកម្មជីវសាស្ត្រ</h6>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-3">
+                        <div class="card shadow-sm">
+                            <a href="">
+                                <img src="../asset/css/photo/01K9NSVZ32GTQ3FCNKJ6ZWB2MN.png" alt=""
+                                    class="card-department">
+                                <h6 class="m-2">វិស្វកម្មទូគមនាគមន៏ និង អេឡិចត្រូនិច</h6>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-3">
+                        <div class="card shadow-sm">
+                            <a href="">
+                                <img src="../asset/css/photo/01K9NTZZKZDHYPAT1KAS5NCNNH.png" alt=""
+                                    class="card-department">
+                                <h6 class="m-2">វិស្វកម្មនិងបច្ចេកវិទ្យាចំណីអាហា</h6>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-3">
+                        <div class="card shadow-sm">
+
+                            <img src="../asset/css/photo/01K9NTXSN1HNYHEXJWARQV3AET.png" alt="" class="card-department">
+                            <h6 class="m-2">វិស្វកម្មប្រព័ន្ធស្វ័យប្រតិកម្ម និងខ្សែសង្វាក់ផ្គត់ផ្គង់</h6>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Scrollable modal -->
+    </main>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init();
+    </script>
+    <!-- ================= JAVASCRIPT ================= -->
+
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@14.0.1/swiper-bundle.min.js"></script>
+    <!-- JavaScript -->
+    <script src="../asset/bootstrap/js/components.js"></script>
+
+    <!-- Initialize Swiper -->
+    <script>
+
+        var swiper = new Swiper('.mySwiper', {
+
+            spaceBetween: 30,
+
+            centeredSlides: true,
+
+            autoplay: {
+
+                delay: 2500,
+
+                disableOnInteraction: false
+
+            },
+
+            pagination: {
+
+                el: '.swiper-pagination',
+
+                clickable: true
+
+            },
+
+            navigation: {
+
+                nextEl: '.swiper-button-next',
+
+                prevEl: '.swiper-button-prev'
+
+            }
+
+        });
+
+    </script>
+
+
+    <!-- Bootstrap JS -->
+    <!-- ONLY ONE Bootstrap JS -->
+    <script src="../asset/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script>
+        AOS.init({
+
+        });
+    </script>
+
+</body>
+
+</html>
