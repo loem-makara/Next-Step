@@ -258,7 +258,6 @@
     .contact-line a {
         color: var(--ns-blue);
     }
-
     .breadcrumb {
         padding: 0 16px;
         margin-top: 17px;
@@ -279,6 +278,7 @@
     .breadcrumb a {
         color: var(--blue)
     }
+
 
     /* សម្រាប់ទូរស័ព្ទដៃ និង Tablet */
     @media (max-width: 991px) {
@@ -306,19 +306,23 @@
         <header>
             <nav class="navbar navbar-expand-lg bg-light sticky-top py-1">
                 <div class="container">
+
                     <!-- Logo -->
                     <a class="navbar-brand" href="home-page.html">
                         <img src="../asset/css/photo/logo.png" alt="LOGO" class="logo">
                     </a>
+
                     <!-- Mobile Toggle -->
                     <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas"
                         data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar"
                         aria-label="Toggle navigation">
                         <span class="navbar-toggler-icon"></span>
                     </button>
+
                     <!-- Navbar Menu -->
                     <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasNavbar"
                         aria-labelledby="offcanvasNavbarLabel">
+
                         <div class="offcanvas-header">
                             <a class="navbar-brand" href="home-page.html">
                                 <img src="../asset/css/photo/logo.png" alt="LOGO" class="logo">
@@ -326,9 +330,12 @@
                             <button type="button" class="btn-close" data-bs-dismiss="offcanvas"
                                 aria-label="Close"></button>
                         </div>
+
                         <div class="offcanvas-body">
+
                             <!-- Menu Center -->
                             <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+
                                 <!-- Home -->
                                 <li class="nav-item">
                                     <a class="nav-link" href="home-page.html">
@@ -336,6 +343,15 @@
                                         ទំព័រដើម
                                     </a>
                                 </li>
+
+                                <!-- UNIVERSITY -->
+                                <li class="nav-item">
+                                    <a class="nav-link" href="university-navbar.html">
+                                        <i class="bi bi-building"></i>
+                                        សាកលវិទ្យាល័យ
+                                    </a>
+                                </li>
+
                                 <!-- Skill -->
                                 <li class="nav-item">
                                     <a class="nav-link" href="skill.html">
@@ -343,6 +359,7 @@
                                         ជំនាញ
                                     </a>
                                 </li>
+
                                 <!-- Scholarship Dropdown -->
                                 <li class="nav-item dropdown">
                                     <a class="nav-link dropdown-toggle" href="scholoship.html" role="button"
@@ -350,6 +367,7 @@
                                         <i class="bi bi-mortarboard"></i>
                                         អាហារូបករណ៍
                                     </a>
+
                                     <ul class="dropdown-menu">
                                         <li>
                                             <a class="dropdown-item border-bottom border-secondary-subtle"
@@ -370,6 +388,7 @@
                                         </li>
                                     </ul>
                                 </li>
+
                                 <!-- About -->
                                 <li class="nav-item">
                                     <a class="nav-link" href="about-us.html">
@@ -377,11 +396,15 @@
                                         អំពីយើង
                                     </a>
                                 </li>
+
                             </ul>
+
                             <!-- Right Icons and Button -->
                             <div class="navbar-actions d-flex align-items-center gap-3 ">
+
                                 <div class="search-container">
                                     <input type="text" class="search-input" placeholder="Type to search...">
+
                                     <button class="search-icon-btn" aria-label="Search">
                                         <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
                                             <path
@@ -389,37 +412,51 @@
                                         </svg>
                                     </button>
                                 </div>
+
                                 <a href="notification.html" class="nav-icon" aria-label="Notifications">
                                     <i class="bi bi-bell"></i>
                                 </a>
+
                                 <!-- User Authentication -->
                                 <div id="authArea" class="d-flex align-items-center gap-2">
+
                                     <!-- Before Login -->
                                     <!-- <div id="guestMenu" class="d-flex gap-2">
                                     <a href="login.html" class="btn btn-outline-primary">
                                         Login
                                     </a>
+
+
                                 </div> -->
                                     <div>
-                                        <img src="../asset/css/photo/profile.png" alt="" class="rounded-circle"
+                                        <img src="../asset/css/photo/logo-email2.jpg" alt="" class="rounded-circle"
                                             style="width: 40px;height: 40px;object-fit: cover;">
                                     </div>
+
                                     <!-- After Login -->
                                     <div id="userMenu" class="d-none align-items-center gap-3">
+
                                         <!-- Notification -->
                                         <a href="#" class="text-dark position-relative">
                                             <i class="bi bi-bell fs-5"></i>
                                         </a>
+
                                         <!-- Profile Dropdown -->
                                         <div class="dropdown">
+
                                             <button class="btn border-0 dropdown-toggle d-flex
                                                 align-items-center gap-2" data-bs-toggle="dropdown">
+
                                                 <img id="userPhoto" src="https://placehold.co/40x40"
                                                     class="rounded-circle" width="38" height="38"
                                                     style="object-fit: cover;">
+
                                                 <span id="userName">User</span>
+
                                             </button>
+
                                             <ul class="dropdown-menu dropdown-menu-end">
+
                                                 <li class="px-3 py-2">
                                                     <strong id="profileName">User</strong>
                                                     <br>
@@ -427,21 +464,25 @@
                                                         user@gmail.com
                                                     </small>
                                                 </li>
+
                                                 <li>
                                                     <hr class="dropdown-divider">
                                                 </li>
+
                                                 <li>
                                                     <a class="dropdown-item" href="profile.html">
                                                         <i class="bi bi-person me-2"></i>
                                                         My Profile
                                                     </a>
                                                 </li>
+
                                                 <li>
                                                     <a class="dropdown-item" href="saved.html">
                                                         <i class="bi bi-bookmark me-2"></i>
                                                         Saved Universities
                                                     </a>
                                                 </li>
+
                                                 <li>
                                                     <hr class="dropdown-divider">
                                                 </li>
@@ -452,11 +493,13 @@
                                                         Logout
                                                     </button>
                                                 </li>
+
                                             </ul>
                                         </div>
                                     </div>
                                 </div>
                             </div>
+
                         </div>
                     </div>
                 </div>
@@ -465,13 +508,14 @@
         <main>
             <section class="scholarship-page">
                 <div class="breadcrumb"><a href="home-page.html">ទំព័រដើម</a><span>›</span><a
-                        href="somdach.html">អាហារូបករណ៍សម្ដេចតេជោ</a><span>›</span><span>RUPP Scholarship</span></div>
+                        href="university.html">អាហារូបករណ៍តាមសាកលវិទ្យាល័យ</a><span>›</span><span>សាកលវិទ្យាល័យអន្តរជាតិ</span>
+                </div>
                 <div class="scholarship-layout">
                     <!-- ជួរឈរបញ្ឈរចុះក្រោម (Poster + គន្លឹះ + ទំនាក់ទំនង) -->
                     <aside class="scholarship-sidebar">
                         <!-- ប្រអប់ Poster -->
                         <div class="scholarship-poster">
-                            <img src="../asset/css/photo/scholoarship_AUPP.jpeg" alt="Poster អាហារូបករណ៍">
+                            <img src="../asset/css/photo/IU_scholarship.jpg" alt="Poster អាហារូបករណ៍">
                         </div>
                         <!-- ប្រអប់គន្លឹះ -->
                         <section class="info-card">
@@ -487,60 +531,77 @@
                         <section class="info-card">
                             <h4>ព័ត៌មានទំនាក់ទំនង</h4>
                             <div class="contact-line"><span>🏛️</span>
-                                <div><small>សាកលវិទ្យាល័យ</small><b>សាកលវិទ្យាល័យអាមេរិកាំង</b></div>
+                                <div><small>សាកលវិទ្យាល័យ</small><b>សាកលវិទ្យាល័យអន្តរជាតិ</b></div>
                             </div>
                             <div class="contact-line"><span>📍</span>
-                                <div><small>ទីតាំង</small><b>អាគារលេខ ២៧៨H, ផ្លូវ ២០១R ភូមិក្រោលគោ,
-                                        សង្កាត់គីទ្បូម៉ែត្រលេខ៦,ខណ្ឌឬស្សីកែវ, រាជធានីភ្នំពេញ</b>
+                                <div><small>ទីតាំង</small><b>អាគារលេខ ៨៩-៩១-៩៣, ផ្លូវ ១០១១,
+                                        សង្កាត់ភ្នំពេញថ្មី,ខណ្ឌសែនសុខ, រាជធានីភ្នំពេញ</b>
                                 </div>
                             </div>
                             <div class="contact-line"><span>🌐</span>
-                                <div><small>គេហទំព័រ</small><a href="https://www.rufa.edu.kh/" target="_blank"
-                                        rel="noopener">www.rufa.edu.kh ↗</a></div>
+                                <div><small>គេហទំព័រ</small><a href="https://www.iu.edu.kh/?keyCode=KH" target="_blank"
+                                        rel="noopener">www.iu.edu.kh ↗</a></div>
                             </div>
                         </section>
                     </aside>
                     <!-- ប្រអប់លម្អិតអាហារូបករណ៍ (រត់ទទឹងធំទូលាយ) -->
                     <article class="scholarship-info">
-                        <h1 class="scholarship-heading">Paragon International University — អាហារូបករណ៍របស់សម្ដេចតេជោ
-                            ហ៊ុន សែន និងសម្ដេចកិត្តិព្រឹទ្ធបណ្ឌិត</h1>
-                        <p class="scholarship-lead">ថ្នាក់បរិញ្ញាបត្រ សម្រាប់ឆ្នាំសិក្សា ២០២៦–២០២៧ ចំនួន ១៥ កន្លែង
-                            ដោយឆ្លងកាត់ការប្រឡង។</p>
-
-                        <div class="scholarship-tags">
-                            <span>✍🏻 សិស្សនិទ្ទេស A ចំនួន ១០ កន្លែង</span>
-                            <span>✍🏻 សិស្សនិទ្ទេស B ចំនួន ៥ កន្លែង</span>
-                        </div>
-
+                        <h1 class="scholarship-heading">អាហារូបករណ៍សាកលវិទ្យាល័យអន្តរជាតិ ៥០%</h1>
                         <section class="scholarship-section">
-                            <h5>🎓 លក្ខខណ្ឌនៃការជ្រើសរើស</h5>
+                            <h5><i class="bi bi-info-circle-fill text-primary-emphasis me-2"></i> អំពីសាកលវិទ្យាល័យ
+                                អន្តរជាតិ</h5>
                             <ul class="check-list">
-                                <li>បេក្ខជនដែលបានប្រឡងជាប់សញ្ញាបត្រមធ្យមសិក្សាទុតិយភូមិ ឆ្នាំ២០២៥–២០២៦ ដោយទទួលបាននិទ្ទេស
-                                    A ឬ B។</li>
-                                <li>មិនមែនជាសិស្សដែលបានដាក់ពាក្យស្នើសុំអាហារូបករណ៍ពីសាកលវិទ្យាល័យអន្តរជាតិផារ៉ាហ្គនដោយផ្ទាល់។
-                                    ករណីដាក់ពាក្យដោយផ្ទាល់ មិនត្រូវបានយកមកពិចារណាក្នុងអាហារូបករណ៍នេះទេ។</li>
-                                <li>មិនមែនជាសិស្ស ឬនិស្សិតដែលបានចុះឈ្មោះចូលសិក្សា
-                                    ឬកំពុងសិក្សានៅសាកលវិទ្យាល័យអន្តរជាតិផារ៉ាហ្គន។</li>
-                                <li>មានឆន្ទៈពិតប្រាកដក្នុងការបន្តការសិក្សា និងខិតខំរៀនសូត្រ។</li>
-                                <li>គោរពតាមការណែនាំ និងព្រមទទួលយកលក្ខខណ្ឌរបស់គណៈកម្មាធិការអាហារូបករណ៍ និងសាកលវិទ្យាល័យ។
-                                </li>
+                                <li>សាកលវិទ្យាល័យ អន្តរជាតិ (IU) គឺជាសាកលវិទ្យាល័យឯកជនឈានមុខគេមួយនៅកម្ពុជា
+                                    ដែលល្បីល្បាញខ្លាំងលើការបណ្តុះបណ្តាលផ្នែក វិទ្យាសាស្ត្រសុខាភិបាល (វេជ្ជសាស្ត្រ
+                                    ឱសថសាស្ត្រ ទន្តសាស្ត្រ គិលានុបដ្ឋាក ឆ្មប...) រួមជាមួយមហាវិទ្យាល័យវិទ្យាសាស្ត្រ
+                                    បច្ចេកវិទ្យា និងវិទ្យាសាស្ត្រសង្គមផ្សេងទៀត។</li>
+                                <li>ទស្សនវិស័យរបស់សាកលវិទ្យាល័យ គឺផ្តោតលើការបណ្តុះបណ្តាលធនធានមនុស្សប្រកបដោយគុណភាព
+                                    ក្រមសីលធម៌វិជ្ជាជីវៈ និងជំនាញអនុវត្តជាក់ស្តែង («ជាសាកលវិទ្យាល័យ
+                                    ដើម្បីភាពជោគជ័យក្នុងអាជីព»)។</li>
                             </ul>
                         </section>
                         <section class="scholarship-section">
-                            <h5>🎓 អំពីជំនាញ និងព័ត៌មានទាក់ទងនឹងគ្រឹះស្ថានឧត្តមសិក្សា</h5>
-                            <p><strong>ចំនួនអាហារូបករណ៍៖</strong></p>
+                            <h5>🎓 លក្ខខណ្ឌនៃការជ្រើសរើស</h5>
                             <ul class="check-list">
-                                <li>សិស្សនិទ្ទេស A ចំនួន ១០ កន្លែង</li>
-                                <li>សិស្សនិទ្ទេស B ចំនួន ៥ កន្លែង</li>
+                                <li>ត្រូវជាសិស្សដែលបានប្រឡងជាប់សញ្ញាបត្រមធ្យមសិក្សាទុតិយភូមិ (បាក់ឌុប) ឬសញ្ញាបត្រសមមូល
+                                    (សម្រាប់ថ្នាក់បរិញ្ញាបត្ររង អាចទទួលយកសិស្សធ្លាក់បាក់ឌុប ឬជាប់បាក់ឌុប
+                                    តាមកម្រិតជំនាញនីមួយៗ)។</li>
+                                <li>សម្រាប់ថ្នាក់បរិញ្ញាបត្រ និងវេជ្ជបណ្ឌិតលើជំនាញវិទ្យាសាស្ត្រសុខាភិបាល (ដូចជា
+                                    ឱសថសាស្ត្រ ទន្តបណ្ឌិត គិលានុបដ្ឋាក ឆ្មប) បេក្ខជនត្រូវឆ្លងកាត់
+                                    ការប្រឡងជ្រើសរើសថ្នាក់ជាតិ ដែលរៀបចំដោយក្រសួងសុខាភិបាល និងក្រសួងអប់រំ យុវជន និងកីឡា
+                                    (លើមុខវិជ្ជា ជីវវិទ្យា គីមីវិទ្យា និងគណិតវិទ្យា)។</li>
                             </ul>
-                            <p> <strong>ផ្ដល់ជូនជំនាញ: </strong>ស្ថាបត្យកម្ម, ស្ថាបត្យកម្មផ្ទៃក្នុង,
-                                វិស្វកម្មសំណង់សុីវិល, វិស្វកម្មឧស្សាហ៍កម្ម, វិទ្យាសាស្រ្ដកុំព្យូទ័រ, សិល្ប:ឌីជីថល
-                                និងការរចនា, គ្រប់គ្រងប្រពន្ធ័ព័ត៌មាន, ធនាគារ និងហិរញ្ញវត្ថុ, គ្រប់គ្រងពាណិជ្ជកម្ម,
-                                សេដ្ឋកិច្ច, ភស្ដុភារ និងពាណិជ្ជកម្មអន្ដរជាតិ, ទំនាក់ទំនងអន្ដរជាតិ, គណិតវិទ្យា
-                                និងវិទ្យាសាស្រ្ដទិន្នន័យ, គ្រប់គ្រងប្រពន្ធ័ផ្សព្វផ្សាយ និង ទំនាក់ទំនង។ </p>
-                            <p> </p>
-                            <p><strong>📅 ថ្ងៃផុតកំណត់: </strong>ត្រឹមថ្ងៃទី៤ ខែតុលា ឆ្នាំ 2026 វេលាម៉ោង ១៧:០០ នាទី
-                                ជាកំហិត</p>
+                        </section>
+                        <section class="scholarship-section">
+                            <h5>🎓 អំពីជំនាញដែលអាចជ្រើសរើសបាន</h5>
+                            <p class="scholarship-lead">ក្រៅពីជំនាញវិទ្យាសាស្ត្រសុខាភិបាលទាំង ៩ លើផ្ទាំងផ្សព្វផ្សាយ
+                                (ឱសថសាស្ត្រ គិលានុបដ្ឋាក ទន្តបណ្ឌិត ឆ្មប មន្ទីរពិសោធន៍វេជ្ជសាស្ត្រ ទន្តគិលានុបដ្ឋាក
+                                វិទ្យុសាស្ត្រ) សាកលវិទ្យាល័យ IU ក៏មានបណ្តុះបណ្តាលលើមហាវិទ្យាល័យផ្សេងទៀតរួមមាន៖</p>
+                            <p><strong>មហាវិទ្យាល័យ វិទ្យាសាស្ត្រ និងបច្ចេកវិទ្យា៖</strong></p>
+                            <ul class="check-list">
+                                <li>វិទ្យាសាស្ត្រកុំព្យូទ័រ</li>
+                                <li>ព័ត៌មានវិទ្យា</li>
+                                <li>វិស្វកម្មសំណង់ស៊ីវិល</li>
+                                <li>ស្ថាបត្យកម្ម</li>
+                            </ul>
+                            <p> <strong>មហាវិទ្យាល័យ វិទ្យាល័យធុរកិច្ច និងសេដ្ឋកិច្ច៖</strong></p>
+                            <ul class="check-list">
+                                <li>គ្រប់គ្រងធុរកិច្ច</li>
+                                <li>គណនេយ្យ និងហិរញ្ញវត្ថុ</li>
+                                <li>ធនាគារ</li>
+                            </ul>
+                            <p> <strong>មហាវិទ្យាល័យ នីតិសាស្ត្រ និងវិទ្យាសាស្ត្រសង្គម៖</strong></p>
+                            <ul class="check-list">
+                                <li>នីតិសាស្ត្រ</li>
+                                <li>ទំនាក់ទំនងអន្តរជាតិ</li>
+                            </ul>
+                            <span>
+                                <hr>
+                                <h5 class="py-2"><strong>📅 ថ្ងៃផុតកំណត់: </strong>ត្រឹមថ្ងៃទី៦ ខែធ្នូ ឆ្នាំ 2026
+                                    វេលាម៉ោង ១៧:០០ នាទី
+                                    ជាកំហិត</h5>
+                                <hr>
+                            </span>
                         </section>
 
                         <a href="https://reg.amt.live/en/web/signup" target="_blank" rel="noopener"
