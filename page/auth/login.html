@@ -26,6 +26,11 @@
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
 </head>
 <style>
+    body{
+        h1, h2, h3, h4, h5, h6, p, a {
+    font-family: 'Kantumruy Pro', 'Noto Sans Khmer', 'Poppins', sans-serif;
+}
+    }
     .logo-position {
         position: absolute;
         top: 10px;
@@ -58,11 +63,11 @@
                 <h1>ចូលគណនី</h1>
 
                 <div class="input-box">
-                    <input type="email" placeholder="Email" required>
+                    <input type="email" placeholder="បញ្ចូលអ៊ីមែល" required>
                     <i class="fa-solid fa-envelope"></i>
                 </div>
                 <div class="input-box">
-                    <input type="password" placeholder="Password" required>
+                    <input type="password" placeholder="បញ្ចូលពាក្យសម្ងាត់" required>
                     <i class="fa-solid fa-lock"></i>
                 </div>
                 <div class="forgot-link">
@@ -80,26 +85,26 @@
                 style="width:100px ;height: 50px; object-fit: cover;">
 
             <form action="#">
-                <h1>Registration</h1>
+                <h1>បង្កើតគណនីថ្មី</h1>
 
                 <div class="input-box">
-                    <input type="text" placeholder="Username" required>
+                    <input type="text" placeholder="ឈ្មោះអ្នកប្រើប្រាស់" required>
                     <i class="fa-solid fa-user"></i>
                 </div>
 
                 <div class="input-box">
-                    <input type="email" placeholder="Email" required>
+                    <input type="email" placeholder="បញ្ចូលអ៊ីមែល" required>
                     <i class="fa-solid fa-envelope"></i>
                 </div>
 
                 <div class="input-box">
-                    <input type="password" placeholder="Password" required>
+                    <input type="password" placeholder="បញ្ចូលពាក្យសម្ងាត់" required>
                     <i class="fa-solid fa-lock"></i>
                 </div>
 
-                <button type="submit" class="btn"></button>
+                <button type="submit" class="btn">ចុះឈ្មោះ</button>
 
-                <p class="text-center">or register with social platforms</p>
+                <p class="text-center">ឬចុះឈ្មោះតាមរយៈគណនីបណ្ដាញសង្គម</p>
 
                 <div class="social-icons">
                     <a href="#" aria-label="Google"><i class="fa-brands fa-google"></i></a>
@@ -109,29 +114,28 @@
             </form>
         </div>
 
-
         <!-- Forgot Password Form -->
         <div class="form-box forgot-password">
             <form id="forgotForm">
-                <h1>Forgot Password?</h1>
+                <h1>ភ្លេចពាក្យសម្ងាត់មែនទេ?</h1>
 
                 <p class="text-center">
-                    Enter your email to reset your password.
+                    សូមបញ្ចូលអ៊ីមែលរបស់អ្នក ដើម្បីកំណត់ពាក្យសម្ងាត់ឡើងវិញ។
                 </p>
 
                 <div class="input-box">
-                    <input type="email" id="resetEmail" placeholder="Enter your Email" required>
+                    <input type="email" id="resetEmail" placeholder="បញ្ចូលអ៊ីមែលរបស់អ្នក" required>
                     <i class="fa-solid fa-envelope"></i>
                 </div>
 
                 <button type="submit" class="btn">
-                    <a href="forget-password.html">Reset Password</a>
+                    <a href="forget-password.html">កំណត់ពាក្យសម្ងាត់ឡើងវិញ</a>
                 </button>
 
                 <div class="forgot-link">
                     <a href="#" class="back-login-btn">
                         <i class="fa-solid fa-arrow-left mt-4"></i>
-                        Back to Login
+                        ត្រឡប់ទៅទំព័រចូលគណនី
                     </a>
                 </div>
 
@@ -139,22 +143,21 @@
             </form>
         </div>
 
-
         <!-- Toggle Box -->
         <div class="toggle-box">
 
             <!-- Left Panel -->
             <div class="toggle-panel toggle-left">
-                <h1>Hello, Welcome!</h1>
-                <p>Don't have an account?</p>
-                <button type="button" class="btn register-btn">Register</button>
+                <h1>សួស្តី! សូមស្វាគមន៍!</h1>
+                <p>មិនទាន់មានគណនីមែនទេ?</p>
+                <button type="button" class="btn register-btn">ចុះឈ្មោះ</button>
             </div>
 
             <!-- Right Panel -->
             <div class="toggle-panel toggle-right">
-                <h1>Welcome Back!</h1>
-                <p>Already have an account?</p>
-                <button type="button" class="btn login-btn">Login</button>
+                <h1>សូមស្វាគមន៍ការត្រឡប់មកវិញ!</h1>
+                <p>មានគណនីរួចហើយមែនទេ?</p>
+                <button type="button" class="btn login-btn">ចូលគណនី</button>
             </div>
 
         </div>
