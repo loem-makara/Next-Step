@@ -302,8 +302,32 @@
 <body>
     <!-- ================= NAVBAR ================= -->
     <header>
-        <!-- ================= NAVBAR ================= -->
-    <header>
+            <nav class="navbar navbar-expand-lg bg-light sticky-top py-1">
+                <div class="container">
+
+                    <!-- Logo -->
+                    <a class="navbar-brand" href="home-page.html">
+                        <img src="../asset/css/photo/logo.png" alt="LOGO" class="logo">
+                    </a>
+
+                    <!-- Mobile Toggle -->
+                    <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas"
+                        data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar"
+                        aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+
+                    <!-- Navbar Menu -->
+                    <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasNavbar"
+                        aria-labelledby="offcanvasNavbarLabel">
+
+                        <div class="offcanvas-header">
+                            <a class="navbar-brand" href="home-page.html">
+                                <img src="../asset/css/photo/logo.png" alt="LOGO" class="logo">
+                            </a>
+                            <button type="button" class="btn-close" data-bs-dismiss="offcanvas"
+                                aria-label="Close"></button>
+                        </div>
 
         <nav class="navbar navbar-expand-lg bg-light sticky-top py-1">
             <div class="container">
@@ -350,88 +374,12 @@
                                 </a>
                             </li>
 
-                            <!-- Skill -->
-                            <li class="nav-item">
-                                <a class="nav-link" href="skill.html">
-                                    <i class="bi bi-tools"></i>
-                                    ជំនាញ
-                                </a>
-                            </li>
-
-                            <!-- Scholarship Dropdown -->
-                            <li class="nav-item dropdown">
-                                <a class="nav-link dropdown-toggle" href="scholoship.html" role="button"
-                                    data-bs-toggle="dropdown" aria-expanded="false">
-                                    <i class="bi bi-mortarboard"></i>
-                                    អាហារូបករណ៍
-                                </a>
-
-                                <ul class="dropdown-menu">
-                                    <li>
-                                        <a class="dropdown-item border-bottom border-secondary-subtle"
-                                            href="somdach.html">
-                                            អាហារូបករណ៍ សម្ដេចតេជោ
-                                        </a>
-                                    </li>
-                                    <li>
-                                        <a class="dropdown-item border-bottom border-secondary-subtle"
-                                            href="university.html">
-                                            សាកលវិទ្យាល័យ
-                                        </a>
-                                    </li>
-                                    <li>
-                                        <a class="dropdown-item" href="ministry-of-edu.html">
-                                            ក្រសួងអប់រំ យុវជន និងកីឡា
-                                        </a>
-                                    </li>
-                                </ul>
-                            </li>
-
-                            <!-- About -->
-                            <li class="nav-item">
-                                <a class="nav-link" href="about-us.html">
-                                    <i class="bi bi-info-circle"></i>
-                                    អំពីយើង
-                                </a>
-                            </li>
-
-                        </ul>
-
-                        <!-- Right Icons and Button -->
-                        <div class="navbar-actions d-flex align-items-center gap-3 ">
-
-                            <div class="search-container">
-                                <input type="text" class="search-input" placeholder="Type to search...">
-
-                                <button class="search-icon-btn" aria-label="Search">
-                                    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                                        <path
-                                            d="M10.5 3a7.5 7.5 0 1 0 5.035 13.064l5.258 5.258 1.414-1.414-5.258-5.258A7.5 7.5 0 0 0 10.5 3zm0 2a5.5 5.5 0 1 1 0 11 5.5 5.5 0 0 1 0-11z" />
-                                    </svg>
-                                </button>
-                            </div>
-
-                            <div class="dropdown">
-                                <a href="#" class="nav-icon" aria-label="Notifications" data-bs-toggle="dropdown"
-                                    aria-expanded="false">
-                                    <i class="bi bi-bell"></i>
-                                </a>
-
-                                <ul class="dropdown-menu ">
-                                    <li>
-                                        <h6 class="dropdown-header">Notifications</h6>
-                                    </li>
-                                    <li><a class="dropdown-item" href="#">MKR</a></li>
-                                    <li><a class="dropdown-item" href="#">Lmkr</a></li>
-                                </ul>
-                            </div>
-
-                            <!-- User Authentication -->
-                            <div id="authArea" class="d-flex align-items-center gap-2">
-                                <!-- <div>
-                                    <img src="../asset/css/photo/profile.png" alt="" class="rounded-circle"
-                                        style="width: 40px;height: 40px;object-fit: cover;">
-                                </div> -->
+                                <!-- User Authentication -->
+                                <div id="authArea" class="d-flex align-items-center gap-2">
+                                    <div>
+                                        <img src="../asset/css/photo/profile.png" alt="" class="rounded-circle"
+                                            style="width: 40px;height: 40px;object-fit: cover;">
+                                    </div>
 
                                 <!-- After Login -->
                                 <div id="userMenu" class="d-flex align-items-center gap-3">
@@ -512,7 +460,7 @@
                         </div>
                         <!-- ប្រអប់គន្លឹះ -->
                         <section class="info-card">
-                            <h4>💡 គន្លឹះសម្រាប់អ្នកដាក់ពាក្យ</h4>
+                            <h4><i class="bi bi-lightbulb-fill text-primary"></i> គន្លឹះសម្រាប់អ្នកដាក់ពាក្យ</h4>
                             <ul class="check-list">
                                 <li>អានលក្ខខណ្ឌជ្រើសរើសឱ្យបានច្បាស់លាស់។</li>
                                 <li>រៀបចំឯកសារចាំបាច់ជាមុន។</li>
@@ -523,15 +471,15 @@
                         <!-- ប្រអប់ទំនាក់ទំនង -->
                         <section class="info-card">
                             <h4>ព័ត៌មានទំនាក់ទំនង</h4>
-                            <div class="contact-line"><span>🏛️</span>
+                            <div class="contact-line"><span><i class="bi bi-bank2 text-primary"></i></span>
                                 <div><small>សាកលវិទ្យាល័យ</small><b>សាកលវិទ្យាល័យភ្នំពេញអន្តរជាតិ</b></div>
                             </div>
-                            <div class="contact-line"><span>📍</span>
+                            <div class="contact-line"><span><i class="bi bi-geo-fill text-primary"></i></span>
                                 <div><small>ទីតាំង</small><b>អាគារលេខ ៣៦, ផ្លូវលេខ ១៦៩,
                                         សង្កាត់វាលវង់,ខណ្ឌ៧មករា, រាជធានីភ្នំពេញ</b>
                                 </div>
                             </div>
-                            <div class="contact-line"><span>🌐</span>
+                            <div class="contact-line"><span><i class="bi bi-globe text-primary"></i></span>
                                 <div><small>គេហទំព័រ</small><a href="https://ppiu.edu.kh/" target="_blank"
                                         rel="noopener">www.ppiu.edu.kh ↗</a></div>
                             </div>
@@ -541,9 +489,9 @@
                     <article class="scholarship-info">
                         <h1 class="scholarship-heading">សាកលវិទ្យាល័យភ្នំពេញអន្តរជាតិ </h1>
                         <div class="scholarship-tags">
-                            <span>✍🏻 សិស្សនិទ្ទេស A ចំនួន ៣០នាក់(១០០%)</span>
-                            <span>✍🏻 សិស្សនិទ្ទេស B ចំនួន ៥០នាក់(៥០%)</span>
-                            <span>✍🏻 សិស្សនិទ្ទេស C ចំនួន ១០០នាក់(៣០%)</span>
+                            <span><i class="bi bi-check2-circle text-primary"></i> សិស្សនិទ្ទេស A ចំនួន ៣០នាក់(១០០%)</span>
+                            <span><i class="bi bi-check2-circle text-primary"></i> សិស្សនិទ្ទេស B ចំនួន ៥០នាក់(៥០%)</span>
+                            <span><i class="bi bi-check2-circle text-primary"></i> សិស្សនិទ្ទេស C ចំនួន ១០០នាក់(៣០%)</span>
                         </div>
                         <section class="scholarship-section">
                             <h5><i class="bi bi-info-circle-fill text-primary-emphasis me-2"></i>
@@ -559,7 +507,7 @@
                             </ul>
                         </section>
                         <section class="scholarship-section">
-                            <h5>🎓 លក្ខខណ្ឌនៃការជ្រើសរើស</h5>
+                            <h5><i class="bi bi-mortarboard-fill text-primary"></i> លក្ខខណ្ឌនៃការជ្រើសរើស</h5>
                             <ul class="check-list">
                                 <li>បេក្ខជនដែលបានប្រឡងជាប់សញ្ញាបត្រមធ្យមសិក្សាទុតិយភូមិ គ្រប់ឆ្នាំសិក្សា
                                     ដែលទទួលបាននិទ្ទេស A,B,C</li>
@@ -567,7 +515,7 @@
                             </ul>
                         </section>
                         <section class="scholarship-section">
-                            <h5>🎓 អំពីជំនាញដែលអាចជ្រើសរើសបាន</h5>
+                            <h5><i class="bi bi-mortarboard-fill text-primary"></i> អំពីជំនាញដែលអាចជ្រើសរើសបាន</h5>
                             <p><strong>មហាវិទ្យាល័យ វិទ្យាសាស្ត្រ និងបច្ចេកវិទ្យាព័ត៌មាន៖</strong></p>
                             <ul class="check-list">
                                 <li>វិទ្យាសាស្ត្រកុំព្យូទ័រ</li>
@@ -598,7 +546,7 @@
                             </ul>
                             <span>
                                 <hr>
-                                <h5 class="py-2"><strong>📅 ថ្ងៃផុតកំណត់: </strong>ត្រឹមថ្ងៃទី៦ ខែធ្នូ ឆ្នាំ 2026
+                                <h5 class="py-2"><strong><i class="bi bi-calendar-check text-primary"></i> ថ្ងៃផុតកំណត់: </strong>ត្រឹមថ្ងៃទី៦ ខែធ្នូ ឆ្នាំ 2026
                                     វេលាម៉ោង ១៧:០០ នាទី
                                     ជាកំហិត</h5>
                                 <hr>
@@ -607,7 +555,7 @@
 
                         <a href="https://reg.amt.live/en/web/signup" target="_blank" rel="noopener"
                             class="scholarship-apply">
-                            📝 ដាក់ពាក្យឥឡូវនេះ <i class="bi bi-arrow-right"></i>
+                            <i class="bi bi-list-check text-white"></i> ដាក់ពាក្យឥឡូវនេះ <i class="bi bi-arrow-right text-white"></i>
                         </a>
                         <div class="scholarship-note">សូមពិនិត្យលក្ខខណ្ឌ
                             និងកាលបរិច្ឆេទដាក់ពាក្យនៅក្នុងសេចក្តីប្រកាសផ្លូវការមុនពេលដាក់ពាក្យ។</div>
@@ -615,7 +563,6 @@
                 </div>
             </section>
         </main>
-    </header>
     <!-- Footer -->
     <div id="footer"></div>
 
@@ -666,7 +613,7 @@
 
     <!-- Bootstrap JS -->
     <!-- ONLY ONE Bootstrap JS -->
-    <script src="asset/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="../asset/bootstrap/js/bootstrap.bundle.min.js"></script>
     <script>
         AOS.init({
 

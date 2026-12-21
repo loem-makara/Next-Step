@@ -276,6 +276,7 @@
         padding-left: 12px;
         margin-bottom: 18px;
     }
+
     .breadcrumb {
         padding: 0 16px;
         margin-top: 17px;
@@ -320,9 +321,6 @@
 <body>
     <!-- ================= NAVBAR ================= -->
     <header>
-       <!-- ================= NAVBAR ================= -->
-    <header>
-
         <nav class="navbar navbar-expand-lg bg-light sticky-top py-1">
             <div class="container">
 
@@ -361,6 +359,7 @@
                                 </a>
                             </li>
 
+                            <!-- UNIVERSITY -->
                             <li class="nav-item">
                                 <a class="nav-link" href="university-navbar.html">
                                     <i class="bi bi-building"></i>
@@ -429,55 +428,45 @@
                                 </button>
                             </div>
 
-                            <div class="dropdown">
-                                <a href="#" class="nav-icon" aria-label="Notifications" data-bs-toggle="dropdown"
-                                    aria-expanded="false">
-                                    <i class="bi bi-bell"></i>
-                                </a>
-
-                                <ul class="dropdown-menu ">
-                                    <li>
-                                        <h6 class="dropdown-header">Notifications</h6>
-                                    </li>
-                                    <li><a class="dropdown-item" href="#">MKR</a></li>
-                                    <li><a class="dropdown-item" href="#">Lmkr</a></li>
-                                </ul>
-                            </div>
+                            <a href="notification.html" class="nav-icon" aria-label="Notifications">
+                                <i class="bi bi-bell"></i>
+                            </a>
 
                             <!-- User Authentication -->
                             <div id="authArea" class="d-flex align-items-center gap-2">
-                                <!-- <div>
+                                <div>
                                     <img src="../asset/css/photo/profile.png" alt="" class="rounded-circle"
                                         style="width: 40px;height: 40px;object-fit: cover;">
-                                </div> -->
+                                </div>
 
                                 <!-- After Login -->
-                                <div id="userMenu" class="d-flex align-items-center gap-3">
+                                <div id="userMenu" class="d-none align-items-center gap-3">
 
-                                    <!-- Profile Dropdown -->
+                                    <!-- Notification -->
+                                    <a href="#" class="text-dark position-relative">
+                                        <i class="bi bi-bell fs-5"></i>
+                                    </a>
+
                                     <!-- Profile Dropdown -->
                                     <div class="dropdown">
 
-                                        <button class="btn border-0 d-flex align-items-center gap-2" type="button"
-                                            id="profileDropdown" data-bs-toggle="dropdown" aria-expanded="false">
+                                        <button class="btn border-0 dropdown-toggle d-flex
+                                                align-items-center gap-2" data-bs-toggle="dropdown">
 
-                                            <img id="userPhoto" src="../asset/css/photo/profile.png" class="rounded-circle"
+                                            <img id="userPhoto" src="https://placehold.co/40x40" class="rounded-circle"
                                                 width="38" height="38" style="object-fit: cover;">
 
-                                            <!-- <span id="userName">User</span>
+                                            <span id="userName">User</span>
 
-                                            <i class="bi bi-chevron-down"></i> -->
                                         </button>
 
-                                        <!-- Dropdown Menu -->
-                                        <ul class="dropdown-menu  shadow"
-                                            aria-labelledby="profileDropdown">
+                                        <ul class="dropdown-menu dropdown-menu-end">
 
                                             <li class="px-3 py-2">
-                                                <strong id="profileName">អ្នកប្រើប្រាស់</strong>
+                                                <strong id="profileName">User</strong>
                                                 <br>
                                                 <small id="profileEmail" class="text-muted">
-                                                  makara@gmail.com
+                                                    user@gmail.com
                                                 </small>
                                             </li>
 
@@ -485,21 +474,28 @@
                                                 <hr class="dropdown-divider">
                                             </li>
 
-                                            <!-- <li>
+                                            <li>
                                                 <a class="dropdown-item" href="profile.html">
                                                     <i class="bi bi-person me-2"></i>
                                                     My Profile
                                                 </a>
-                                            </li> -->
+                                            </li>
 
-                                            <!-- <li>
+                                            <li>
+                                                <a class="dropdown-item" href="saved.html">
+                                                    <i class="bi bi-bookmark me-2"></i>
+                                                    Saved Universities
+                                                </a>
+                                            </li>
+
+                                            <li>
                                                 <hr class="dropdown-divider">
-                                            </li> -->
+                                            </li>
 
                                             <li>
                                                 <button class="dropdown-item text-danger" id="logoutBtn">
                                                     <i class="bi bi-box-arrow-right me-2"></i>
-                                                    ចាកចេញ
+                                                    Logout
                                                 </button>
                                             </li>
 
@@ -513,162 +509,161 @@
                 </div>
             </div>
         </nav>
-
-
     </header>
-        <main>
-            <section class="scholarship-page">
-                <div class="breadcrumb"><a href="home-page.html">ទំព័រដើម</a><span>›</span><a
-                        href="ministry-of-edu.html">អាហារូបករណ៍ក្រសួងអប់រំ យុវជន
-                        និងកីឡា</a><span>›</span><span>សាកលវិទ្យាល័យភូមិន្ទវិចិត្រសិល្បៈ</span></div>
-                <div class="scholarship-layout">
-                    <!-- ជួរឈរបញ្ឈរចុះក្រោម (Poster + គន្លឹះ + ទំនាក់ទំនង) -->
-                    <aside class="scholarship-sidebar">
-                        <!-- ប្រអប់ Poster -->
-                        <div class="scholarship-poster">
-                            <img src="../asset/css/photo/Rufa_logo.jpg" alt="Poster អាហារូបករណ៍">
+    <main>
+        <section class="scholarship-page">
+            <div class="breadcrumb"><a href="home-page.html">ទំព័រដើម</a><span>›</span><a
+                    href="ministry-of-edu.html">អាហារូបករណ៍ក្រសួងអប់រំ យុវជន
+                    និងកីឡា</a><span>›</span><span>សាកលវិទ្យាល័យភូមិន្ទវិចិត្រសិល្បៈ</span></div>
+            <div class="scholarship-layout">
+                <!-- ជួរឈរបញ្ឈរចុះក្រោម (Poster + គន្លឹះ + ទំនាក់ទំនង) -->
+                <aside class="scholarship-sidebar">
+                    <!-- ប្រអប់ Poster -->
+                    <div class="scholarship-poster">
+                        <img src="../asset/css/photo/Rufa_logo.jpg" alt="Poster អាហារូបករណ៍">
+                    </div>
+                    <!-- ប្រអប់គន្លឹះ -->
+                    <section class="info-card">
+                        <h4><i class="bi bi-lightbulb-fill text-primary"></i>
+                            គន្លឹះសម្រាប់អ្នកដាក់ពាក្យអាហារូបករណ៍ក្រសួងអប់រំ យុវជន និងកីឡា</h4>
+                        <ul class="check-list">
+                            <li>សិស្សទូទៅ ចំនួន ៦២០៦នាក់</li>
+                            <li>សិស្សអាទិភាពនារី ចំនួន ១៥០៣នាក់</li>
+                            <li>សិស្សអាទិភាពក្រីក្រ ចំនួន ១៩១៩នាក់</li>
+                            <li>សិស្សអាទិភាពតំបន់ជួបការលំបាក ចំនួន ៩២៥នាក់</li>
+                            <li>អាទិភាពសិស្សពូកែទូទាំងប្រទេសផ្នែក គណិតវិទ្យា រូបវិទ្យា និងអក្សរសាស្ត្រខ្មែរ</li>
+                            <li>អាទិភាពសិស្សថ្នាក់ ពីរភាសាបារាំង-ខ្មែរ</li>
+                            <li>អាទិភាពសិស្សពិការ</li>
+                        </ul>
+                    </section>
+                    <!-- ប្រអប់ទំនាក់ទំនង -->
+                    <section class="info-card">
+                        <h4>ព័ត៌មានទំនាក់ទំនង</h4>
+                        <div class="contact-line"><span><i class="bi bi-bank2 text-primary"></i></span>
+                            <div><small>សាកលវិទ្យាល័យ</small><b>សាកលវិទ្យាល័យភូមិន្ទវិចិត្រសិល្បៈ</b></div>
                         </div>
-                        <!-- ប្រអប់គន្លឹះ -->
-                        <section class="info-card">
-                            <h4>💡 គន្លឹះសម្រាប់អ្នកដាក់ពាក្យអាហារូបករណ៍ក្រសួងអប់រំ យុវជន និងកីឡា</h4>
-                            <ul class="check-list">
-                                <li>សិស្សទូទៅ ចំនួន ៦២០៦នាក់</li>
-                                <li>សិស្សអាទិភាពនារី ចំនួន ១៥០៣នាក់</li>
-                                <li>សិស្សអាទិភាពក្រីក្រ ចំនួន ១៩១៩នាក់</li>
-                                <li>សិស្សអាទិភាពតំបន់ជួបការលំបាក ចំនួន ៩២៥នាក់</li>
-                                <li>អាទិភាពសិស្សពូកែទូទាំងប្រទេសផ្នែក គណិតវិទ្យា រូបវិទ្យា និងអក្សរសាស្ត្រខ្មែរ</li>
-                                <li>អាទិភាពសិស្សថ្នាក់ ពីរភាសាបារាំង-ខ្មែរ</li>
-                                <li>អាទិភាពសិស្សពិការ</li>
-                            </ul>
-                        </section>
-                        <!-- ប្រអប់ទំនាក់ទំនង -->
-                        <section class="info-card">
-                            <h4>ព័ត៌មានទំនាក់ទំនង</h4>
-                            <div class="contact-line"><span>🏛️</span>
-                                <div><small>សាកលវិទ្យាល័យ</small><b>សាកលវិទ្យាល័យភូមិន្ទវិចិត្រសិល្បៈ</b></div>
+                        <div class="contact-line"><span><i class="bi bi-geo-fill text-primary"></i></span>
+                            <div><small>ទីតាំង</small><b>ផ្លូវលេខ១៩,អាគារលេខ៧២ ផ្លូវកាច់ជ្រុងព្រះអង្គយុគន្ធរ
+                                    ,សង្កាត់ជ័យជំនះ,ខណ្ឌដូនពេញ, រាជធានីភ្នំពេញ</b>
                             </div>
-                            <div class="contact-line"><span>📍</span>
-                                <div><small>ទីតាំង</small><b>ផ្លូវលេខ១៩,អាគារលេខ៧២ ផ្លូវកាច់ជ្រុងព្រះអង្គយុគន្ធរ
-                                        ,សង្កាត់ជ័យជំនះ,ខណ្ឌដូនពេញ, រាជធានីភ្នំពេញ</b>
-                                </div>
-                            </div>
-                            <div class="contact-line"><span>🌐</span>
-                                <div><small>គេហទំព័រ</small><a href="https://www.rufa.edu.kh/" target="_blank"
-                                        rel="noopener">www.rufa.edu.kh ↗</a></div>
-                            </div>
-                        </section>
-                    </aside>
-                    <!-- ប្រអប់លម្អិតអាហារូបករណ៍ (រត់ទទឹងធំទូលាយ) -->
-                    <article class="scholarship-info">
-                        <div class="table-responsive">
-                            <table class="table table-hover table-bordered table-majors mb-0" id="majorsTable">
-                                <thead>
-                                    <tr>
-                                        <th style="width: 6%;">#</th>
-                                        <th style="width: 44%;">មុខជំនាញសិក្សា</th>
-                                        <th style="width: 18%;" class="text-center">ចំនួនសរុប</th>
-                                        <th style="width: 30%;">មុខវិជ្ជាគោល</th>
-                                    </tr>
-                                </thead>
-                                <tbody class="info-card">
-                                    <tr>
-                                        <td>៦៥</td>
-                                        <td>បុរាណវិទ្យា</td>
-                                        <td class="text-center"><span class="badge bg-success-subtle text-success">២៧១
-                                                នាក់</span></td>
-                                        <td>អក្សរសាស្ត្រខ្មែរ,ប្រវត្តិវិទ្យា</td>
-                                    </tr>
-                                    <tr>
-                                        <td>៦៦</td>
-                                        <td>ស្ថាបត្យកម្មនិងនគរោបនីយវិទ្យា</td>
-                                        <td class="text-center"><span class="badge bg-success-subtle text-success">៤៦០
-                                                នាក់</span></td>
-                                        <td>អក្សរសាស្ត្រខ្មែរ, រូបវិទ្យា</td>
-                                    </tr>
-                                    <tr>
-                                        <td>៦៧</td>
-                                        <td>តូរ្យតន្រ្តី(ឯកទេសតន្ត្រីបុរាណ)</td>
-                                        <td class="text-center"><span class="badge bg-success-subtle text-success">១៧៦
-                                                នាក់</span></td>
-                                        <td>អក្សរសាស្ត្រខ្មែរ,គណិតវិទ្យា</td>
-                                    </tr>
-                                    <tr>
-                                        <td>៦៨</td>
-                                        <td>តែងនិពន្ធ</td>
-                                        <td class="text-center"><span class="badge bg-success-subtle text-success">១១១
-                                                នាក់</span></td>
-                                        <td>អក្សរសាស្ត្រខ្មែរ,គណិតវិទ្យា</td>
-                                    </tr>
-                                    <tr>
-                                        <td>៦៩</td>
-                                        <td>គំនូរវិចិត្រកម្ម</td>
-                                        <td class="text-center"><span class="badge bg-success-subtle text-success">២២១
-                                                នាក់</span></td>
-                                        <td>អក្សរសាស្ត្រខ្មែរ,គណិតវិទ្យា</td>
-                                    </tr>
-                                    <tr>
-                                        <td>៧០</td>
-                                        <td>តុបតែងលម្អនៃស្ថាបត្យកម្ម</td>
-                                        <td class="text-center"><span class="badge bg-success-subtle text-success">៣៦១
-                                                នាក់</span></td>
-                                        <td>អក្សរសាស្ត្រខ្មែរ,គណិតវិទ្យា</td>
-                                    </tr>
-                                    <tr>
-                                        <td>៧១</td>
-                                        <td>ចម្លាក់</td>
-                                        <td class="text-center"><span class="badge bg-success-subtle text-success">១៥
-                                                នាក់</span></td>
-                                        <td>អក្សរសាស្ត្រខ្មែរ,គណិតវិទ្យា</td>
-                                    </tr>
-                                    <tr>
-                                        <td>៧២</td>
-                                        <td>គំនូរសារគមនាគមន៍</td>
-                                        <td class="text-center"><span class="badge bg-success-subtle text-success">១០៨
-                                                នាក់</span></td>
-                                        <td>អក្សរសាស្ត្រខ្មែរ,គណិតវិទ្យា</td>
-                                    </tr>
-                                    <tr>
-                                        <td>៧៣</td>
-                                        <td>សិល្បៈផ្តិតពុម្ព</td>
-                                        <td class="text-center"><span class="badge bg-success-subtle text-success">១៦
-                                                នាក់</span></td>
-                                        <td>អក្សរសាស្ត្រខ្មែរ,គណិតវិទ្យា</td>
-                                    </tr>
-                                </tbody>
-                            </table>
                         </div>
+                        <div class="contact-line"><span><i class="bi bi-globe text-primary"></i></span>
+                            <div><small>គេហទំព័រ</small><a href="https://www.rufa.edu.kh/" target="_blank"
+                                    rel="noopener">www.rufa.edu.kh ↗</a></div>
+                        </div>
+                    </section>
+                </aside>
+                <!-- ប្រអប់លម្អិតអាហារូបករណ៍ (រត់ទទឹងធំទូលាយ) -->
+                <article class="scholarship-info">
+                    <div class="table-responsive">
+                        <table class="table table-hover table-bordered table-majors mb-0" id="majorsTable">
+                            <thead>
+                                <tr>
+                                    <th style="width: 6%;">#</th>
+                                    <th style="width: 44%;">មុខជំនាញសិក្សា</th>
+                                    <th style="width: 18%;" class="text-center">ចំនួនសរុប</th>
+                                    <th style="width: 30%;">មុខវិជ្ជាគោល</th>
+                                </tr>
+                            </thead>
+                            <tbody class="info-card">
+                                <tr>
+                                    <td>៦៥</td>
+                                    <td>បុរាណវិទ្យា</td>
+                                    <td class="text-center"><span class="badge bg-success-subtle text-success">២៧១
+                                            នាក់</span></td>
+                                    <td>អក្សរសាស្ត្រខ្មែរ,ប្រវត្តិវិទ្យា</td>
+                                </tr>
+                                <tr>
+                                    <td>៦៦</td>
+                                    <td>ស្ថាបត្យកម្មនិងនគរោបនីយវិទ្យា</td>
+                                    <td class="text-center"><span class="badge bg-success-subtle text-success">៤៦០
+                                            នាក់</span></td>
+                                    <td>អក្សរសាស្ត្រខ្មែរ, រូបវិទ្យា</td>
+                                </tr>
+                                <tr>
+                                    <td>៦៧</td>
+                                    <td>តូរ្យតន្រ្តី(ឯកទេសតន្ត្រីបុរាណ)</td>
+                                    <td class="text-center"><span class="badge bg-success-subtle text-success">១៧៦
+                                            នាក់</span></td>
+                                    <td>អក្សរសាស្ត្រខ្មែរ,គណិតវិទ្យា</td>
+                                </tr>
+                                <tr>
+                                    <td>៦៨</td>
+                                    <td>តែងនិពន្ធ</td>
+                                    <td class="text-center"><span class="badge bg-success-subtle text-success">១១១
+                                            នាក់</span></td>
+                                    <td>អក្សរសាស្ត្រខ្មែរ,គណិតវិទ្យា</td>
+                                </tr>
+                                <tr>
+                                    <td>៦៩</td>
+                                    <td>គំនូរវិចិត្រកម្ម</td>
+                                    <td class="text-center"><span class="badge bg-success-subtle text-success">២២១
+                                            នាក់</span></td>
+                                    <td>អក្សរសាស្ត្រខ្មែរ,គណិតវិទ្យា</td>
+                                </tr>
+                                <tr>
+                                    <td>៧០</td>
+                                    <td>តុបតែងលម្អនៃស្ថាបត្យកម្ម</td>
+                                    <td class="text-center"><span class="badge bg-success-subtle text-success">៣៦១
+                                            នាក់</span></td>
+                                    <td>អក្សរសាស្ត្រខ្មែរ,គណិតវិទ្យា</td>
+                                </tr>
+                                <tr>
+                                    <td>៧១</td>
+                                    <td>ចម្លាក់</td>
+                                    <td class="text-center"><span class="badge bg-success-subtle text-success">១៥
+                                            នាក់</span></td>
+                                    <td>អក្សរសាស្ត្រខ្មែរ,គណិតវិទ្យា</td>
+                                </tr>
+                                <tr>
+                                    <td>៧២</td>
+                                    <td>គំនូរសារគមនាគមន៍</td>
+                                    <td class="text-center"><span class="badge bg-success-subtle text-success">១០៨
+                                            នាក់</span></td>
+                                    <td>អក្សរសាស្ត្រខ្មែរ,គណិតវិទ្យា</td>
+                                </tr>
+                                <tr>
+                                    <td>៧៣</td>
+                                    <td>សិល្បៈផ្តិតពុម្ព</td>
+                                    <td class="text-center"><span class="badge bg-success-subtle text-success">១៦
+                                            នាក់</span></td>
+                                    <td>អក្សរសាស្ត្រខ្មែរ,គណិតវិទ្យា</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
 
-                        <a href="https://reg.amt.live/en/web/signup" target="_blank" rel="noopener"
-                            class="scholarship-apply">
-                            📝 ដាក់ពាក្យឥឡូវនេះ <i class="bi bi-arrow-right"></i>
-                        </a>
-                        <div class="scholarship-note">សូមពិនិត្យលក្ខខណ្ឌ
-                            និងកាលបរិច្ឆេទដាក់ពាក្យនៅក្នុងសេចក្តីប្រកាសផ្លូវការមុនពេលដាក់ពាក្យ។</div>
-                        <div class="scholarship-note">សូមពិនិត្យលក្ខខណ្ឌ
-                            និងកាលបរិច្ឆេទដាក់ពាក្យនៅក្នុងសេចក្តីប្រកាសផ្លូវការមុនពេលដាក់ពាក្យ។</div>
-                        <div class="content-box my-5">
-                            <h3 class="section-title">លក្ខខណ្ឌពិសេសរបស់សាកលវិទ្យាល័យ</h3>
-                            <div class="alert alert-warning border-0 bg-warning-subtle text-dark small mb-3">
-                                <i class="fas fa-exclamation-triangle text-warning me-2"></i>
-                                <strong>ចំណាំសំខាន់៖</strong> ចំពោះមុខជំនាញមួយចំនួននៅ RUPP
-                                បេក្ខជនដែលជាប់អាហារូបករណ៍ក្រសួងអប់រំ
-                                ត្រូវឆ្លងកាត់ការប្រឡងតេស្តសមត្ថភាពបន្ថែមរបស់ដេប៉ាតឺម៉ង់។
-                            </div>
-                            <ul class="check-list small text-secondary mb-0">
-                                <li class="mb-2"><strong>វិទ្យាស្ថានភាសាបរទេស (IFL) និង DMC៖</strong>
-                                    តម្រូវឱ្យបេក្ខជនប្រឡងតេស្តភាសាអង់គ្លេស និងចំណេះដឹងទូទៅបន្ថែមនៅសាកលវិទ្យាល័យ។</li>
-                                <li class="mb-2"><strong>រយៈពេលសិក្សា៖</strong> ៤ ឆ្នាំ (ថ្នាក់ឆ្នាំសិក្សាមូលដ្ឋាន ១
-                                    ឆ្នាំ និងថ្នាក់ជំនាញ ៣ ឆ្នាំ)។</li>
-                                <li><strong>ការរក្សាអាហារូបករណ៍៖</strong> និស្សិតជ័យលាភីត្រូវខិតខំរៀនសូត្រ
-                                    និងគោរពវិន័យសាលា ដោយមិនត្រូវធ្លាក់មុខវិជ្ជាច្រើនលើសកំណត់ឡើយ
-                                    ដើម្បីរក្សាសិទ្ធិអាហារូបករណ៍រហូតដល់បញ្ចប់ឆ្នាំទី៤។</li>
-                            </ul>
+                    <a href="https://reg.amt.live/en/web/signup" target="_blank" rel="noopener"
+                        class="scholarship-apply">
+                        <i class="bi bi-list-check text-white"></i> ដាក់ពាក្យឥឡូវនេះ <i
+                            class="bi bi-arrow-right text-white"></i>
+                    </a>
+                    <div class="scholarship-note">សូមពិនិត្យលក្ខខណ្ឌ
+                        និងកាលបរិច្ឆេទដាក់ពាក្យនៅក្នុងសេចក្តីប្រកាសផ្លូវការមុនពេលដាក់ពាក្យ។</div>
+                    <div class="scholarship-note">សូមពិនិត្យលក្ខខណ្ឌ
+                        និងកាលបរិច្ឆេទដាក់ពាក្យនៅក្នុងសេចក្តីប្រកាសផ្លូវការមុនពេលដាក់ពាក្យ។</div>
+                    <div class="content-box my-5">
+                        <h3 class="section-title">លក្ខខណ្ឌពិសេសរបស់សាកលវិទ្យាល័យ</h3>
+                        <div class="alert alert-warning border-0 bg-warning-subtle text-dark small mb-3">
+                            <i class="fas fa-exclamation-triangle text-warning me-2"></i>
+                            <strong>ចំណាំសំខាន់៖</strong> ចំពោះមុខជំនាញមួយចំនួននៅ RUPP
+                            បេក្ខជនដែលជាប់អាហារូបករណ៍ក្រសួងអប់រំ
+                            ត្រូវឆ្លងកាត់ការប្រឡងតេស្តសមត្ថភាពបន្ថែមរបស់ដេប៉ាតឺម៉ង់។
                         </div>
-                    </article>
-                </div>
-            </section>
-        </main>
-    </header>
+                        <ul class="check-list small text-secondary mb-0">
+                            <li class="mb-2"><strong>វិទ្យាស្ថានភាសាបរទេស (IFL) និង DMC៖</strong>
+                                តម្រូវឱ្យបេក្ខជនប្រឡងតេស្តភាសាអង់គ្លេស និងចំណេះដឹងទូទៅបន្ថែមនៅសាកលវិទ្យាល័យ។</li>
+                            <li class="mb-2"><strong>រយៈពេលសិក្សា៖</strong> ៤ ឆ្នាំ (ថ្នាក់ឆ្នាំសិក្សាមូលដ្ឋាន ១
+                                ឆ្នាំ និងថ្នាក់ជំនាញ ៣ ឆ្នាំ)។</li>
+                            <li><strong>ការរក្សាអាហារូបករណ៍៖</strong> និស្សិតជ័យលាភីត្រូវខិតខំរៀនសូត្រ
+                                និងគោរពវិន័យសាលា ដោយមិនត្រូវធ្លាក់មុខវិជ្ជាច្រើនលើសកំណត់ឡើយ
+                                ដើម្បីរក្សាសិទ្ធិអាហារូបករណ៍រហូតដល់បញ្ចប់ឆ្នាំទី៤។</li>
+                        </ul>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
     <!-- Footer -->
     <div id="footer"></div>
 
@@ -719,7 +714,7 @@
 
     <!-- Bootstrap JS -->
     <!-- ONLY ONE Bootstrap JS -->
-    <script src="asset/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="../asset/bootstrap/js/bootstrap.bundle.min.js"></script>
     <script>
         AOS.init({
 

@@ -302,8 +302,32 @@
 <body>
     <!-- ================= NAVBAR ================= -->
     <header>
-      <!-- ================= NAVBAR ================= -->
-    <header>
+            <nav class="navbar navbar-expand-lg bg-light sticky-top py-1">
+                <div class="container">
+
+                    <!-- Logo -->
+                    <a class="navbar-brand" href="home-page.html">
+                        <img src="../asset/css/photo/logo.png" alt="LOGO" class="logo">
+                    </a>
+
+                    <!-- Mobile Toggle -->
+                    <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas"
+                        data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar"
+                        aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+
+                    <!-- Navbar Menu -->
+                    <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasNavbar"
+                        aria-labelledby="offcanvasNavbarLabel">
+
+                        <div class="offcanvas-header">
+                            <a class="navbar-brand" href="home-page.html">
+                                <img src="../asset/css/photo/logo.png" alt="LOGO" class="logo">
+                            </a>
+                            <button type="button" class="btn-close" data-bs-dismiss="offcanvas"
+                                aria-label="Close"></button>
+                        </div>
 
         <nav class="navbar navbar-expand-lg bg-light sticky-top py-1">
             <div class="container">
@@ -417,28 +441,12 @@
                                     <i class="bi bi-bell"></i>
                                 </a>
 
-                                <ul class="dropdown-menu ">
-                                    <li>
-                                        <h6 class="dropdown-header">Notifications</h6>
-                                    </li>
-                                    <li><a class="dropdown-item" href="#">MKR</a></li>
-                                    <li><a class="dropdown-item" href="#">Lmkr</a></li>
-                                </ul>
-                            </div>
-
-                            <!-- User Authentication -->
-                            <div id="authArea" class="d-flex align-items-center gap-2">
-                                <!-- <div>
-                                    <img src="../asset/css/photo/profile.png" alt="" class="rounded-circle"
-                                        style="width: 40px;height: 40px;object-fit: cover;">
-                                </div> -->
-
-                                <!-- After Login -->
-                                <div id="userMenu" class="d-flex align-items-center gap-3">
-
-                                    <!-- Profile Dropdown -->
-                                    <!-- Profile Dropdown -->
-                                    <div class="dropdown">
+                                <!-- User Authentication -->
+                                <div id="authArea" class="d-flex align-items-center gap-2">
+                                    <div>
+                                        <img src="../asset/css/photo/profile.png" alt="" class="rounded-circle"
+                                            style="width: 40px;height: 40px;object-fit: cover;">
+                                    </div>
 
                                         <button class="btn border-0 d-flex align-items-center gap-2" type="button"
                                             id="profileDropdown" data-bs-toggle="dropdown" aria-expanded="false">
@@ -511,7 +519,7 @@
                         </div>
                         <!-- ប្រអប់គន្លឹះ -->
                         <section class="info-card">
-                            <h4>💡 គន្លឹះសម្រាប់អ្នកដាក់ពាក្យ</h4>
+                            <h4><i class="bi bi-lightbulb-fill text-primary"></i> គន្លឹះសម្រាប់អ្នកដាក់ពាក្យ</h4>
                             <ul class="check-list">
                                 <li>អានលក្ខខណ្ឌជ្រើសរើសឱ្យបានច្បាស់លាស់។</li>
                                 <li>រៀបចំឯកសារចាំបាច់ជាមុន។</li>
@@ -522,15 +530,15 @@
                         <!-- ប្រអប់ទំនាក់ទំនង -->
                         <section class="info-card">
                             <h4>ព័ត៌មានទំនាក់ទំនង</h4>
-                            <div class="contact-line"><span>🏛️</span>
+                            <div class="contact-line"><span><i class="bi bi-bank2 text-primary"></i></span>
                                 <div><small>សាកលវិទ្យាល័យ</small><b>សាកលវិទ្យាល័យអាមេរិកាំង</b></div>
                             </div>
-                            <div class="contact-line"><span>📍</span>
+                            <div class="contact-line"><span><i class="bi bi-geo-fill text-primary"></i></span>
                                 <div><small>ទីតាំង</small><b>តំបន់គីឡូម៉ែត្រលេខ៦, អាគារលេខ២៧៨, ផ្លូវលេខ ២០១,
                                         សង្កាត់គីទ្បូម៉ែត្រលេខ៦,ខណ្ឌឬស្សីកែវ, រាជធានីភ្នំពេញ</b>
                                 </div>
                             </div>
-                            <div class="contact-line"><span>🌐</span>
+                            <div class="contact-line"><span><i class="bi bi-globe text-primary"></i></span>
                                 <div><small>គេហទំព័រ</small><a href="https://www.aupp.edu.kh/" target="_blank"
                                         rel="noopener">www.aupp.edu.kh ↗</a></div>
                             </div>
@@ -557,7 +565,7 @@
                             </ul>
                         </section>
                         <section class="scholarship-section">
-                            <h5>🎓 អំពីជំនាញដែលអាចជ្រើសរើសបាន</h5>
+                            <h5><i class="bi bi-mortarboard-fill text-primary"></i> អំពីជំនាញដែលអាចជ្រើសរើសបាន</h5>
                             <p class="scholarship-lead">សាកលវិទ្យាល័យនេះផ្តល់ជូនកម្មវិធីសិក្សាតាមស្តង់ដារអាមេរិក
                                 (មានទាំងសញ្ញាបត្រទោល និងសញ្ញាបត្រពីរជាមួយសាកលវិទ្យាល័យដៃគូនៅអាមេរិក ដូចជា University of
                                 Arizona និង Fort Hays State University) លើមុខជំនាញដូចជា៖</p>
@@ -582,14 +590,14 @@
                                 <li>ហេដ្ឋារចនាសម្ព័ន្ធឌីជីថល</li>
                                 <li>ប្រព័ន្ធព័ត៌មានវិទ្យា ឯកទេសវិភាគទិន្នន័យ</li>
                             </ul>
-                            <span><hr><h5 class="py-2"><strong>📅 ថ្ងៃផុតកំណត់: </strong>ត្រឹមថ្ងៃទី១៨ ខែកញ្ញា ឆ្នាំ 2026 វេលាម៉ោង ១៧:០០ នាទី
+                            <span><hr><h5 class="py-2"><strong><i class="bi bi-calendar-check text-primary"></i> ថ្ងៃផុតកំណត់: </strong>ត្រឹមថ្ងៃទី១៨ ខែកញ្ញា ឆ្នាំ 2026 វេលាម៉ោង ១៧:០០ នាទី
                                 ជាកំហិត</h5><hr>
                             </span>
                         </section>
 
                         <a href="https://reg.amt.live/en/web/signup" target="_blank" rel="noopener"
                             class="scholarship-apply">
-                            📝 ដាក់ពាក្យឥឡូវនេះ <i class="bi bi-arrow-right"></i>
+                            <i class="bi bi-list-check text-white"></i> ដាក់ពាក្យឥឡូវនេះ <i class="bi bi-arrow-right text-white"></i>
                         </a>
                         <div class="scholarship-note">សូមពិនិត្យលក្ខខណ្ឌ
                             និងកាលបរិច្ឆេទដាក់ពាក្យនៅក្នុងសេចក្តីប្រកាសផ្លូវការមុនពេលដាក់ពាក្យ។</div>
@@ -597,7 +605,6 @@
                 </div>
             </section>
         </main>
-    </header>
     <!-- Footer -->
     <div id="footer"></div>
 
@@ -648,7 +655,7 @@
 
     <!-- Bootstrap JS -->
     <!-- ONLY ONE Bootstrap JS -->
-    <script src="asset/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="../asset/bootstrap/js/bootstrap.bundle.min.js"></script>
     <script>
         AOS.init({
 

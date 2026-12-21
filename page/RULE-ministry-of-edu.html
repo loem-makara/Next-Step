@@ -258,6 +258,7 @@
     .contact-line a {
         color: var(--ns-blue);
     }
+
     .content-box {
         background: #ffffff;
         border-radius: 12px;
@@ -275,6 +276,7 @@
         padding-left: 12px;
         margin-bottom: 18px;
     }
+
     .breadcrumb {
         padding: 0 16px;
         margin-top: 17px;
@@ -319,205 +321,214 @@
 <body>
     <!-- ================= NAVBAR ================= -->
     <header>
-       <!-- ================= NAVBAR ================= -->
-    <header>
+        <!-- ================= NAVBAR ================= -->
+        <header>
+            <nav class="navbar navbar-expand-lg bg-light sticky-top py-1">
+                <div class="container">
 
-        <nav class="navbar navbar-expand-lg bg-light sticky-top py-1">
-            <div class="container">
+                    <!-- Logo -->
+                    <a class="navbar-brand" href="home-page.html">
+                        <img src="../asset/css/photo/logo.png" alt="LOGO" class="logo">
+                    </a>
 
-                <!-- Logo -->
-                <a class="navbar-brand" href="home-page.html">
-                    <img src="../asset/css/photo/logo.png" alt="LOGO" class="logo">
-                </a>
+                    <!-- Mobile Toggle -->
+                    <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas"
+                        data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar"
+                        aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
 
-                <!-- Mobile Toggle -->
-                <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas"
-                    data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar" aria-label="Toggle navigation">
-                    <span class="navbar-toggler-icon"></span>
-                </button>
+                    <!-- Navbar Menu -->
+                    <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasNavbar"
+                        aria-labelledby="offcanvasNavbarLabel">
 
-                <!-- Navbar Menu -->
-                <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasNavbar"
-                    aria-labelledby="offcanvasNavbarLabel">
+                        <div class="offcanvas-header">
+                            <a class="navbar-brand" href="home-page.html">
+                                <img src="../asset/css/photo/logo.png" alt="LOGO" class="logo">
+                            </a>
+                            <button type="button" class="btn-close" data-bs-dismiss="offcanvas"
+                                aria-label="Close"></button>
+                        </div>
 
-                    <div class="offcanvas-header">
-                        <a class="navbar-brand" href="home-page.html">
-                            <img src="../asset/css/photo/logo.png" alt="LOGO" class="logo">
-                        </a>
-                        <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
-                    </div>
+                        <div class="offcanvas-body">
 
-                    <div class="offcanvas-body">
+                            <!-- Menu Center -->
+                            <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
 
-                        <!-- Menu Center -->
-                        <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+                                <!-- Home -->
+                                <li class="nav-item">
+                                    <a class="nav-link" href="home-page.html">
+                                        <i class="bi bi-house"></i>
+                                        ទំព័រដើម
+                                    </a>
+                                </li>
 
-                            <!-- Home -->
-                            <li class="nav-item">
-                                <a class="nav-link" href="home-page.html">
-                                    <i class="bi bi-house"></i>
-                                    ទំព័រដើម
-                                </a>
-                            </li>
+                                <!-- UNIVERSITY -->
+                                <li class="nav-item">
+                                    <a class="nav-link" href="university-navbar.html">
+                                        <i class="bi bi-building"></i>
+                                        សាកលវិទ្យាល័យ
+                                    </a>
+                                </li>
 
-                            <li class="nav-item">
-                                <a class="nav-link" href="university-navbar.html">
-                                    <i class="bi bi-building"></i>
-                                    សាកលវិទ្យាល័យ
-                                </a>
-                            </li>
+                                <!-- Skill -->
+                                <li class="nav-item">
+                                    <a class="nav-link" href="skill.html">
+                                        <i class="bi bi-tools"></i>
+                                        ជំនាញ
+                                    </a>
+                                </li>
 
-                            <!-- Skill -->
-                            <li class="nav-item">
-                                <a class="nav-link" href="skill.html">
-                                    <i class="bi bi-tools"></i>
-                                    ជំនាញ
-                                </a>
-                            </li>
+                                <!-- Scholarship Dropdown -->
+                                <li class="nav-item dropdown">
+                                    <a class="nav-link dropdown-toggle" href="" role="button"
+                                        data-bs-toggle="dropdown" aria-expanded="false">
+                                        <i class="bi bi-mortarboard"></i>
+                                        អាហារូបករណ៍
+                                    </a>
 
-                            <!-- Scholarship Dropdown -->
-                            <li class="nav-item dropdown">
-                                <a class="nav-link dropdown-toggle" href="scholoship.html" role="button"
-                                    data-bs-toggle="dropdown" aria-expanded="false">
-                                    <i class="bi bi-mortarboard"></i>
-                                    អាហារូបករណ៍
-                                </a>
+                                    <ul class="dropdown-menu">
+                                        <li>
+                                            <a class="dropdown-item border-bottom border-secondary-subtle"
+                                                href="somdach.html">
+                                                អាហារូបករណ៍ សម្ដេចតេជោ
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a class="dropdown-item border-bottom border-secondary-subtle"
+                                                href="university.html">
+                                                សាកលវិទ្យាល័យ
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a class="dropdown-item" href="ministry-of-edu.html">
+                                                ក្រសួងអប់រំ យុវជន និងកីឡា
+                                            </a>
+                                        </li>
+                                    </ul>
+                                </li>
 
-                                <ul class="dropdown-menu">
-                                    <li>
-                                        <a class="dropdown-item border-bottom border-secondary-subtle"
-                                            href="somdach.html">
-                                            អាហារូបករណ៍ សម្ដេចតេជោ
-                                        </a>
-                                    </li>
-                                    <li>
-                                        <a class="dropdown-item border-bottom border-secondary-subtle"
-                                            href="university.html">
-                                            សាកលវិទ្យាល័យ
-                                        </a>
-                                    </li>
-                                    <li>
-                                        <a class="dropdown-item" href="ministry-of-edu.html">
-                                            ក្រសួងអប់រំ យុវជន និងកីឡា
-                                        </a>
-                                    </li>
-                                </ul>
-                            </li>
+                                <!-- About -->
+                                <li class="nav-item">
+                                    <a class="nav-link" href="about-us.html">
+                                        <i class="bi bi-info-circle"></i>
+                                        អំពីយើង
+                                    </a>
+                                </li>
 
-                            <!-- About -->
-                            <li class="nav-item">
-                                <a class="nav-link" href="about-us.html">
-                                    <i class="bi bi-info-circle"></i>
-                                    អំពីយើង
-                                </a>
-                            </li>
+                            </ul>
 
-                        </ul>
+                            <!-- Right Icons and Button -->
+                            <div class="navbar-actions d-flex align-items-center gap-3 ">
 
-                        <!-- Right Icons and Button -->
-                        <div class="navbar-actions d-flex align-items-center gap-3 ">
+                                <div class="search-container">
+                                    <input type="text" class="search-input" placeholder="Type to search...">
 
-                            <div class="search-container">
-                                <input type="text" class="search-input" placeholder="Type to search...">
+                                    <button class="search-icon-btn" aria-label="Search">
+                                        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                            <path
+                                                d="M10.5 3a7.5 7.5 0 1 0 5.035 13.064l5.258 5.258 1.414-1.414-5.258-5.258A7.5 7.5 0 0 0 10.5 3zm0 2a5.5 5.5 0 1 1 0 11 5.5 5.5 0 0 1 0-11z" />
+                                        </svg>
+                                    </button>
+                                </div>
 
-                                <button class="search-icon-btn" aria-label="Search">
-                                    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                                        <path
-                                            d="M10.5 3a7.5 7.5 0 1 0 5.035 13.064l5.258 5.258 1.414-1.414-5.258-5.258A7.5 7.5 0 0 0 10.5 3zm0 2a5.5 5.5 0 1 1 0 11 5.5 5.5 0 0 1 0-11z" />
-                                    </svg>
-                                </button>
-                            </div>
-
-                            <div class="dropdown">
-                                <a href="#" class="nav-icon" aria-label="Notifications" data-bs-toggle="dropdown"
-                                    aria-expanded="false">
+                                <a href="notification.html" class="nav-icon" aria-label="Notifications">
                                     <i class="bi bi-bell"></i>
                                 </a>
 
-                                <ul class="dropdown-menu ">
-                                    <li>
-                                        <h6 class="dropdown-header">Notifications</h6>
-                                    </li>
-                                    <li><a class="dropdown-item" href="#">MKR</a></li>
-                                    <li><a class="dropdown-item" href="#">Lmkr</a></li>
-                                </ul>
-                            </div>
+                                <!-- User Authentication -->
+                                <div id="authArea" class="d-flex align-items-center gap-2">
 
-                            <!-- User Authentication -->
-                            <div id="authArea" class="d-flex align-items-center gap-2">
-                                <!-- <div>
-                                    <img src="../asset/css/photo/profile.png" alt="" class="rounded-circle"
-                                        style="width: 40px;height: 40px;object-fit: cover;">
+                                    <!-- Before Login -->
+                                    <!-- <div id="guestMenu" class="d-flex gap-2">
+                                    <a href="login.html" class="btn btn-outline-primary">
+                                        Login
+                                    </a>
+
+
                                 </div> -->
+                                    <div>
+                                        <img src="../asset/css/photo/logo.png" alt="" class="rounded-circle"
+                                            style="width: 40px;height: 40px;object-fit: cover;">
+                                    </div>
 
-                                <!-- After Login -->
-                                <div id="userMenu" class="d-flex align-items-center gap-3">
+                                    <!-- After Login -->
+                                    <div id="userMenu" class="d-none align-items-center gap-3">
 
-                                    <!-- Profile Dropdown -->
-                                    <!-- Profile Dropdown -->
-                                    <div class="dropdown">
+                                        <!-- Notification -->
+                                        <a href="#" class="text-dark position-relative">
+                                            <i class="bi bi-bell fs-5"></i>
+                                        </a>
 
-                                        <button class="btn border-0 d-flex align-items-center gap-2" type="button"
-                                            id="profileDropdown" data-bs-toggle="dropdown" aria-expanded="false">
+                                        <!-- Profile Dropdown -->
+                                        <div class="dropdown">
 
-                                            <img id="userPhoto" src="../asset/css/photo/profile.png" class="rounded-circle"
-                                                width="38" height="38" style="object-fit: cover;">
+                                            <button class="btn border-0 dropdown-toggle d-flex
+                                                align-items-center gap-2" data-bs-toggle="dropdown">
 
-                                            <!-- <span id="userName">User</span>
+                                                <img id="userPhoto" src="https://placehold.co/40x40"
+                                                    class="rounded-circle" width="38" height="38"
+                                                    style="object-fit: cover;">
 
-                                            <i class="bi bi-chevron-down"></i> -->
-                                        </button>
+                                                <span id="userName">User</span>
 
-                                        <!-- Dropdown Menu -->
-                                        <ul class="dropdown-menu  shadow"
-                                            aria-labelledby="profileDropdown">
+                                            </button>
 
-                                            <li class="px-3 py-2">
-                                                <strong id="profileName">អ្នកប្រើប្រាស់</strong>
-                                                <br>
-                                                <small id="profileEmail" class="text-muted">
-                                                  makara@gmail.com
-                                                </small>
-                                            </li>
+                                            <ul class="dropdown-menu dropdown-menu-end">
 
-                                            <li>
-                                                <hr class="dropdown-divider">
-                                            </li>
+                                                <li class="px-3 py-2">
+                                                    <strong id="profileName">User</strong>
+                                                    <br>
+                                                    <small id="profileEmail" class="text-muted">
+                                                        user@gmail.com
+                                                    </small>
+                                                </li>
 
-                                            <!-- <li>
-                                                <a class="dropdown-item" href="profile.html">
-                                                    <i class="bi bi-person me-2"></i>
-                                                    My Profile
-                                                </a>
-                                            </li> -->
+                                                <li>
+                                                    <hr class="dropdown-divider">
+                                                </li>
 
-                                            <!-- <li>
-                                                <hr class="dropdown-divider">
-                                            </li> -->
+                                                <li>
+                                                    <a class="dropdown-item" href="profile.html">
+                                                        <i class="bi bi-person me-2"></i>
+                                                        My Profile
+                                                    </a>
+                                                </li>
 
-                                            <li>
-                                                <button class="dropdown-item text-danger" id="logoutBtn">
-                                                    <i class="bi bi-box-arrow-right me-2"></i>
-                                                    ចាកចេញ
-                                                </button>
-                                            </li>
+                                                <li>
+                                                    <a class="dropdown-item" href="saved.html">
+                                                        <i class="bi bi-bookmark me-2"></i>
+                                                        Saved Universities
+                                                    </a>
+                                                </li>
 
-                                        </ul>
+                                                <li>
+                                                    <hr class="dropdown-divider">
+                                                </li>
+
+                                                <li>
+                                                    <button class="dropdown-item text-danger" id="logoutBtn">
+                                                        <i class="bi bi-box-arrow-right me-2"></i>
+                                                        Logout
+                                                    </button>
+                                                </li>
+
+                                            </ul>
+                                        </div>
                                     </div>
                                 </div>
                             </div>
-                        </div>
 
+                        </div>
                     </div>
                 </div>
-            </div>
-        </nav>
-
-
-    </header>
+            </nav>
+        </header>
         <main>
             <section class="scholarship-page">
-                <div class="breadcrumb"><a href="home-page.html">ទំព័រដើម</a><span>›</span><a href="ministry-of-edu.html">អាហារូបករណ៍ក្រសួងអប់រំ យុវជន និងកីឡា</a><span>›</span><span>សាកលវិទ្យាល័យជាតិគ្រប់គ្រង</span></div>
+                <div class="breadcrumb"><a href="home-page.html">ទំព័រដើម</a><span>›</span><a
+                        href="ministry-of-edu.html">អាហារូបករណ៍ក្រសួងអប់រំ យុវជន
+                        និងកីឡា</a><span>›</span><span>សាកលវិទ្យាល័យជាតិគ្រប់គ្រង</span></div>
                 <div class="scholarship-layout">
                     <!-- ជួរឈរបញ្ឈរចុះក្រោម (Poster + គន្លឹះ + ទំនាក់ទំនង) -->
                     <aside class="scholarship-sidebar">
@@ -527,7 +538,8 @@
                         </div>
                         <!-- ប្រអប់គន្លឹះ -->
                         <section class="info-card">
-                            <h4>💡 គន្លឹះសម្រាប់អ្នកដាក់ពាក្យអាហារូបករណ៍ក្រសួងអប់រំ យុវជន និងកីឡា</h4>
+                            <h4><i class="bi bi-lightbulb-fill text-primary"></i>
+                                គន្លឹះសម្រាប់អ្នកដាក់ពាក្យអាហារូបករណ៍ក្រសួងអប់រំ យុវជន និងកីឡា</h4>
                             <ul class="check-list">
                                 <li>សិស្សទូទៅ ចំនួន ៦២០៦នាក់</li>
                                 <li>សិស្សអាទិភាពនារី ចំនួន ១៥០៣នាក់</li>
@@ -541,14 +553,16 @@
                         <!-- ប្រអប់ទំនាក់ទំនង -->
                         <section class="info-card">
                             <h4>ព័ត៌មានទំនាក់ទំនង</h4>
-                            <div class="contact-line"><span>🏛️</span>
-                                <div><small>សាកលវិទ្យាល័យ</small><b>សាកលវិទ្យាល័យភូមិន្ទនីតិសាស្រ្ត និងវិទ្យាសាស្រ្តសេដ្ឋកិច្ច</b></div>
+                            <div class="contact-line"><span><i class="bi bi-bank2 text-primary"></i></span>
+                                <div><small>សាកលវិទ្យាល័យ</small><b>សាកលវិទ្យាល័យភូមិន្ទនីតិសាស្រ្ត
+                                        និងវិទ្យាសាស្រ្តសេដ្ឋកិច្ច</b></div>
                             </div>
-                            <div class="contact-line"><span>📍</span>
-                                <div><small>ទីតាំង</small><b>មហាវិថីព្រះមុនីវង្ស ,សង្កាត់ទន្លេបាសាក់,ខណ្ឌចំការមន, រាជធានីភ្នំពេញ</b>
+                            <div class="contact-line"><span><i class="bi bi-geo-fill text-primary"></i></span>
+                                <div><small>ទីតាំង</small><b>មហាវិថីព្រះមុនីវង្ស ,សង្កាត់ទន្លេបាសាក់,ខណ្ឌចំការមន,
+                                        រាជធានីភ្នំពេញ</b>
                                 </div>
                             </div>
-                            <div class="contact-line"><span>🌐</span>
+                            <div class="contact-line"><span><i class="bi bi-globe text-primary"></i></span>
                                 <div><small>គេហទំព័រ</small><a href="https://www.rule.edu.kh/" target="_blank"
                                         rel="noopener">www.numuniversity.com ↗</a></div>
                             </div>
@@ -556,82 +570,92 @@
                     </aside>
                     <!-- ប្រអប់លម្អិតអាហារូបករណ៍ (រត់ទទឹងធំទូលាយ) -->
                     <article class="scholarship-info">
-                       <div class="table-responsive">
-                        <table class="table table-hover table-bordered table-majors mb-0" id="majorsTable">
-                            <thead>
-                                <tr>
-                                    <th style="width: 6%;">#</th>
-                                    <th style="width: 44%;">មុខជំនាញសិក្សា</th>
-                                    <th style="width: 18%;" class="text-center">ចំនួនសរុប</th>
-                                    <th style="width: 30%;">មុខវិជ្ជាគោល</th>
-                                </tr>
-                            </thead>
-                            <tbody class="info-card">
-                                <tr>
-                                    <td>៤៨</td>
-                                    <td>នីតិសាស្រ្ត</td>
-                                    <td class="text-center"><span class="badge bg-success-subtle text-success">៣០៩៤ នាក់</span></td>
-                                    <td>អក្សរសាស្ត្រខ្មែរ,ប្រវត្តិវិទ្យា</td>
-                                </tr>
-                                <tr>
-                                    <td>៤៩</td>
-                                    <td>រដ្ឋបាលសាធារណៈ</td>
-                                    <td class="text-center"><span class="badge bg-success-subtle text-success">៧៥៤៣ នាក់</span></td>
-                                    <td>អក្សរសាស្ត្រខ្មែរ,ប្រវត្តិវិទ្យា</td>
-                                </tr>
-                                <tr>
-                                    <td>៥០</td>
-                                    <td>គណនេយ្យ</td>
-                                    <td class="text-center"><span class="badge bg-success-subtle text-success">១២៣១៣ នាក់</span></td>
-                                    <td>គណិតវិទ្យា, សីលធម៏-ពលរដ្ឋវិជ្ជា</td>
-                                </tr>
-                                <tr>
-                                    <td>៥១</td>
-                                    <td>ធនាគារនិងហិរញ្ញវត្ថុ</td>
-                                    <td class="text-center"><span class="badge bg-success-subtle text-success">៤៦៣៥ នាក់</span></td>
-                                    <td>គណិតវិទ្យា, សីលធម៏-ពលរដ្ឋវិជ្ជា</td>
-                                </tr>
-                                <tr>
-                                    <td>៥២</td>
-                                    <td>សេដ្ឋកិច្ចអភិវឌ្ឍន៏</td>
-                                    <td class="text-center"><span class="badge bg-success-subtle text-success">១៥៥២ នាក់</span></td>
-                                    <td>គណិតវិទ្យា, សីលធម៏-ពលរដ្ឋវិជ្ជា</td>
-                                </tr>
-                                <tr>
-                                    <td>៥៣</td>
-                                    <td>គ្រប់គ្រងធុរកិច្ច</td>
-                                    <td class="text-center"><span class="badge bg-success-subtle text-success">២៤៤ នាក់</span></td>
-                                    <td>គណិតវិទ្យា, សីលធម៏-ពលរដ្ឋវិជ្ជា</td>
-                                </tr>
-                                <tr>
-                                    <td>៥៤</td>
-                                    <td>សេដ្ឋកិច្ចព័ត៌មានវិទ្យា</td>
-                                    <td class="text-center"><span class="badge bg-success-subtle text-success">៦៧៤ នាក់</span></td>
-                                    <td>គណិតវិទ្យា,រូបវិទ្យា</td>
-                                </tr>
-                                <tr>
-                                    <td>៦៣</td>
-                                    <td>សេដ្ឋកិច្ចពាណិជ្ជសាស្រ្ត</td>
-                                    <td class="text-center"><span class="badge bg-success-subtle text-success">២១៦ នាក់</span></td>
-                                    <td>គណិតវិទ្យា,រូបវិទ្យា</td>
-                                </tr>
-                                <tr>
-                                    <td>៦៤</td>
-                                    <td>ព័ត៌មានវិទ្យា</td>
-                                    <td class="text-center"><span class="badge bg-success-subtle text-success">១២៥៦ នាក់</span></td>
-                                    <td>គណិតវិទ្យា,រូបវិទ្យា</td>
-                                </tr>
-                            </tbody>
-                        </table>
-                    </div>
+                        <div class="table-responsive">
+                            <table class="table table-hover table-bordered table-majors mb-0" id="majorsTable">
+                                <thead>
+                                    <tr>
+                                        <th style="width: 6%;">#</th>
+                                        <th style="width: 44%;">មុខជំនាញសិក្សា</th>
+                                        <th style="width: 18%;" class="text-center">ចំនួនសរុប</th>
+                                        <th style="width: 30%;">មុខវិជ្ជាគោល</th>
+                                    </tr>
+                                </thead>
+                                <tbody class="info-card">
+                                    <tr>
+                                        <td>៤៨</td>
+                                        <td>នីតិសាស្រ្ត</td>
+                                        <td class="text-center"><span class="badge bg-success-subtle text-success">៣០៩៤
+                                                នាក់</span></td>
+                                        <td>អក្សរសាស្ត្រខ្មែរ,ប្រវត្តិវិទ្យា</td>
+                                    </tr>
+                                    <tr>
+                                        <td>៤៩</td>
+                                        <td>រដ្ឋបាលសាធារណៈ</td>
+                                        <td class="text-center"><span class="badge bg-success-subtle text-success">៧៥៤៣
+                                                នាក់</span></td>
+                                        <td>អក្សរសាស្ត្រខ្មែរ,ប្រវត្តិវិទ្យា</td>
+                                    </tr>
+                                    <tr>
+                                        <td>៥០</td>
+                                        <td>គណនេយ្យ</td>
+                                        <td class="text-center"><span class="badge bg-success-subtle text-success">១២៣១៣
+                                                នាក់</span></td>
+                                        <td>គណិតវិទ្យា, សីលធម៏-ពលរដ្ឋវិជ្ជា</td>
+                                    </tr>
+                                    <tr>
+                                        <td>៥១</td>
+                                        <td>ធនាគារនិងហិរញ្ញវត្ថុ</td>
+                                        <td class="text-center"><span class="badge bg-success-subtle text-success">៤៦៣៥
+                                                នាក់</span></td>
+                                        <td>គណិតវិទ្យា, សីលធម៏-ពលរដ្ឋវិជ្ជា</td>
+                                    </tr>
+                                    <tr>
+                                        <td>៥២</td>
+                                        <td>សេដ្ឋកិច្ចអភិវឌ្ឍន៏</td>
+                                        <td class="text-center"><span class="badge bg-success-subtle text-success">១៥៥២
+                                                នាក់</span></td>
+                                        <td>គណិតវិទ្យា, សីលធម៏-ពលរដ្ឋវិជ្ជា</td>
+                                    </tr>
+                                    <tr>
+                                        <td>៥៣</td>
+                                        <td>គ្រប់គ្រងធុរកិច្ច</td>
+                                        <td class="text-center"><span class="badge bg-success-subtle text-success">២៤៤
+                                                នាក់</span></td>
+                                        <td>គណិតវិទ្យា, សីលធម៏-ពលរដ្ឋវិជ្ជា</td>
+                                    </tr>
+                                    <tr>
+                                        <td>៥៤</td>
+                                        <td>សេដ្ឋកិច្ចព័ត៌មានវិទ្យា</td>
+                                        <td class="text-center"><span class="badge bg-success-subtle text-success">៦៧៤
+                                                នាក់</span></td>
+                                        <td>គណិតវិទ្យា,រូបវិទ្យា</td>
+                                    </tr>
+                                    <tr>
+                                        <td>៦៣</td>
+                                        <td>សេដ្ឋកិច្ចពាណិជ្ជសាស្រ្ត</td>
+                                        <td class="text-center"><span class="badge bg-success-subtle text-success">២១៦
+                                                នាក់</span></td>
+                                        <td>គណិតវិទ្យា,រូបវិទ្យា</td>
+                                    </tr>
+                                    <tr>
+                                        <td>៦៤</td>
+                                        <td>ព័ត៌មានវិទ្យា</td>
+                                        <td class="text-center"><span class="badge bg-success-subtle text-success">១២៥៦
+                                                នាក់</span></td>
+                                        <td>គណិតវិទ្យា,រូបវិទ្យា</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
 
                         <a href="https://reg.amt.live/en/web/signup" target="_blank" rel="noopener"
                             class="scholarship-apply">
-                            📝 ដាក់ពាក្យឥឡូវនេះ <i class="bi bi-arrow-right"></i>
+                            <i class="bi bi-list-check text-white"></i> ដាក់ពាក្យឥឡូវនេះ <i
+                                class="bi bi-arrow-right text-white"></i>
                         </a>
                         <div class="scholarship-note">សូមពិនិត្យលក្ខខណ្ឌ
                             និងកាលបរិច្ឆេទដាក់ពាក្យនៅក្នុងសេចក្តីប្រកាសផ្លូវការមុនពេលដាក់ពាក្យ។</div>
-                            <div class="content-box my-5">
+                        <div class="content-box my-5">
                             <h3 class="section-title">លក្ខខណ្ឌពិសេសរបស់សាកលវិទ្យាល័យ</h3>
                             <div class="alert alert-warning border-0 bg-warning-subtle text-dark small mb-3">
                                 <i class="fas fa-exclamation-triangle text-warning me-2"></i>
@@ -661,9 +685,7 @@
 
     <!-- Swiper JS -->
     <script src="https://cdn.jsdelivr.net/npm/swiper@14.0.1/swiper-bundle.min.js"></script>
-    <!-- JavaScript -->
-    <script src="components.js"></script>
-
+    
     <!-- Initialize Swiper -->
     <script>
 
@@ -703,14 +725,48 @@
 
 
     <!-- Bootstrap JS -->
+      <script src="../asset/js/auth.js"></script>
+       <script src="../asset/bootstrap/js/components.js"></script>
+
     <!-- ONLY ONE Bootstrap JS -->
-    <script src="asset/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src=" ../asset/bootstrap/js/bootstrap.bundle.min.js"></script>
     <script>
         AOS.init({
 
         });
     </script>
     <script src="../asset/bootstrap/js/load-components.js"></script>
+    <script type="module" src="../asset/bootstrap/js/auth.js"></script>
+    <script>
+       
+document.addEventListener("DOMContentLoaded", function () {
+
+    const schoolFilter = document.getElementById("schoolFilter");
+
+    const schoolCards = document.querySelectorAll(".card[data-type]");
+
+    schoolFilter.addEventListener("change", function () {
+
+        const selectedType = this.value;
+
+        schoolCards.forEach(function (card) {
+
+            const cardType = card.getAttribute("data-type");
+
+            if (selectedType === "all" || cardType === selectedType) {
+                card.parentElement.style.display = "";
+            } else {
+                card.parentElement.style.display = "none";
+            }
+
+        });
+
+    });
+
+});
+
+    </script>
+
 
 </body>
 
