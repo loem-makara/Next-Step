@@ -258,6 +258,7 @@
     .contact-line a {
         color: var(--ns-blue);
     }
+
     .content-box {
         background: #ffffff;
         border-radius: 12px;
@@ -275,6 +276,7 @@
         padding-left: 12px;
         margin-bottom: 18px;
     }
+
     .breadcrumb {
         padding: 0 16px;
         margin-top: 17px;
@@ -319,9 +321,7 @@
 <body>
     <!-- ================= NAVBAR ================= -->
     <header>
-        <!-- ================= NAVBAR ================= -->
-        <header>
-             <nav class="navbar navbar-expand-lg bg-light sticky-top py-1">
+        <nav class="navbar navbar-expand-lg bg-light sticky-top py-1">
             <div class="container">
 
                 <!-- Logo -->
@@ -434,17 +434,8 @@
 
                             <!-- User Authentication -->
                             <div id="authArea" class="d-flex align-items-center gap-2">
-
-                                <!-- Before Login -->
-                                <!-- <div id="guestMenu" class="d-flex gap-2">
-                                    <a href="login.html" class="btn btn-outline-primary">
-                                        Login
-                                    </a>
-
-
-                                </div> -->
                                 <div>
-                                    <img src="../asset/css/photo/logo.png" alt="" class="rounded-circle"
+                                    <img src="../asset/css/photo/profile.png" alt="" class="rounded-circle"
                                         style="width: 40px;height: 40px;object-fit: cover;">
                                 </div>
 
@@ -518,49 +509,52 @@
                 </div>
             </div>
         </nav>
-        </header>
-        <main>
-            <section class="scholarship-page">
-                <div class="breadcrumb"><a href="home-page.html">ទំព័រដើម</a><span>›</span><a href="ministry-of-edu.html">អាហារូបករណ៍ក្រសួងអប់រំ យុវជន និងកីឡា</a><span>›</span><span>សាកលវិទ្យាល័យពាណិជ្ជសាស្រ្ត អេស៊ីលីដា</span></div>
-                <div class="scholarship-layout">
-                    <!-- ជួរឈរបញ្ឈរចុះក្រោម (Poster + គន្លឹះ + ទំនាក់ទំនង) -->
-                    <aside class="scholarship-sidebar">
-                        <!-- ប្រអប់ Poster -->
-                        <div class="scholarship-poster">
-                            <img src="../asset/css/photo/ACLIDA_logo.jpg" alt="Poster អាហារូបករណ៍">
+    </header>
+    <main>
+        <section class="scholarship-page">
+            <div class="breadcrumb"><a href="home-page.html">ទំព័រដើម</a><span>›</span><a
+                    href="ministry-of-edu.html">អាហារូបករណ៍ក្រសួងអប់រំ យុវជន
+                    និងកីឡា</a><span>›</span><span>សាកលវិទ្យាល័យពាណិជ្ជសាស្រ្ត អេស៊ីលីដា</span></div>
+            <div class="scholarship-layout">
+                <!-- ជួរឈរបញ្ឈរចុះក្រោម (Poster + គន្លឹះ + ទំនាក់ទំនង) -->
+                <aside class="scholarship-sidebar">
+                    <!-- ប្រអប់ Poster -->
+                    <div class="scholarship-poster">
+                        <img src="../asset/css/photo/ACLIDA_logo.jpg" alt="Poster អាហារូបករណ៍">
+                    </div>
+                    <!-- ប្រអប់គន្លឹះ -->
+                    <section class="info-card">
+                        <h4><i class="bi bi-lightbulb-fill text-primary"></i>
+                            គន្លឹះសម្រាប់អ្នកដាក់ពាក្យអាហារូបករណ៍ក្រសួងអប់រំ យុវជន និងកីឡា</h4>
+                        <ul class="check-list">
+                            <li>សិស្សទូទៅ ចំនួន ៦២០៦នាក់</li>
+                            <li>សិស្សអាទិភាពនារី ចំនួន ១៥០៣នាក់</li>
+                            <li>សិស្សអាទិភាពក្រីក្រ ចំនួន ១៩១៩នាក់</li>
+                            <li>សិស្សអាទិភាពតំបន់ជួបការលំបាក ចំនួន ៩២៥នាក់</li>
+                            <li>អាទិភាពសិស្សពូកែទូទាំងប្រទេសផ្នែក គណិតវិទ្យា រូបវិទ្យា និងអក្សរសាស្ត្រខ្មែរ</li>
+                            <li>អាទិភាពសិស្សថ្នាក់ ពីរភាសាបារាំង-ខ្មែរ</li>
+                            <li>អាទិភាពសិស្សពិការ</li>
+                        </ul>
+                    </section>
+                    <!-- ប្រអប់ទំនាក់ទំនង -->
+                    <section class="info-card">
+                        <h4>ព័ត៌មានទំនាក់ទំនង</h4>
+                        <div class="contact-line"><span><i class="bi bi-bank2 text-primary"></i></span>
+                            <div><small>សាកលវិទ្យាល័យ</small><b>សាកលវិទ្យាល័យពាណិជ្ជសាស្រ្ត អេស៊ីលីដា</b></div>
                         </div>
-                        <!-- ប្រអប់គន្លឹះ -->
-                        <section class="info-card">
-                            <h4>💡 គន្លឹះសម្រាប់អ្នកដាក់ពាក្យអាហារូបករណ៍ក្រសួងអប់រំ យុវជន និងកីឡា</h4>
-                            <ul class="check-list">
-                                <li>សិស្សទូទៅ ចំនួន ៦២០៦នាក់</li>
-                                <li>សិស្សអាទិភាពនារី ចំនួន ១៥០៣នាក់</li>
-                                <li>សិស្សអាទិភាពក្រីក្រ ចំនួន ១៩១៩នាក់</li>
-                                <li>សិស្សអាទិភាពតំបន់ជួបការលំបាក ចំនួន ៩២៥នាក់</li>
-                                <li>អាទិភាពសិស្សពូកែទូទាំងប្រទេសផ្នែក គណិតវិទ្យា រូបវិទ្យា និងអក្សរសាស្ត្រខ្មែរ</li>
-                                <li>អាទិភាពសិស្សថ្នាក់ ពីរភាសាបារាំង-ខ្មែរ</li>
-                                <li>អាទិភាពសិស្សពិការ</li>
-                            </ul>
-                        </section>
-                        <!-- ប្រអប់ទំនាក់ទំនង -->
-                        <section class="info-card">
-                            <h4>ព័ត៌មានទំនាក់ទំនង</h4>
-                            <div class="contact-line"><span>🏛️</span>
-                                <div><small>សាកលវិទ្យាល័យ</small><b>សាកលវិទ្យាល័យពាណិជ្ជសាស្រ្ត អេស៊ីលីដា</b></div>
+                        <div class="contact-line"><span><i class="bi bi-geo-fill text-primary"></i></span>
+                            <div><small>ទីតាំង</small><b>ផ្លូវលេខ៦៦០,សង្កាត់ឃ្មួញ,ខណ្ឌសែនសុខ, រាជធានីភ្នំពេញ</b>
                             </div>
-                            <div class="contact-line"><span>📍</span>
-                                <div><small>ទីតាំង</small><b>ផ្លូវលេខ៦៦០,សង្កាត់ឃ្មួញ,ខណ្ឌសែនសុខ, រាជធានីភ្នំពេញ</b>
-                                </div>
-                            </div>
-                            <div class="contact-line"><span>🌐</span>
-                                <div><small>គេហទំព័រ</small><a href="https://www.aub.edu.kh/tc/khm/" target="_blank"
-                                        rel="noopener">www.aub.edu.kh ↗</a></div>
-                            </div>
-                        </section>
-                    </aside>
-                    <!-- ប្រអប់លម្អិតអាហារូបករណ៍ (រត់ទទឹងធំទូលាយ) -->
-                    <article class="scholarship-info">
-                       <div class="table-responsive">
+                        </div>
+                        <div class="contact-line"><span><i class="bi bi-globe text-primary"></i></span>
+                            <div><small>គេហទំព័រ</small><a href="https://www.aub.edu.kh/tc/khm/" target="_blank"
+                                    rel="noopener">www.aub.edu.kh ↗</a></div>
+                        </div>
+                    </section>
+                </aside>
+                <!-- ប្រអប់លម្អិតអាហារូបករណ៍ (រត់ទទឹងធំទូលាយ) -->
+                <article class="scholarship-info">
+                    <div class="table-responsive">
                         <table class="table table-hover table-bordered table-majors mb-0" id="majorsTable">
                             <thead>
                                 <tr>
@@ -574,56 +568,59 @@
                                 <tr>
                                     <td>៣៣១</td>
                                     <td>ភាសាអង់គ្លេសសម្រាប់ទំនាក់ទំនងធុរកិច្ច</td>
-                                    <td class="text-center"><span class="badge bg-success-subtle text-success">៣០៩៤ នាក់</span></td>
+                                    <td class="text-center"><span class="badge bg-success-subtle text-success">៣០៩៤
+                                            នាក់</span></td>
                                     <td>អក្សរសាស្ត្រខ្មែរ,ភាសាបរទេស</td>
                                 </tr>
                                 <tr>
                                     <td>៣១២</td>
                                     <td>ការបង្រៀនភាសាអង់គ្លេស</td>
-                                    <td class="text-center"><span class="badge bg-success-subtle text-success">២៨១៧ នាក់</span></td>
+                                    <td class="text-center"><span class="badge bg-success-subtle text-success">២៨១៧
+                                            នាក់</span></td>
                                     <td>អក្សរសាស្ត្រខ្មែរ,ភាសាបរទេស</td>
                                 </tr>
                                 <tr>
                                     <td>៣១៣</td>
                                     <td>ភាសាអង់គ្លេសសម្រាប់បំណិនបកប្រែ</td>
-                                    <td class="text-center"><span class="badge bg-success-subtle text-success">២៤៦៣ នាក់</span></td>
+                                    <td class="text-center"><span class="badge bg-success-subtle text-success">២៤៦៣
+                                            នាក់</span></td>
                                     <td>អក្សរសាស្ត្រខ្មែរ,ភាសាបរទេស</td>
                                 </tr>
                             </tbody>
                         </table>
                     </div>
 
-                        <a href="https://reg.amt.live/en/web/signup" target="_blank" rel="noopener"
-                            class="scholarship-apply">
-                            📝 ដាក់ពាក្យឥឡូវនេះ <i class="bi bi-arrow-right"></i>
-                        </a>
-                        <div class="scholarship-note">សូមពិនិត្យលក្ខខណ្ឌ
-                            និងកាលបរិច្ឆេទដាក់ពាក្យនៅក្នុងសេចក្តីប្រកាសផ្លូវការមុនពេលដាក់ពាក្យ។</div>
-                            <div class="scholarship-note">សូមពិនិត្យលក្ខខណ្ឌ
-                            និងកាលបរិច្ឆេទដាក់ពាក្យនៅក្នុងសេចក្តីប្រកាសផ្លូវការមុនពេលដាក់ពាក្យ។</div>
-                            <div class="content-box my-5">
-                            <h3 class="section-title">លក្ខខណ្ឌពិសេសរបស់សាកលវិទ្យាល័យ</h3>
-                            <div class="alert alert-warning border-0 bg-warning-subtle text-dark small mb-3">
-                                <i class="fas fa-exclamation-triangle text-warning me-2"></i>
-                                <strong>ចំណាំសំខាន់៖</strong> ចំពោះមុខជំនាញមួយចំនួននៅ RUPP
-                                បេក្ខជនដែលជាប់អាហារូបករណ៍ក្រសួងអប់រំ
-                                ត្រូវឆ្លងកាត់ការប្រឡងតេស្តសមត្ថភាពបន្ថែមរបស់ដេប៉ាតឺម៉ង់។
-                            </div>
-                            <ul class="check-list small text-secondary mb-0">
-                                <li class="mb-2"><strong>វិទ្យាស្ថានភាសាបរទេស (IFL) និង DMC៖</strong>
-                                    តម្រូវឱ្យបេក្ខជនប្រឡងតេស្តភាសាអង់គ្លេស និងចំណេះដឹងទូទៅបន្ថែមនៅសាកលវិទ្យាល័យ។</li>
-                                <li class="mb-2"><strong>រយៈពេលសិក្សា៖</strong> ៤ ឆ្នាំ (ថ្នាក់ឆ្នាំសិក្សាមូលដ្ឋាន ១
-                                    ឆ្នាំ និងថ្នាក់ជំនាញ ៣ ឆ្នាំ)។</li>
-                                <li><strong>ការរក្សាអាហារូបករណ៍៖</strong> និស្សិតជ័យលាភីត្រូវខិតខំរៀនសូត្រ
-                                    និងគោរពវិន័យសាលា ដោយមិនត្រូវធ្លាក់មុខវិជ្ជាច្រើនលើសកំណត់ឡើយ
-                                    ដើម្បីរក្សាសិទ្ធិអាហារូបករណ៍រហូតដល់បញ្ចប់ឆ្នាំទី៤។</li>
-                            </ul>
+                    <a href="https://reg.amt.live/en/web/signup" target="_blank" rel="noopener"
+                        class="scholarship-apply">
+                        <i class="bi bi-list-check text-white"></i> ដាក់ពាក្យឥឡូវនេះ <i
+                            class="bi bi-arrow-right text-white"></i>
+                    </a>
+                    <div class="scholarship-note">សូមពិនិត្យលក្ខខណ្ឌ
+                        និងកាលបរិច្ឆេទដាក់ពាក្យនៅក្នុងសេចក្តីប្រកាសផ្លូវការមុនពេលដាក់ពាក្យ។</div>
+                    <div class="scholarship-note">សូមពិនិត្យលក្ខខណ្ឌ
+                        និងកាលបរិច្ឆេទដាក់ពាក្យនៅក្នុងសេចក្តីប្រកាសផ្លូវការមុនពេលដាក់ពាក្យ។</div>
+                    <div class="content-box my-5">
+                        <h3 class="section-title">លក្ខខណ្ឌពិសេសរបស់សាកលវិទ្យាល័យ</h3>
+                        <div class="alert alert-warning border-0 bg-warning-subtle text-dark small mb-3">
+                            <i class="fas fa-exclamation-triangle text-warning me-2"></i>
+                            <strong>ចំណាំសំខាន់៖</strong> ចំពោះមុខជំនាញមួយចំនួននៅ RUPP
+                            បេក្ខជនដែលជាប់អាហារូបករណ៍ក្រសួងអប់រំ
+                            ត្រូវឆ្លងកាត់ការប្រឡងតេស្តសមត្ថភាពបន្ថែមរបស់ដេប៉ាតឺម៉ង់។
                         </div>
-                    </article>
-                </div>
-            </section>
-        </main>
-    </header>
+                        <ul class="check-list small text-secondary mb-0">
+                            <li class="mb-2"><strong>វិទ្យាស្ថានភាសាបរទេស (IFL) និង DMC៖</strong>
+                                តម្រូវឱ្យបេក្ខជនប្រឡងតេស្តភាសាអង់គ្លេស និងចំណេះដឹងទូទៅបន្ថែមនៅសាកលវិទ្យាល័យ។</li>
+                            <li class="mb-2"><strong>រយៈពេលសិក្សា៖</strong> ៤ ឆ្នាំ (ថ្នាក់ឆ្នាំសិក្សាមូលដ្ឋាន ១
+                                ឆ្នាំ និងថ្នាក់ជំនាញ ៣ ឆ្នាំ)។</li>
+                            <li><strong>ការរក្សាអាហារូបករណ៍៖</strong> និស្សិតជ័យលាភីត្រូវខិតខំរៀនសូត្រ
+                                និងគោរពវិន័យសាលា ដោយមិនត្រូវធ្លាក់មុខវិជ្ជាច្រើនលើសកំណត់ឡើយ
+                                ដើម្បីរក្សាសិទ្ធិអាហារូបករណ៍រហូតដល់បញ្ចប់ឆ្នាំទី៤។</li>
+                        </ul>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
     <!-- Footer -->
     <div id="footer"></div>
 
@@ -674,7 +671,7 @@
 
     <!-- Bootstrap JS -->
     <!-- ONLY ONE Bootstrap JS -->
-    <script src="asset/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="../asset/bootstrap/js/bootstrap.bundle.min.js"></script>
     <script>
         AOS.init({
 
