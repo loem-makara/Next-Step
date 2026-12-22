@@ -73,9 +73,16 @@
                                 </a>
                             </li>
 
+                            <li class="nav-item">
+                                <a class="nav-link" href="university-navbar.html">
+                                   <i class="bi bi-building"></i>
+                                    សាកលវិទ្យាល័យ
+                                </a>
+                            </li>
+
                             <!-- Skill -->
                             <li class="nav-item">
-                                <a class="nav-link" href="skill.html">
+                                <a class="nav-link active" href="skill.html">
                                     <i class="bi bi-tools"></i>
                                     ជំនាញ
                                 </a>
@@ -134,54 +141,55 @@
                                 </button>
                             </div>
 
-                            <a href="notification.html" class="nav-icon" aria-label="Notifications">
-                                <i class="bi bi-bell"></i>
-                            </a>
+                            <div class="dropdown">
+                                <a href="#" class="nav-icon" aria-label="Notifications" data-bs-toggle="dropdown"
+                                    aria-expanded="false">
+                                    <i class="bi bi-bell"></i>
+                                </a>
+
+                                <ul class="dropdown-menu ">
+                                    <li>
+                                        <h6 class="dropdown-header">Notifications</h6>
+                                    </li>
+                                    <li><a class="dropdown-item" href="#">MKR</a></li>
+                                    <li><a class="dropdown-item" href="#">Lmkr</a></li>
+                                </ul>
+                            </div>
 
                             <!-- User Authentication -->
                             <div id="authArea" class="d-flex align-items-center gap-2">
-
-                                <!-- Before Login -->
-                                <!-- <div id="guestMenu" class="d-flex gap-2">
-                                    <a href="login.html" class="btn btn-outline-primary">
-                                        Login
-                                    </a>
-
-
-                                </div> -->
-                                <div>
-                                    <img src="../asset/css/photo/logo-email2.jpg" alt="" class="rounded-circle"
+                                <!-- <div>
+                                    <img src="../asset/css/photo/profile.png" alt="" class="rounded-circle"
                                         style="width: 40px;height: 40px;object-fit: cover;">
-                                </div>
+                                </div> -->
 
                                 <!-- After Login -->
-                                <div id="userMenu" class="d-none align-items-center gap-3">
+                                <div id="userMenu" class="d-flex align-items-center gap-3">
 
-                                    <!-- Notification -->
-                                    <a href="#" class="text-dark position-relative">
-                                        <i class="bi bi-bell fs-5"></i>
-                                    </a>
-
+                                    <!-- Profile Dropdown -->
                                     <!-- Profile Dropdown -->
                                     <div class="dropdown">
 
-                                        <button class="btn border-0 dropdown-toggle d-flex
-                                                align-items-center gap-2" data-bs-toggle="dropdown">
+                                        <button class="btn border-0 d-flex align-items-center gap-2" type="button"
+                                            id="profileDropdown" data-bs-toggle="dropdown" aria-expanded="false">
 
-                                            <img id="userPhoto" src="https://placehold.co/40x40" class="rounded-circle"
+                                            <img id="userPhoto" src="../asset/css/photo/profile.png" class="rounded-circle"
                                                 width="38" height="38" style="object-fit: cover;">
 
-                                            <span id="userName">User</span>
+                                            <!-- <span id="userName">User</span>
 
+                                            <i class="bi bi-chevron-down"></i> -->
                                         </button>
 
-                                        <ul class="dropdown-menu dropdown-menu-end">
+                                        <!-- Dropdown Menu -->
+                                        <ul class="dropdown-menu  shadow"
+                                            aria-labelledby="profileDropdown">
 
                                             <li class="px-3 py-2">
-                                                <strong id="profileName">User</strong>
+                                                <strong id="profileName">អ្នកប្រើប្រាស់</strong>
                                                 <br>
                                                 <small id="profileEmail" class="text-muted">
-                                                    user@gmail.com
+                                                  makara@gmail.com
                                                 </small>
                                             </li>
 
@@ -189,28 +197,21 @@
                                                 <hr class="dropdown-divider">
                                             </li>
 
-                                            <li>
+                                            <!-- <li>
                                                 <a class="dropdown-item" href="profile.html">
                                                     <i class="bi bi-person me-2"></i>
                                                     My Profile
                                                 </a>
-                                            </li>
+                                            </li> -->
 
-                                            <li>
-                                                <a class="dropdown-item" href="saved.html">
-                                                    <i class="bi bi-bookmark me-2"></i>
-                                                    Saved Universities
-                                                </a>
-                                            </li>
-
-                                            <li>
+                                            <!-- <li>
                                                 <hr class="dropdown-divider">
-                                            </li>
+                                            </li> -->
 
                                             <li>
                                                 <button class="dropdown-item text-danger" id="logoutBtn">
                                                     <i class="bi bi-box-arrow-right me-2"></i>
-                                                    Logout
+                                                    ចាកចេញ
                                                 </button>
                                             </li>
 
@@ -282,7 +283,7 @@
             </div>
         </div>
     </section>
-     <section>
+    <section>
         <div class="container ">
             <div class="title text-banner">
                 <p> <a href="skill.html"> <i class="bi bi-tools"></i>
@@ -291,7 +292,7 @@
             </div>
         </div>
     </section>
-    <section >
+    <section>
         <div class="container">
             <div data-aos="fade-up-left" class=" row g-4">
                 <div class="col-6">
@@ -358,7 +359,7 @@
                         </div>
                     </div>
                 </div>
-                <div class="col-6">
+                <div class="col-5">
                     <img src="../asset/css/photo/Mechanical_Industrial_Engineering_text.jpg" alt="" class="image-box rounded-2">
                 </div>
             </div>
@@ -371,8 +372,8 @@
 
                 <div data-aos="fade-up-left" data-aos-duration="300" class="col-12 col-md-6 col-lg-3">
                     <div>
-                        <img src="../asset/css/photo/Mechan.jpg" alt=""
-                            class="rounded-3 object-fit-cover" style="height: 150px;width: 100%;">
+                        <img src="../asset/css/photo/Mechan.jpg" alt="" class="rounded-3 object-fit-cover"
+                            style="height: 150px;width: 100%;">
                     </div>
                     <h5> <i class="bi bi-bank"></i> <br>ផ្នែកវិស្វកម្មមេកានិច</h5>
                 </div>
@@ -387,16 +388,16 @@
                 <div data-aos="fade-up-left" data-aos-duration="1000" class="col-12 col-md-6 col-lg-3">
 
                     <div>
-                        <img src="../asset/css/photo/HVAC_Engineer.jpg" alt=""
-                            class="rounded-3 object-fit-cover" style="height: 150px;width: 100%;">
+                        <img src="../asset/css/photo/HVAC_Engineer.jpg" alt="" class="rounded-3 object-fit-cover"
+                            style="height: 150px;width: 100%;">
                     </div>
                     <h5> <i class="bi bi-cash-coin"></i> <br>វិស្វករប្រព័ន្ធត្រជាក់ និងខ្យល់ចេញចូល</h5>
                 </div>
                 <div data-aos="fade-up-left" data-aos-duration="1200" class="col-12 col-md-6 col-lg-3">
 
                     <div>
-                        <img src="../asset/css/photo/Automotive.jpg" alt=""
-                            class="rounded-3 object-fit-cover" style="height: 150px;width: 100%;">
+                        <img src="../asset/css/photo/Automotive.jpg" alt="" class="rounded-3 object-fit-cover"
+                            style="height: 150px;width: 100%;">
                     </div>
                     <h5> <i class="bi bi-briefcase"></i> <br>វិស្វករយានយន្ត និងគ្រឿងចក្រធុនធ្ងន់</h5>
                 </div>
@@ -456,7 +457,10 @@
 
         });
 
+   
     </script>
+
+    
 
 
     <!-- Bootstrap JS -->

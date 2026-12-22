@@ -318,27 +318,20 @@
 
 <body>
     <!-- ================= NAVBAR ================= -->
-    <header>
-        <!-- ================= NAVBAR ================= -->
-        <header>
-             <nav class="navbar navbar-expand-lg bg-light sticky-top py-1">
+     <header>
+        <nav class="navbar navbar-expand-lg bg-light sticky-top py-1">
             <div class="container">
-
-                <!-- Logo -->
                 <a class="navbar-brand" href="home-page.html">
                     <img src="../asset/css/photo/logo.png" alt="LOGO" class="logo">
                 </a>
 
-                <!-- Mobile Toggle -->
                 <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas"
                     data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar" aria-label="Toggle navigation">
                     <span class="navbar-toggler-icon"></span>
                 </button>
 
-                <!-- Navbar Menu -->
                 <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasNavbar"
                     aria-labelledby="offcanvasNavbarLabel">
-
                     <div class="offcanvas-header">
                         <a class="navbar-brand" href="home-page.html">
                             <img src="../asset/css/photo/logo.png" alt="LOGO" class="logo">
@@ -347,42 +340,27 @@
                     </div>
 
                     <div class="offcanvas-body">
-
-                        <!-- Menu Center -->
                         <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
-
-                            <!-- Home -->
                             <li class="nav-item">
                                 <a class="nav-link" href="home-page.html">
-                                    <i class="bi bi-house"></i>
-                                    ទំព័រដើម
+                                    <i class="bi bi-house"></i> ទំព័រដើម
                                 </a>
                             </li>
-
-                            <!-- UNIVERSITY -->
                             <li class="nav-item">
                                 <a class="nav-link" href="university-navbar.html">
-                                    <i class="bi bi-building"></i>
-                                    សាកលវិទ្យាល័យ
+                                    <i class="bi bi-building"></i> សាកលវិទ្យាល័យ
                                 </a>
                             </li>
-
-                            <!-- Skill -->
                             <li class="nav-item">
                                 <a class="nav-link" href="skill.html">
-                                    <i class="bi bi-tools"></i>
-                                    ជំនាញ
+                                    <i class="bi bi-tools"></i> ជំនាញ
                                 </a>
                             </li>
-
-                            <!-- Scholarship Dropdown -->
                             <li class="nav-item dropdown">
-                                <a class="nav-link dropdown-toggle" href="scholoship.html" role="button"
+                                <a class="nav-link dropdown-toggle active" href="scholarship.html" role="button"
                                     data-bs-toggle="dropdown" aria-expanded="false">
-                                    <i class="bi bi-mortarboard"></i>
-                                    អាហារូបករណ៍
+                                    <i class="bi bi-mortarboard"></i> អាហារូបករណ៍
                                 </a>
-
                                 <ul class="dropdown-menu">
                                     <li>
                                         <a class="dropdown-item border-bottom border-secondary-subtle"
@@ -403,23 +381,16 @@
                                     </li>
                                 </ul>
                             </li>
-
-                            <!-- About -->
                             <li class="nav-item">
                                 <a class="nav-link" href="about-us.html">
-                                    <i class="bi bi-info-circle"></i>
-                                    អំពីយើង
+                                    <i class="bi bi-info-circle"></i> អំពីយើង
                                 </a>
                             </li>
-
                         </ul>
 
-                        <!-- Right Icons and Button -->
-                        <div class="navbar-actions d-flex align-items-center gap-3 ">
-
+                        <div class="navbar-actions d-flex align-items-center gap-3">
                             <div class="search-container">
                                 <input type="text" class="search-input" placeholder="Type to search...">
-
                                 <button class="search-icon-btn" aria-label="Search">
                                     <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
                                         <path
@@ -428,97 +399,68 @@
                                 </button>
                             </div>
 
-                            <a href="notification.html" class="nav-icon" aria-label="Notifications">
-                                <i class="bi bi-bell"></i>
-                            </a>
+                            <div class="dropdown">
+                                <a href="#" class="nav-icon" aria-label="Notifications" data-bs-toggle="dropdown"
+                                    aria-expanded="false">
+                                    <i class="bi bi-bell"></i>
+                                </a>
 
-                            <!-- User Authentication -->
+                                <ul class="dropdown-menu ">
+                                    <li>
+                                        <h6 class="dropdown-header">Notifications</h6>
+                                    </li>
+                                    <li><a class="dropdown-item" href="#">MKR</a></li>
+                                    <li><a class="dropdown-item" href="#">Lmkr</a></li>
+                                </ul>
+                            </div>
+
                             <div id="authArea" class="d-flex align-items-center gap-2">
+                                <img src="../asset/css/photo/profile.png" alt="Profile" class="rounded-circle"
+                                    style="width: 40px;height: 40px;object-fit: cover;">
 
-                                <!-- Before Login -->
-                                <!-- <div id="guestMenu" class="d-flex gap-2">
-                                    <a href="login.html" class="btn btn-outline-primary">
-                                        Login
-                                    </a>
-
-
-                                </div> -->
-                                <div>
-                                    <img src="../asset/css/photo/logo.png" alt="" class="rounded-circle"
-                                        style="width: 40px;height: 40px;object-fit: cover;">
-                                </div>
-
-                                <!-- After Login -->
                                 <div id="userMenu" class="d-none align-items-center gap-3">
-
-                                    <!-- Notification -->
                                     <a href="#" class="text-dark position-relative">
                                         <i class="bi bi-bell fs-5"></i>
                                     </a>
-
-                                    <!-- Profile Dropdown -->
                                     <div class="dropdown">
-
-                                        <button class="btn border-0 dropdown-toggle d-flex
-                                                align-items-center gap-2" data-bs-toggle="dropdown">
-
+                                        <button class="btn border-0 dropdown-toggle d-flex align-items-center gap-2"
+                                            data-bs-toggle="dropdown">
                                             <img id="userPhoto" src="https://placehold.co/40x40" class="rounded-circle"
                                                 width="38" height="38" style="object-fit: cover;">
-
                                             <span id="userName">User</span>
-
                                         </button>
-
                                         <ul class="dropdown-menu dropdown-menu-end">
-
                                             <li class="px-3 py-2">
-                                                <strong id="profileName">User</strong>
-                                                <br>
-                                                <small id="profileEmail" class="text-muted">
-                                                    user@gmail.com
-                                                </small>
+                                                <strong id="profileName">User</strong><br>
+                                                <small id="profileEmail" class="text-muted">user@gmail.com</small>
                                             </li>
-
-                                            <li>
-                                                <hr class="dropdown-divider">
-                                            </li>
-
+                                            <li><hr class="dropdown-divider"></li>
                                             <li>
                                                 <a class="dropdown-item" href="profile.html">
-                                                    <i class="bi bi-person me-2"></i>
-                                                    My Profile
+                                                    <i class="bi bi-person me-2"></i> My Profile
                                                 </a>
                                             </li>
-
                                             <li>
                                                 <a class="dropdown-item" href="saved.html">
-                                                    <i class="bi bi-bookmark me-2"></i>
-                                                    Saved Universities
+                                                    <i class="bi bi-bookmark me-2"></i> Saved Universities
                                                 </a>
                                             </li>
-
-                                            <li>
-                                                <hr class="dropdown-divider">
-                                            </li>
-
+                                            <li><hr class="dropdown-divider"></li>
                                             <li>
                                                 <button class="dropdown-item text-danger" id="logoutBtn">
-                                                    <i class="bi bi-box-arrow-right me-2"></i>
-                                                    Logout
+                                                    <i class="bi bi-box-arrow-right me-2"></i> Logout
                                                 </button>
                                             </li>
-
                                         </ul>
                                     </div>
                                 </div>
                             </div>
                         </div>
-
                     </div>
                 </div>
             </div>
         </nav>
-        </header>
+    </header>
         <main>
             <section class="scholarship-page">
                 <div class="breadcrumb"><a href="home-page.html">ទំព័រដើម</a><span>›</span><a href="ministry-of-edu.html">អាហារូបករណ៍ក្រសួងអប់រំ យុវជន និងកីឡា</a><span>›</span><span>សាកលវិទ្យាល័យជាតិគ្រប់គ្រង</span></div>
@@ -531,7 +473,7 @@
                         </div>
                         <!-- ប្រអប់គន្លឹះ -->
                         <section class="info-card">
-                            <h4>💡 គន្លឹះសម្រាប់អ្នកដាក់ពាក្យអាហារូបករណ៍ក្រសួងអប់រំ យុវជន និងកីឡា</h4>
+                            <h4><i class="bi bi-lightbulb-fill text-primary"></i> គន្លឹះសម្រាប់អ្នកដាក់ពាក្យអាហារូបករណ៍ក្រសួងអប់រំ យុវជន និងកីឡា</h4>
                             <ul class="check-list">
                                 <li>សិស្សទូទៅ ចំនួន ៦២០៦នាក់</li>
                                 <li>សិស្សអាទិភាពនារី ចំនួន ១៥០៣នាក់</li>
@@ -545,14 +487,14 @@
                         <!-- ប្រអប់ទំនាក់ទំនង -->
                         <section class="info-card">
                             <h4>ព័ត៌មានទំនាក់ទំនង</h4>
-                            <div class="contact-line"><span>🏛️</span>
+                            <div class="contact-line"><span><i class="bi bi-bank2 text-primary"></i></span>
                                 <div><small>សាកលវិទ្យាល័យ</small><b>សាកលវិទ្យាល័យជាតិគ្រប់គ្រង</b></div>
                             </div>
-                            <div class="contact-line"><span>📍</span>
+                            <div class="contact-line"><span><i class="bi bi-geo-fill text-primary"></i></span>
                                 <div><small>ទីតាំង</small><b>ផ្លូវលេខ៩៦,គ្រីស្តូហ្វឺ ហូ,ខណ្ឌដូនពេញ, រាជធានីភ្នំពេញ</b>
                                 </div>
                             </div>
-                            <div class="contact-line"><span>🌐</span>
+                            <div class="contact-line"><span><i class="bi bi-globe text-primary"></i></span>
                                 <div><small>គេហទំព័រ</small><a href="https://numuniversity.com/" target="_blank"
                                         rel="noopener">www.numuniversity.com ↗</a></div>
                             </div>
@@ -631,7 +573,7 @@
 
                         <a href="https://reg.amt.live/en/web/signup" target="_blank" rel="noopener"
                             class="scholarship-apply">
-                            📝 ដាក់ពាក្យឥឡូវនេះ <i class="bi bi-arrow-right"></i>
+                            <i class="bi bi-list-check text-white"></i> ដាក់ពាក្យឥឡូវនេះ <i class="bi bi-arrow-right text-white"></i>
                         </a>
                         <div class="scholarship-note">សូមពិនិត្យលក្ខខណ្ឌ
                             និងកាលបរិច្ឆេទដាក់ពាក្យនៅក្នុងសេចក្តីប្រកាសផ្លូវការមុនពេលដាក់ពាក្យ។</div>
@@ -657,7 +599,6 @@
                 </div>
             </section>
         </main>
-    </header>
     <!-- Footer -->
     <div id="footer"></div>
 
@@ -708,7 +649,7 @@
 
     <!-- Bootstrap JS -->
     <!-- ONLY ONE Bootstrap JS -->
-    <script src="asset/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="../asset/bootstrap/js/bootstrap.bundle.min.js"></script>
     <script>
         AOS.init({
 

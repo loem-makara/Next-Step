@@ -139,10 +139,13 @@ section {
 }
 
 .navbar .nav-link.active {
-    color: #0d6efd;
+    color: #0046ae;
     font-weight: 600;
 }
 
+/* .nav-link.active{
+    border-bottom: 0 !important;
+} */
 .navbar-actions {
     flex-shrink: 0;
 }
@@ -533,7 +536,7 @@ section {
 
 .search-input {
     width: 60px;
-    height: 60px;
+    height: 50px;
     background: transparent;
     border-radius: 30px;
     border: none;
@@ -543,6 +546,7 @@ section {
     color: transparent;
     box-shadow: none;
     transition: width 0.4s ease, color 0.4s ease;
+    margin-top: 10px;
 }
 
 .search-input:focus {
@@ -1301,7 +1305,13 @@ body:has(.login-container) {
 .read-more-btn[aria-expanded="true"] {
     display: none !important;
 }
-.nav-pills .nav-link:hover {
-    background-color: #0AB2FA!important;
-    color: white !important;
+
+.social-icons i {
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.social-icons i:hover {
+    color: #0d6efd !important;
+    transform: translateY(-5px) scale(1.3);
 }
