@@ -143,9 +143,9 @@ section {
     font-weight: 600;
 }
 
-.nav-link.active{
+/* .nav-link.active{
     border-bottom: 0 !important;
-}
+} */
 .navbar-actions {
     flex-shrink: 0;
 }
