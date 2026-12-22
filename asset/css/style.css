@@ -461,7 +461,10 @@ section {
     height: 200px;
     object-fit: cover;
 }
-
+.image-school{
+    width: 100%;
+   
+}
 .image-slide {
     width: 100%;
     height: auto;
@@ -1267,10 +1270,7 @@ body:has(.login-container) {
         font-size: 22px;
     }
 }
-.image-school{
-    width: 550px;
-    height: auto;
-}
+
 .img-techno{
     width: 150px;
     height: auto;
