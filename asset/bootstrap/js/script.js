@@ -135,6 +135,9 @@ document.getElementById('sendOtpBtn')
 // =====================================
 // 7. VERIFY OTP
 // =====================================
+// =====================================
+// 7. VERIFY OTP
+// =====================================
 
 document.getElementById('verifyOtpBtn')
 .addEventListener('click', () => {
@@ -149,27 +152,10 @@ document.getElementById('verifyOtpBtn')
         return;
     }
 
-    if (!/^\d{6}$/.test(otp)) {
-
-        message.style.color = 'red';
-        message.textContent = 'OTP ត្រូវមានលេខ 6 ខ្ទង់!';
-
-        return;
-    }
-
-    if (otp !== generatedOTP) {
-
-        message.style.color = 'red';
-        message.textContent = 'លេខកូដ OTP មិនត្រឹមត្រូវទេ!';
-
-        return;
-    }
-
+    // User can enter any OTP
     showStep(stepPassword);
 
 });
-
-
 // =====================================
 // 8. RESEND OTP
 // =====================================
@@ -195,12 +181,52 @@ document.getElementById('resendOtp')
 // 9. SET NEW PASSWORD
 // =====================================
 
+// document.getElementById('savePasswordBtn')
+// .addEventListener('click', () => {
+
+//     const password = newPassword.value;
+//     const confirm = confirmPassword.value;
+
+//     if (password === '' || confirm === '') {
+
+//         message.style.color = 'red';
+//         message.textContent = 'សូមបំពេញ Password ទាំងពីរ!';
+
+//         return;
+//     }
+
+//     if (password.length < 8) {
+
+//         message.style.color = 'red';
+//         message.textContent = 'Password ត្រូវមានយ៉ាងតិច 8 តួអក្សរ!';
+
+//         return;
+//     }
+
+//     if (password !== confirm) {
+
+//         message.style.color = 'red';
+//         message.textContent = 'Password មិនដូចគ្នាទេ!';
+
+//         return;
+//     }
+
+//     // Show Success
+//     showStep(stepSuccess);
+
+// });
+
+// =====================================
+// 9. SET NEW PASSWORD
+// =====================================
+
 document.getElementById('savePasswordBtn')
 .addEventListener('click', () => {
 
-    const password = newPassword.value;
-    const confirm = confirmPassword.value;
+    const password = newPassword.value.trim();
+    const confirm = confirmPassword.value.trim();
 
+    // Check empty
     if (password === '' || confirm === '') {
 
         message.style.color = 'red';
@@ -209,14 +235,7 @@ document.getElementById('savePasswordBtn')
         return;
     }
 
-    if (password.length < 8) {
-
-        message.style.color = 'red';
-        message.textContent = 'Password ត្រូវមានយ៉ាងតិច 8 តួអក្សរ!';
-
-        return;
-    }
-
+    // Check password match
     if (password !== confirm) {
 
         message.style.color = 'red';
@@ -229,7 +248,6 @@ document.getElementById('savePasswordBtn')
     showStep(stepSuccess);
 
 });
-
 
 // =====================================
 // 10. FINISH - BACK TO LOGIN

@@ -1,258 +1,1110 @@
+
 <!DOCTYPE html>
-<html lang="en">
+<html lang="km">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>lernning</title>
+
+    <title>Next Step | Learning</title>
+
     <!-- Bootstrap CSS -->
     <link rel="stylesheet" href="asset/bootstrap/css/bootstrap.css">
+
     <!-- Your CSS -->
     <link rel="stylesheet" href="asset/css/style.css">
-    <!-- Google Font -->
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Kantumruy+Pro:wght@100;200;300;400;500;600;700&display=swap"
-        rel="stylesheet ">
-    <!-- FONT ICON -->
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
-    <!-- Swiper CSS -->
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <link href="https://fonts.googleapis.com/css2?family=Kantumruy+Pro:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+    <!-- Swiper -->
     <link rel="stylesheet" href="asset/css/swiper.css">
     <link rel="stylesheet" href="asset/css/theme.min.css">
-    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
-</head>
-<style>
-    .nexstep {
-        position: absolute;
-        top: 40%;
-        left: 30%;
-        transform: translateX(-50%);
-        white-space: nowrap;
-    }
 
-   
-</style>
+    <!-- AOS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <style>
+        
+     /* Team Card */
+.team-card {
+    max-width: 280px;
+    margin: auto;
+    border-radius: 15px;
+}
+
+/* Team Image */
+.team-img {
+    width: 90px;
+    height: 90px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 2px solid #0d6efd;
+}
+
+/* Card Body */
+.team-card .card-body {
+    padding: 15px 10px;
+}
+
+
+
+        :root {
+            --primary: #123477;
+            --secondary: #3157a4;
+            --accent: #f5b544;
+            --light-bg: #f5f8ff;
+            --text-dark: #172b4d;
+            --text-muted: #667085;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Kantumruy Pro', 'Poppins', sans-serif;
+            color: var(--text-dark);
+            background: #ffffff;
+            overflow-x: hidden;
+        }
+
+        /* ================= NAVBAR ================= */
+
+        #navbar {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            background: #ffffff;
+        }
+
+        /* ================= HERO SECTION ================= */
+
+        .hero-section {
+            position: relative;
+            min-height: 530px;
+            display: flex;
+            align-items: center;
+            overflow: hidden;
+            border-radius: 22px;
+            margin-top: 20px;
+            background: var(--primary);
+        }
+
+        .hero-image {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            opacity: 0.28;
+        }
+
+        .hero-overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(
+                90deg,
+                rgba(9, 31, 77, 0.97),
+                rgba(18, 52, 119, 0.82),
+                rgba(18, 52, 119, 0.35)
+            );
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            max-width: 750px;
+            padding: 65px 55px;
+            color: white;
+        }
+
+        .hero-label {
+            display: inline-block;
+            padding: 8px 18px;
+            border-radius: 50px;
+            background: rgba(255, 255, 255, 0.15);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            color: #ffffff;
+            font-size: 14px;
+            margin-bottom: 22px;
+        }
+
+        .hero-content h1 {
+            font-size: clamp(30px, 5vw, 48px);
+            font-weight: 700;
+            line-height: 1.5;
+            margin-bottom: 20px;
+        }
+
+        .hero-content h1 span {
+            color: var(--accent);
+        }
+
+        .hero-content p {
+            font-size: 17px;
+            line-height: 2;
+            color: rgba(255, 255, 255, 0.88);
+            margin-bottom: 30px;
+        }
+
+        .hero-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 13px 25px;
+            background: var(--accent);
+            color: #172b4d;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        .hero-btn:hover {
+            background: #ffffff;
+            color: var(--primary);
+            transform: translateY(-3px);
+        }
+
+        /* ================= SECTION COMMON ================= */
+
+        .section-padding {
+            padding: 85px 0;
+        }
+
+        .section-label {
+            color: var(--secondary);
+            font-weight: 600;
+            font-size: 14px;
+            letter-spacing: 1px;
+            margin-bottom: 10px;
+        }
+
+        .section-title {
+            font-size: 32px;
+            font-weight: 700;
+            color: var(--primary);
+            margin-bottom: 15px;
+        }
+
+        .section-description {
+            color: var(--text-muted);
+            font-size: 16px;
+            line-height: 1.9;
+            max-width: 650px;
+            margin: 0 auto;
+        }
+
+        /* ================= FEATURE CARDS ================= */
+
+        .feature-section {
+            background: var(--light-bg);
+        }
+
+        .feature-card {
+            height: 100%;
+            background: #ffffff;
+            border-radius: 15px;
+            overflow: hidden;
+            border: 1px solid #e8edf5;
+            transition: 0.35s ease;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 15px 35px rgba(18, 52, 119, 0.12);
+            border-color: transparent;
+        }
+
+        .feature-image {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+        }
+
+        .feature-content {
+            padding: 24px 20px;
+        }
+
+        .feature-icon {
+            width: 48px;
+            height: 48px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border-radius: 12px;
+            background: #edf3ff;
+            color: var(--primary);
+            font-size: 23px;
+            margin-bottom: 17px;
+        }
+
+        .feature-content h5 {
+            color: var(--primary);
+            font-size: 19px;
+            font-weight: 700;
+            margin-bottom: 12px;
+        }
+
+        .feature-content p {
+            color: var(--text-muted);
+            line-height: 1.8;
+            font-size: 15px;
+            margin-bottom: 0;
+        }
+
+        /* ================= INFORMATION SECTION ================= */
+
+        .info-image-wrapper {
+            position: relative;
+            padding: 15px;
+        }
+
+        .info-image {
+            width: 100%;
+            height: 390px;
+            object-fit: cover;
+            border-radius: 18px;
+            box-shadow: 0 12px 35px rgba(0, 0, 0, 0.10);
+        }
+
+        .info-content {
+            padding: 25px 15px;
+        }
+
+        .info-content h2 {
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 29px;
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+
+        .info-content p {
+            color: var(--text-muted);
+            font-size: 16px;
+            line-height: 2;
+            text-align: justify;
+        }
+
+        .info-list {
+            list-style: none;
+            padding: 0;
+            margin-top: 22px;
+        }
+
+        .info-list li {
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            margin-bottom: 14px;
+            color: var(--text-dark);
+        }
+
+        .info-list i {
+            color: #1c9b70;
+            font-size: 20px;
+        }
+
+        /* ================= CALL TO ACTION ================= */
+
+        .cta-section {
+            background: linear-gradient(120deg, #102e6c, #3157a4);
+            border-radius: 18px;
+            padding: 55px 25px;
+            text-align: center;
+            color: #ffffff;
+            margin-bottom: 30px;
+        }
+
+        .cta-section h2 {
+            font-size: 29px;
+            font-weight: 700;
+            margin-bottom: 15px;
+        }
+
+        .cta-section p {
+            color: rgba(255, 255, 255, 0.85);
+            line-height: 1.8;
+            margin-bottom: 25px;
+        }
+
+        .cta-btn {
+            display: inline-block;
+            padding: 12px 28px;
+            background: var(--accent);
+            color: #172b4d;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        .cta-btn:hover {
+            background: #ffffff;
+            color: var(--primary);
+            transform: translateY(-3px);
+        }
+
+        /* ================= FOOTER ================= */
+
+        footer {
+            background: #f7f9fc;
+            padding-top: 55px;
+        }
+
+        .footer-title {
+            color: var(--primary);
+            font-size: 19px;
+            font-weight: 700;
+            margin-bottom: 22px;
+        }
+
+        .footer-description {
+            color: var(--text-muted);
+            line-height: 1.9;
+            font-size: 14px;
+        }
+
+        .footer-link {
+            display: block;
+            color: var(--text-muted);
+            text-decoration: none;
+            margin-bottom: 13px;
+            transition: 0.3s;
+        }
+
+        .footer-link:hover {
+            color: var(--primary);
+            padding-left: 5px;
+        }
+
+        .footer-contact {
+            color: var(--text-muted);
+            margin-bottom: 13px;
+        }
+
+        .social-icons {
+            display: flex;
+            gap: 12px;
+        }
+
+        .social-icons a {
+            width: 38px;
+            height: 38px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: #e8eef9;
+            color: var(--primary);
+            border-radius: 50%;
+            text-decoration: none;
+            font-size: 18px;
+            transition: 0.3s;
+        }
+
+        .social-icons a:hover {
+            background: var(--primary);
+            color: #ffffff;
+            transform: translateY(-4px);
+        }
+
+        .copyright {
+            border-top: 1px solid #e4e9f1;
+            margin-top: 35px;
+            padding: 20px 0;
+            color: var(--text-muted);
+            font-size: 14px;
+        }
+
+        /* ================= RESPONSIVE ================= */
+
+        @media (max-width: 768px) {
+            .hero-section {
+                min-height: 480px;
+                border-radius: 14px;
+            }
+
+            .hero-content {
+                padding: 40px 25px;
+            }
+
+            .hero-content h1 {
+                font-size: 30px;
+            }
+
+            .hero-content p {
+                font-size: 15px;
+            }
+
+            .section-padding {
+                padding: 60px 0;
+            }
+
+            .section-title {
+                font-size: 26px;
+            }
+
+            .info-image {
+                height: 280px;
+            }
+
+            .info-content {
+                padding: 20px 5px;
+            }
+
+            .info-content h2 {
+                font-size: 24px;
+            }
+
+            .cta-section h2 {
+                font-size: 24px;
+            }
+        }
+
+        @media (max-width: 576px) {
+            .hero-section {
+                min-height: 430px;
+            }
+
+            .hero-content {
+                padding: 30px 20px;
+            }
+
+            .hero-content h1 {
+                font-size: 25px;
+            }
+
+            .hero-content p {
+                font-size: 14px;
+            }
+
+            .feature-image {
+                height: 190px;
+            }
+        }
+    </style>
+</head>
 
 <body>
-    <!-- Navbar -->
+
+    <!-- ================= NAVBAR ================= -->
+
     <div id="navbar" class="sticky-top"></div>
+
     <main>
-        <div class="container">
-            <div class="row position-relative">
 
-                <img src="asset/css/photo/logolernning.jpg" alt="Learning Page" class="img-fluid w-100 opacity-50">
+        <!-- ================= HERO SECTION ================= -->
 
-                <div class="position-absolute w-100 text-center nexstep">
+        <section class="container">
+            <div class="hero-section">
 
-                    <h1 class=" fs-5 fw-bold">សូមស្វាគមន៍មកកាន់ Page Next Step</h1> <br>
+                <img src="asset/css/photo/logolernning.jpg"
+                    alt="Next Step Learning"
+                    class="hero-image">
 
-                    <p class="btn">Next Step ត្រូវបានបង្កើតឡើងក្នុងគោលបំណងជួយសិស្សានុសិស្ស
-                        ជាពិសេសសិស្សដែលទើបប្រឡងបញ្ចប់ថ្នាក់ទី១២ <br> ឱ្យមានភាពងាយស្រួលក្នុងការស្វែងរកព័ត៌មាន
-                        និងរៀបចំផែនការសម្រាប់អនាគតរបស់ខ្លួន</p>
+                <div class="hero-overlay"></div>
 
-                </div>
-            </div>
-            
-              <section class="m-5">
-            <div class="container">
-                <div class="row ">
-                    <h4>តើ Next Step ជួយអ្នកបានអ្វីខ្លះ<i class="bi bi-question-circle-fill"></i></h4>
+                <div class="hero-content" data-aos="fade-up">
 
-                    <div data-aos="fade-up" data-aos-duration="300" class="col-12 col-md-6 col-lg-3">
-                        <div>
-                            <img src="../asset/css/photo/erika-fletcher-MZxqc6n9qCw-unsplash.jpg" alt=""
-                                class="rounded-3 object-fit-cover" style="height: 150px;width: 100%;">
-                        </div>
-                        <h5> <i class="bi bi-bank"></i> <br> សាកលវិទ្យាល័យ</h5>
-                        <p>ស្វែងរកសាលា ថ្លៃសិក្សា ទីតាំង <br> និងលក្ខខណ្ឌចូលរៀន</p>
+                    <span class="hero-label">
+                        <i class="bi bi-mortarboard-fill me-2"></i>
+                        NEXT STEP EDUCATION
+                    </span>
 
-                    </div>
-                    <div data-aos="fade-up" data-aos-duration="700" class="col-12 col-md-6 col-lg-3">
+                    <h1>
+                        សូមស្វាគមន៍មកកាន់
+                        <span>Next Step</span>
+                    </h1>
 
-                        <div>
-                            <img src="../asset/css/photo/skill.jpg" alt="" class="rounded-3 object-fit-cover"
-                                style="height: 150px;width: 100%;">
-                        </div>
-                        <h5> <i class="bi bi-lightbulb"></i> <br> ជំនាញ</h5>
-                        <p>IT,Engineering,Law,Business <br>និងជំនាញផ្សេងៗទៀត</p>
+                    <p>
+                        Next Step ត្រូវបានបង្កើតឡើងក្នុងគោលបំណងជួយសិស្សានុសិស្ស
+                        ជាពិសេសសិស្សដែលទើបប្រឡងបញ្ចប់ថ្នាក់ទី១២
+                        ឱ្យមានភាពងាយស្រួលក្នុងការស្វែងរកព័ត៌មាន
+                        និងរៀបចំផែនការសម្រាប់អនាគតរបស់ខ្លួន។
+                    </p>
 
-                    </div>
-                    <div data-aos="fade-up" data-aos-duration="1000" class="col-12 col-md-6 col-lg-3">
-
-                        <div>
-                            <img src="../asset/css/photo/scholarship.jpg" alt="" class="rounded-3 object-fit-cover"
-                                style="height: 150px;width: 100%;">
-                        </div>
-                        <h5> <i class="bi bi-cash-coin"></i> <br> អាហារូបករណ៍</h5>
-                        <p>ស្វែងរកឪកាសទទួលបានអាហាររូករណ៍និង <br>ជំនួយថ្លៃសិក្សា</p>
-
-                    </div>
-                    <div data-aos="fade-up" data-aos-duration="1200" class="col-12 col-md-6 col-lg-3">
-
-                        <div>
-                            <img src="../asset/css/photo/Career.jpg" alt="" class="rounded-3 object-fit-cover"
-                                style="height: 150px;width: 100%;">
-                        </div>
-                        <h5> <i class="bi bi-briefcase"></i> <br> ជំនាញ និងអាជីព</h5>
-                        <p>ស្វែងយល់ពីជំនាញដែលត្រូវការសម្រាប់<br>ការងារ និងអាជីពនាពេលអនាគត</p>
-
-                    </div>
-
-                    <!-- <div class="col-4">
-                        <img src="photo/pexels-delot-16420473.jpg" alt="" class="card-img-top rounded-3">
-                    </div> -->
-                </div>
-            </div>
-        </section>
-        </div>
-        <section class="m-5">
-            <div class="container">
-                <div class="row justify-content-between">
-                    <div class="col-12 col-md-6">
-                        <!-- <img src="asset/css/photo/Ai-.jpg" alt="" class="card-img-top rounded-3 h-75"> -->
-                    </div>
-                    <div class="col-12 col-md-6 mt-10 ">
-                        <h5 class="text-align-justify">ការរើសជំនាញសិក្សាគឺវាសំខាន់សម្រាប់សម្រាប់យើងមេនទេន
-                            ចឹងហើយមុនសម្រាច់ចិត្តត្រូវគិតអោយបានវែងឆ្ងាយ បើរើសខុសវាអាចអោយយើង ខាតពេល ខាតវេលា
-                            ខាតទាំងលុយកាក់ យើងត្រូវស្វែងយល់អំពីជំនាញនោះ លក្ខខ័ណ្ឌកាងារ ដើម្បីអានាគតយើងទទួលបានផលល្អ
-                            មានការងារជាមួយយើងអស់មួយជីវិត។​<br>ចំពោះសាលាក៏សំខាន់ដែរ​ សាលាមានវិន័យត្រឹមត្រូវ
-                            មានវេនសិក្សាត្រឹមត្រូវ គ្រូមានសម្មាតិភាព មកបង្រៀនទៀងទាត់ ។
-                        </h5>
-
-                    </div>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <!-- JavaScript -->
-    <!-- <script src="../asset/bootstrap/js/components.js"></script> -->
-    <!-- Footer -->
-    <!-- <div id="footer"></div> -->
-
-
-    <!-- Footer -->
-    <!-- ================= FOOTER ================= -->
-
-<footer>
-
-    <section class="mt-5 ">
-
-        <!-- Main Footer -->
-
-        <div class="container border-1 border-bottom border-secondary border-opacity-10 pb-4">
-
-            <div class="row justify-content-between g-4">
-
-
-                <!-- Logo & Description -->
-
-                <div class="col-12 col-md-6 col-lg-3">
-
-                    <a href="index.html">
-
-                        <img src="../asset/css/photo/logo.png" alt="Education Logo" width="80" height="60">
-
+                    <a href="page/university.html" class="hero-btn">
+                        ចាប់ផ្ដើមស្វែងរក
+                        <i class="bi bi-arrow-right"></i>
                     </a>
 
-                    <p class="text-secondary">
+                </div>
+            </div>
+        </section>
 
-                        Next Step គឺជា Website
-                        ដែលត្រូវបានបង្កើតឡើងដើម្បីជួយសិស្សវិទ្យាល័យនៅកម្ពុជាស្វែងយល់អំពីឱកាសសិក្សាបន្ត
-                        បន្ទាប់ពីបញ្ចប់ការសិក្សាថ្នាក់ទី១២Websiteនេះផ្ដល់ព័ត៌មានអំពីសាកលវិទ្យាល័យកម្មវិធីសិក្សា
-                        អាហារូបករណ៍និងជំនាញមានប្រយោជន៍
-                        ដើម្បីជួយសិស្សឱ្យធ្វើការសម្រេចចិត្តបានកាន់តែល្អអំពីអនាគតរបស់ខ្លួន
 
+        <!-- ================= FEATURES SECTION ================= -->
+
+        <section class="feature-section section-padding">
+
+            <div class="container">
+
+                <div class="text-center mb-5" data-aos="fade-up">
+
+                    <p class="section-label">WHAT WE PROVIDE</p>
+
+                    <h2 class="section-title">
+                        តើ Next Step ជួយអ្នកបានអ្វីខ្លះ?
+                    </h2>
+
+                    <p class="section-description">
+                        យើងផ្ដល់ព័ត៌មានសំខាន់ៗដើម្បីជួយអ្នកស្វែងយល់
+                        និងសម្រេចចិត្តអំពីការសិក្សាបន្តនាពេលអនាគត។
                     </p>
 
                 </div>
-                <!-- Company -->
-                <div class="col-auto ">
 
-                    <h3>
-                        គេហទំព័រផ្សេង
-                    </h3>
+                <div class="row g-4">
 
-                    <a href="page/auth/login.html" class="d-block text-decoration-none  mb-2">
+                    <!-- University -->
+
+                    <div class="col-12 col-sm-6 col-lg-3"
+                        data-aos="fade-up" data-aos-duration="400">
+
+                        <div class="feature-card">
+
+                            <img src="../asset/css/photo/erika-fletcher-MZxqc6n9qCw-unsplash.jpg"
+                                alt="University"
+                                class="feature-image">
+
+                            <div class="feature-content">
+
+                                <div class="feature-icon">
+                                    <i class="bi bi-bank"></i>
+                                </div>
+
+                                <h5>សាកលវិទ្យាល័យ</h5>
+
+                                <p>
+                                    ស្វែងរកសាលា ថ្លៃសិក្សា ទីតាំង
+                                    និងលក្ខខណ្ឌចូលរៀន។
+                                </p>
+
+                            </div>
+
+                        </div>
+                    </div>
+
+
+                    <!-- Skills -->
+
+                    <div class="col-12 col-sm-6 col-lg-3"
+                        data-aos="fade-up" data-aos-duration="600">
+
+                        <div class="feature-card">
+
+                            <img src="../asset/css/photo/skill.jpg"
+                                alt="Skills"
+                                class="feature-image">
+
+                            <div class="feature-content">
+
+                                <div class="feature-icon">
+                                    <i class="bi bi-lightbulb"></i>
+                                </div>
+
+                                <h5>ជំនាញ</h5>
+
+                                <p>
+                                    ស្វែងយល់ពី IT, Engineering, Law,
+                                    Business និងជំនាញផ្សេងៗទៀត។
+                                </p>
+
+                            </div>
+
+                        </div>
+                    </div>
+
+
+                    <!-- Scholarship -->
+
+                    <div class="col-12 col-sm-6 col-lg-3"
+                        data-aos="fade-up" data-aos-duration="800">
+
+                        <div class="feature-card">
+
+                            <img src="../asset/css/photo/scholarship.jpg"
+                                alt="Scholarship"
+                                class="feature-image">
+
+                            <div class="feature-content">
+
+                                <div class="feature-icon">
+                                    <i class="bi bi-cash-coin"></i>
+                                </div>
+
+                                <h5>អាហារូបករណ៍</h5>
+
+                                <p>
+                                    ស្វែងរកឱកាសទទួលបានអាហារូបករណ៍
+                                    និងជំនួយថ្លៃសិក្សា។
+                                </p>
+
+                            </div>
+
+                        </div>
+                    </div>
+
+
+                    <!-- Career -->
+
+                    <div class="col-12 col-sm-6 col-lg-3"
+                        data-aos="fade-up" data-aos-duration="1000">
+
+                        <div class="feature-card">
+
+                            <img src="../asset/css/photo/Career.jpg"
+                                alt="Career"
+                                class="feature-image">
+
+                            <div class="feature-content">
+
+                                <div class="feature-icon">
+                                    <i class="bi bi-briefcase"></i>
+                                </div>
+
+                                <h5>ជំនាញ និងអាជីព</h5>
+
+                                <p>
+                                    ស្វែងយល់ពីជំនាញដែលត្រូវការសម្រាប់
+                                    ការងារ និងអាជីពនាពេលអនាគត។
+                                </p>
+
+                            </div>
+
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ================= INFORMATION SECTION ================= -->
+
+        <section class="section-padding">
+
+            <div class="container">
+
+                <div class="row align-items-center g-5">
+
+                    <div class="col-12 col-md-6"
+                        data-aos="fade-right">
+
+                        <div class="info-image-wrapper">
+
+                            <img src="asset/css/photo/scholaship-img.jpg"
+                                alt="Education Planning"
+                                class="info-image">
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="col-12 col-md-6"
+                        data-aos="fade-left">
+
+                        <div class="info-content">
+
+                            <p class="section-label">
+                                PLAN YOUR FUTURE
+                            </p>
+
+                            <h2>
+                                ជ្រើសរើសជំនាញត្រឹមត្រូវ
+                                ដើម្បីកសាងអនាគតរបស់អ្នក
+                            </h2>
+
+                            <p>
+                                ការជ្រើសរើសជំនាញសិក្សាគឺមានសារៈសំខាន់សម្រាប់យើង។
+                                ដូច្នេះ មុននឹងសម្រេចចិត្ត អ្នកគួរតែគិតឱ្យបានវែងឆ្ងាយ។
+                                ប្រសិនបើជ្រើសរើសខុស វាអាចធ្វើឱ្យយើងខាតពេលវេលា
+                                និងថវិកា។
+                            </p>
+
+                            <p>
+                                យើងគួរស្វែងយល់អំពីជំនាញនោះ លក្ខខណ្ឌការងារ
+                                និងឱកាសការងារនាពេលអនាគត។
+                                ចំពោះសាកលវិទ្យាល័យក៏សំខាន់ដែរ
+                                ដូចជា វិន័យ គុណភាពការបង្រៀន និងកម្មវិធីសិក្សា។
+                            </p>
+
+                            <ul class="info-list">
+
+                                <li>
+                                    <i class="bi bi-check-circle-fill"></i>
+                                    <span>ស្វែងយល់ពីជំនាញមុនពេលជ្រើសរើស</span>
+                                </li>
+
+                                <li>
+                                    <i class="bi bi-check-circle-fill"></i>
+                                    <span>ពិនិត្យមើលសាកលវិទ្យាល័យ និងថ្លៃសិក្សា</span>
+                                </li>
+
+                                <li>
+                                    <i class="bi bi-check-circle-fill"></i>
+                                    <span>រៀបចំផែនការសម្រាប់អនាគតរបស់អ្នក</span>
+                                </li>
+
+                            </ul>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- ================= CALL TO ACTION ================= -->
+
+        <section class="container mb-5">
+
+            <div class="cta-section" data-aos="zoom-in">
+
+                <h2>
+                    អនាគតរបស់អ្នក ចាប់ផ្ដើមពីការសម្រេចចិត្តថ្ងៃនេះ
+                </h2>
+
+                <p>
+                    កុំបារម្ភអំពីការជ្រើសរើសផ្លូវសិក្សា។
+                    ចាប់ផ្ដើមស្វែងរកព័ត៌មាន និងរៀបចំជំហានបន្ទាប់របស់អ្នកជាមួយ Next Step។
+                </p>
+
+                <a href="page/university.html" class="cta-btn">
+                    ស្វែងរកសាកលវិទ្យាល័យ
+                    <i class="bi bi-arrow-right ms-2"></i>
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <main class="container my-5">
+
+    <!-- Page Title -->
+    <div class="text-center mb-5 ">
+        <h1 class="fw-bold text-primary"> សេចក្តីណែនាំអំពីគម្រោង (About Us)</h1>
+        <p class="text-muted fs-5 text-center"> ជំហានបន្ទាប់ (Next Step)</p>
+        <div class="mx-auto bg-primary rounded" style="width: 80px; height: 4px;"></div>
+    </div>
+
+    <!-- 1. Project Introduction -->
+    <section class="mb-5 p-4 bg-light rounded-4 shadow-sm border-start border-primary border-4">
+        <h2 class="h3 fw-bold text-dark mb-3">
+            <i class="bi bi-book text-primary me-2"></i> ១. សេចក្តីណែនាំអំពីគម្រោង (Project Introduction)
+        </h2>
+        <blockquote class="blockquote fs-5 text-secondary fst-italic mb-3">
+            «តើអ្នកគួរធ្វើអ្វីបន្តទៀត បន្ទាប់ពីបញ្ចប់ការសិក្សាថ្នាក់វិទ្យាល័យ?»
+        </blockquote>
+        <p class="text-dark lh-lg" style="text-align: justify;">
+            <strong>Next Step (ជំហានបន្ទាប់)</strong> គឺជាគេហទំព័រដែលបង្កើតឡើងក្នុងគោលបំណងជួយតម្រង់ទិស
+            និងសម្រួលដល់ការស្វែងរកព័ត៌មានអប់រំសម្រាប់សិស្សានុសិស្សវិទ្យាល័យ និងយុវជនកម្ពុជា។ យើងមើលឃើញថា
+            សិស្សជាច្រើនជួបប្រទះការលំបាកក្នុងការជ្រើសរើសជំនាញសិក្សា មិនទាន់ស្គាល់ច្បាស់ពីចំណង់ចំណូលចិត្ត
+            ឬខ្វះខាតប្រភពព័ត៌មានជឿជាក់បានអំពីសាកលវិទ្យាល័យ និងអាហារូបករណ៍។
+        </p>
+        <p class="text-dark lh-lg mb-0" style="text-align: justify;">
+            ដូច្នេះ Next Step ត្រូវ​បាន​បង្កើត​ឡើង​ដើម្បីប្រមូលផ្តុំព័ត៌មានសំខាន់ៗជុំវិញជំនាញសិក្សា, សាកលវិទ្យាល័យ
+            (រដ្ឋ និងឯកជន), ព្រមទាំងឱកាសអាហារូបករណ៍ថ្មីៗ នៅកន្លែងតែមួយ
+            ដើម្បីជួយឲ្យសិស្សានុសិស្សធ្វើការសម្រេចចិត្តប្រកបដោយទំនុកចិត្ត និងកាត់បន្ថយហានិភ័យនៃការជ្រើសរើសជំនាញខុស។
+        </p>
+    </section>
+
+    <!-- 2. Vision & Mission -->
+    <section class="row g-4 mb-5">
+        <!-- Vision -->
+        <div class="col-md-6">
+            <div
+                class="card h-100 border-0 shadow-sm rounded-4 p-4 bg-white border-top border-primary border-4 text-dark">
+                <div class="card-body">
+                    <div class="mb-3 fs-1 text-primary">
+                        <i class="bi bi-eye"></i>
+                    </div>
+                    <h3 class="h4 fw-bold mb-3">ចក្ខុវិស័យ (Vision)</h3>
+                    <p class="card-text lh-lg mb-0">
+                        ក្លាយជាគេហទំព័រតម្រង់ទិសការសិក្សា និងការងារឈានមុខគេនៅកម្ពុជា
+                        ដែលជួយឲ្យយុវជនគ្រប់រូបអាចស្វែងរកផ្លូវដើរដ៏ត្រឹមត្រូវសម្រាប់អនាគតរបស់ពួកគេ
+                        ដោយផ្អែកលើព័ត៌មានច្បាស់លាស់ និងសុក្រឹត។
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mission -->
+        <div class="col-md-6">
+            <div class="card h-100 border-0 shadow-sm rounded-4 p-4 bg-white border-top border-primary border-4">
+                <div class="card-body">
+                    <div class="mb-3 fs-1 text-primary">
+                        <i class="bi bi-bullseye"></i>
+                    </div>
+                    <h3 class="h4 fw-bold text-dark mb-3">បេសកកម្ម (Mission)</h3>
+                    <ul class="list-unstyled text-secondary lh-lg mb-0">
+                        <li class="mb-2"><i class="bi bi-check-circle-fill text-primary me-2"></i>
+                            ផ្ដល់ព័ត៌មានគ្រប់ជ្រុងជ្រោយអំពីសាកលវិទ្យាល័យ និងជំនាញសិក្សានានានៅកម្ពុជា។</li>
+                        <li class="mb-2"><i class="bi bi-check-circle-fill text-primary me-2"></i>
+                            ធ្វើបច្ចុប្បន្នភាពឱកាសអាហារូបករណ៍ថ្មីៗជាប្រចាំ ដើម្បីជួយសម្រួលបន្ទុកការសិក្សារបស់សិស្ស។
+                        </li>
+                        <li><i class="bi bi-check-circle-fill text-primary me-2"></i>
+                            ជួយសិស្សានុសិស្សឲ្យស្គាល់ពីខ្លួនឯង និងរៀបចំផែនការសិក្សាទៅមុខបានយ៉ាងមានប្រសិទ្ធភាព។</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Team Members -->
+    <section class="mb-5">
+        <div class="text-center mb-4">
+            <h2 class="fw-bold text-dark">
+                <i class="bi bi-people-fill text-primary me-2"></i> ៣. សមាជិកក្រុម (Our Team)
+            </h2>
+            <p class="text-muted text-center"> ជំហានបន្ទាប់ (Next Step)</p>
+        </div>
+
+        <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4 justify-content-center">
+ 
+
+            <!-- Team Member 4 -->
+            <div class="col">
+                <div class="card h-100 border-0 shadow-sm rounded-4 text-center team-card">
+                    <div class="card-body">
+                        <div class="m-auto mt-4 overflow-hidden"
+                            style="width: 120px; height: 120px;">
+
+                          <img src="../asset/css/photo/nh.JPG" alt="" class="team-img mb-2">
+
+                        </div>
+
+                        <h3 class="h5 fw-bold text-dark mb-1">លឹម មករា</h3>
+
+                        <span class="badge btn-primary mb-3 px-3 py-2 rounded-pill">
+                            សមាជិកក្រុម (leader)
+                        </span>
+                    </div>
+                </div>
+            </div>
+                 <!-- Team Member 4 -->
+            <div class="col">
+                <div class="card h-100 border-0 shadow-sm rounded-4 text-center team-card">
+                    <div class="card-body">
+                        <div class="m-auto mt-4 overflow-hidden"
+                            style="width: 120px; height: 120px;">
+
+                          <img src="../asset/css/photo/ariya.JPG" alt="" class="team-img mb-2">
+
+                        </div>
+
+                        <h3 class="h5 fw-bold text-dark mb-1">យយ៉ អារីយ៉ា</h3>
+
+                        <span class="badge bg-secondary mb-3 px-3 py-2 rounded-pill">
+                            សមាជិកក្រុម
+                        </span>
+                    </div>
+                </div>
+            </div>
+                 <!-- Team Member 4 -->
+            <div class="col">
+                <div class="card h-100 border-0 shadow-sm rounded-4 text-center team-card">
+                    <div class="card-body">
+                        <div class="m-auto mt-4 overflow-hidden"
+                            style="width: 120px; height: 120px;">
+
+                          <img src="../asset/css/photo/soung.jpg" alt="" class="team-img mb-2">
+
+                        </div>
+
+                        <h3 class="h5 fw-bold text-dark mb-1">ម៉េង អ៊ួយសួង</h3>
+
+                        <span class="badge bg-secondary mb-3 px-3 py-2 rounded-pill">
+                            សមាជិកក្រុម
+                        </span>
+                    </div>
+                </div>
+            </div>
+                 <!-- Team Member 4 -->
+            <div class="col">
+                <div class="card h-100 border-0 shadow-sm rounded-4 text-center team-card">
+                    <div class="card-body">
+                        <div class="m-auto mt-4 overflow-hidden"
+                            style="width: 120px; height: 120px;">
+
+                          <img src="../asset/css/photo/rany.JPG" alt="" class="team-img mb-2">
+
+                        </div>
+
+                        <h3 class="h5 fw-bold text-dark mb-1">ញ៉ឹប រ៉ានី</h3>
+
+                        <span class="badge bg-secondary mb-3 px-3 py-2 rounded-pill">
+                            សមាជិកក្រុម 
+                        </span>
+                    </div>
+                </div>
+            </div>
+                 <!-- Team Member 4 -->
+            <div class="col">
+                <div class="card h-100 border-0 shadow-sm rounded-4 text-center team-card">
+                    <div class="card-body">
+                        <div class="m-auto mt-4 overflow-hidden"
+                            style="width: 120px; height: 120px;">
+
+                          <img src="../asset/css/photo/vey.jpg" alt="" class="team-img mb-2">
+
+                        </div>
+
+                        <h3 class="h5 fw-bold text-dark mb-1">លឹម យិបវៃ</h3>
+
+                        <span class="badge bg-secondary mb-3 px-3 py-2 rounded-pill">
+                            សមាជិកក្រុម 
+                        </span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+</main>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+        <div class="container">
+
+            <div class="row g-5">
+
+                <!-- Logo & Description -->
+
+                <div class="col-12 col-md-6 col-lg-4">
+
+                    <a href="index.html">
+
+                        <img src="../asset/css/photo/logo.png"
+                            alt="Next Step Logo"
+                            width="90"
+                            height="65"
+                            style="object-fit: contain;">
+
+                    </a>
+
+                    <p class="footer-description mt-3">
+                        Next Step គឺជា Website ដែលត្រូវបានបង្កើតឡើង
+                        ដើម្បីជួយសិស្សវិទ្យាល័យនៅកម្ពុជាស្វែងយល់អំពីឱកាសសិក្សាបន្ត
+                        បន្ទាប់ពីបញ្ចប់ការសិក្សាថ្នាក់ទី១២។
+                        Website នេះផ្ដល់ព័ត៌មានអំពីសាកលវិទ្យាល័យ
+                        កម្មវិធីសិក្សា អាហារូបករណ៍ និងជំនាញមានប្រយោជន៍
+                        ដើម្បីជួយសិស្សធ្វើការសម្រេចចិត្តបានកាន់តែល្អ។
+                    </p>
+
+                </div>
+
+
+                <!-- Website Links -->
+
+                <div class="col-6 col-md-3 col-lg-3">
+
+                    <h5 class="footer-title">
+                        គេហទំព័រផ្សេងៗ
+                    </h5>
+
+                    <a href="index.html" class="footer-link">
                         ទំព័រដើម
                     </a>
 
-                    <a href="page/auth/login.html" class="d-block text-decoration-none  mb-2">
+                    <a href="page/university.html" class="footer-link">
                         សាកលវិទ្យាល័យ
                     </a>
 
-                    <a href="page/auth/login.html" class="d-block text-decoration-none  mb-2">
+                    <a href="page/skill.html" class="footer-link">
                         ជំនាញ
                     </a>
 
-                    <a href="page/auth/login.html" class="d-block text-decoration-none  mb-2">
+                    <a href="page/scholarship.html" class="footer-link">
                         អាហារូបករណ៍
                     </a>
 
-                    <a href="page/about-us.html" class="d-block text-decoration-none ">
+                    <a href="page/about-us.html" class="footer-link">
                         អំពីយើង
                     </a>
 
                 </div>
 
 
+                <!-- Contact -->
 
-                <!-- Get in touch -->
+                <div class="col-6 col-md-3 col-lg-3">
 
-                <div class="col-auto">
-
-                    <h3>
+                    <h5 class="footer-title">
                         ទំនាក់ទំនង
-                    </h3>
+                    </h5>
 
-                    <p class="d-block text-decoration-none  mb-2">
+                    <p class="footer-contact">
+                        <i class="bi bi-geo-alt me-2"></i>
                         54 St 606, Phnom Penh
                     </p>
 
-
-
-                    <p class="d-block text-decoration-none  mb-3">
-                        Phone: (855) 096 2694005
+                    <p class="footer-contact">
+                        <i class="bi bi-telephone me-2"></i>
+                        (855) 096 2694005
                     </p>
-                    <p class="d-block text-decoration-none  mb-3">
-                        Gmail:nextstep5@gmail.com
+
+                    <p class="footer-contact">
+                        <i class="bi bi-envelope me-2"></i>
+                        nextstep5@gmail.com
                     </p>
-                    <div class="social-icons d-flex justify-content-between align-items-center">
-                        <i class="bi bi-facebook fs-3 mx-3 text-secondary"></i>
-                        <i class="bi bi-chat fs-3 mx-3 text-secondary"></i>
-                        <i class="bi bi-envelope-slash fs-3 mx-3 text-secondary"></i>
+
+                    <div class="social-icons">
+
+                        <a href="#" aria-label="Facebook">
+                            <i class="bi bi-facebook"></i>
+                        </a>
+
+                        <a href="#" aria-label="Chat">
+                            <i class="bi bi-chat"></i>
+                        </a>
+
+                        <a href="mailto:nextstep5@gmail.com"
+                            aria-label="Email">
+                            <i class="bi bi-envelope"></i>
+                        </a>
+
                     </div>
 
                 </div>
 
             </div>
 
-        </div>
 
-        <!-- Copyright -->
+            <!-- Copyright -->
 
-        <div class="container ">
+            <div class="copyright">
 
-            <div class="d-lg-flex align-items-center py-4 justify-content-center">
+                <div class="d-flex flex-column flex-md-row
+                    justify-content-between align-items-center gap-2">
 
-                <a class=" mb-0 text-secondary">
+                    <p class="mb-0">
+                        © 2026 Next Step. All Rights Reserved.
+                    </p>
 
-                    2026 12 22
-
-                </a>
-
-                <div class="d-flex">
-
-                    <a href="#" class="text-decoration-none  ps-lg-4 text-secondary">
-                        Ant Tranning
-                    </a>
-
-                    <a href="#" class="text-decoration-none  px-4 text-secondary">
-                        Student html css boostrap5
-                    </a>
-
-                    <a href="#" class="text-decoration-none text-secondary ">
-                        G5
-                    </a>
+                    <p class="mb-0">
+                        ANT Training | Student HTML CSS Bootstrap 5 | G5
+                    </p>
 
                 </div>
 
@@ -260,73 +1112,39 @@
 
         </div>
 
-    </section>
+    </footer>
 
-</footer>
 
     <!-- ================= JAVASCRIPT ================= -->
 
     <!-- Swiper JS -->
     <script src="https://cdn.jsdelivr.net/npm/swiper@14.0.1/swiper-bundle.min.js"></script>
 
-    <!-- Initialize Swiper -->
-    <script>
-
-        var swiper = new Swiper('.mySwiper', {
-
-            spaceBetween: 30,
-
-            centeredSlides: true,
-
-            autoplay: {
-
-                delay: 2500,
-
-                disableOnInteraction: false
-
-            },
-
-            pagination: {
-
-                el: '.swiper-pagination',
-
-                clickable: true
-
-            },
-
-            navigation: {
-
-                nextEl: '.swiper-button-next',
-
-                prevEl: '.swiper-button-prev'
-
-            }
-
-        });
-
-    </script>
-
+    <!-- Auth JS -->
     <script src="asset/js/auth.js"></script>
 
-    <!-- JavaScript -->
+    <!-- Components -->
     <script src="asset/bootstrap/js/components.js"></script>
 
-
     <!-- Bootstrap JS -->
-    <!-- ONLY ONE Bootstrap JS -->
     <script src="asset/bootstrap/js/bootstrap.bundle.min.js"></script>
 
-    <!-- js for duretion -->
-
+    <!-- AOS JS -->
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
     <script>
         AOS.init({
-
+            duration: 800,
+            once: true,
+            offset: 80
         });
     </script>
 
+    <!-- Load Components -->
     <script src="../asset/bootstrap/js/load-components.js"></script>
-    <script type="module" src="asset/bootstrap/js/auth.js"></script>
-</body>
 
+    <!-- Module Auth -->
+    <script type="module" src="asset/bootstrap/js/auth.js"></script>
+
+</body>
 </html>
