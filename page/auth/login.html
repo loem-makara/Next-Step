@@ -38,8 +38,7 @@
 
     .logo-position {
         position: absolute;
-        top: 10px;
-        left: 20px;
+        top: 50px;
         width: 100px;
         height: 50px;
         object-fit: cover;
@@ -47,8 +46,17 @@
 
     .logo-position-login {
         position: absolute;
-        top: 20px;
-        right: 20px;
+        top: 70px;
+        /* right: 20px; */
+        width: 100px;
+        height: 50px;
+        object-fit: cover;
+    }
+
+     .logo-position-password {
+        position: absolute;
+       top: 50px;
+       left: 160px;
         width: 100px;
         height: 50px;
         object-fit: cover;
@@ -191,7 +199,7 @@
                     ចុះឈ្មោះ
                 </button>
 
-                <p class="text-center">
+                <!-- <p class="text-center">
                     ឬចុះឈ្មោះតាមរយៈគណនីបណ្ដាញសង្គម
                 </p>
 
@@ -209,7 +217,7 @@
                         <i class="fa-brands fa-github"></i>
                     </a>
 
-                </div>
+                </div> -->
 
             </form>
 
@@ -223,7 +231,7 @@
             <form id="forgotForm">
 
                 <img src="../../asset/css/photo/logo.png"
-                    alt="Logo" class="logo-position">
+                    alt="Logo" class="logo-position-password">
 
                 <!-- STEP 1: EMAIL -->
 
@@ -262,8 +270,8 @@
                 <!-- STEP 2: OTP -->
 
                 <div id="stepOTP" class="step-content" style="display:none;">
-
-                    <h1 class="text-primary">
+                    
+                    <h1 class="text-primary mt-5">
                         ផ្ទៀងផ្ទាត់ OTP
                     </h1>
 
@@ -305,7 +313,7 @@
 
                 <div id="stepPassword" class="step-content" style="display:none;">
 
-                    <h1 class="text-primary">
+                    <h1 class="text-primary mt-5">
                         កំណត់ពាក្យសម្ងាត់ថ្មី
                     </h1>
 

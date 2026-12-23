@@ -30,10 +30,10 @@ body {
 }
 
 html,
-body {
+/* body {
     max-width: 100%;
     overflow-x: hidden;
-}
+} */
 
 header {
     position: sticky;
@@ -167,7 +167,7 @@ section {
     white-space: nowrap;
 }
 
-.navbar .dropdown-menu {
+.navbar .dropdown-header {
     border: none;
     box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
 }
@@ -207,7 +207,7 @@ section {
         white-space: normal;
     }
 
-    .navbar .dropdown-menu {
+    .navbar .dropdown-header {
         width: 100%;
     }
 
