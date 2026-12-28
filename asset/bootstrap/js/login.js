@@ -9,136 +9,117 @@ const registerBtn = document.querySelector('.register-btn');
 const loginBtn = document.querySelector('.login-btn');
 
 const registerForm = document.getElementById('registerForm');
+const registerName = document.getElementById('registerName');
+const registerEmail = document.getElementById('registerEmail');
+const registerPassword = document.getElementById('registerPassword');
+
 const loginForm = document.getElementById('loginForm');
-
-
-// =====================================
-// 2. TOGGLE REGISTER FORM
-// =====================================
-
-registerBtn.addEventListener('click', function() {
-
-    container.classList.add('active');
-
-});
-
+const loginEmail = document.getElementById('loginEmail');
+const loginPassword = document.getElementById('loginPassword');
 
 // =====================================
-// 3. TOGGLE LOGIN FORM
+// 2. SHOW REGISTER FIRST
 // =====================================
 
-loginBtn.addEventListener('click', function() {
+container.classList.remove('active');
 
+let users = JSON.parse(localStorage.getItem('users')) || [];
+
+// =====================================
+// 3. SWITCH FORM
+// =====================================
+
+registerBtn.addEventListener('click', function () {
     container.classList.remove('active');
-
 });
 
+loginBtn.addEventListener('click', function () {
+    container.classList.add('active');
+});
 
 // =====================================
-// 4. REGISTER FORM
+// 4. REGISTER
 // =====================================
 
-registerForm.addEventListener('submit', function(e) {
+registerForm.addEventListener('submit', function (e) {
 
     e.preventDefault();
 
-    // Get Register Values
-    const name = document.getElementById('registerName').value.trim();
-    const email = document.getElementById('registerEmail').value.trim();
-    const password = document.getElementById('registerPassword').value;
+    const name = registerName.value.trim();
+    const email = registerEmail.value.trim().toLowerCase();
+    const password = registerPassword.value;
 
-    // Get Saved Users
-    const users = JSON.parse(localStorage.getItem('users')) || [];
-
-    // Check Email Already Exists
-    const emailExists = users.some(user => user.email === email);
-
-    if (emailExists) {
-
-        alert('អ៊ីមែលនេះមានគណនីរួចហើយ!');
+    if (!name || !email || !password) {
+        alert('Please fill in all fields!');
         return;
-
     }
 
-    // Create New User
+    users = JSON.parse(localStorage.getItem('users')) || [];
+
+    const existingUser = users.find(user => user.email === email);
+
+    if (existingUser) {
+        alert('This email is already registered!');
+        return;
+    }
+
     const newUser = {
         name: name,
         email: email,
         password: password
     };
 
-    // Save User
     users.push(newUser);
 
     localStorage.setItem('users', JSON.stringify(users));
 
-    alert('ចុះឈ្មោះបានជោគជ័យ! សូមចូលគណនី។');
+    alert('Registration successful! Please Login.');
 
-    // Reset Register Form
+    // Fill Login Email
+    loginEmail.value = email;
+    loginPassword.value = '';
+
+    // Clear Register Form
     registerForm.reset();
 
-    // Auto Fill Login Email
-    document.getElementById('loginEmail').value = email;
-
-    // Clear Login Password
-    document.getElementById('loginPassword').value = '';
-
-    // GO BACK TO LOGIN FORM
-    container.classList.remove('active');
+    // ប្ដូរទៅ Login Form
+    container.classList.add('active');
 
 });
 
-
 // =====================================
-// 5. LOGIN FORM
+// 5. LOGIN
 // =====================================
 
-loginForm.addEventListener('submit', function(e) {
+loginForm.addEventListener('submit', function (e) {
 
     e.preventDefault();
 
-    // Get Login Values
-    const email = document.getElementById('loginEmail').value.trim();
-    const password = document.getElementById('loginPassword').value;
+    const email = loginEmail.value.trim().toLowerCase();
+    const password = loginPassword.value;
 
-    // Get Saved Users
-    const users = JSON.parse(localStorage.getItem('users')) || [];
+    users = JSON.parse(localStorage.getItem('users')) || [];
 
-    // Check User
     const currentUser = users.find(user =>
         user.email === email && user.password === password
     );
 
     if (currentUser) {
 
-        alert('សូមស្វាគមន៍ ' + currentUser.name + '!');
+        localStorage.setItem('currentUser', JSON.stringify({
+            name: currentUser.name,
+            email: currentUser.email
+        }));
 
-        // Go To Home Page
+        alert('Login successful! Welcome ' + currentUser.name);
+
+        // Go to Home Page
         window.location.href = '../home-page.html';
 
     } else {
 
-        alert('អ៊ីមែល ឬពាក្យសម្ងាត់មិនត្រឹមត្រូវ!');
+        alert('Email or Password is incorrect!');
 
     }
 
 });
-
-
-// =====================================
-// 6. FORGOT PASSWORD BACK TO LOGIN
-// =====================================
-
-const backLoginBtn = document.querySelector('.back-login-btn');
-
-if (backLoginBtn) {
-
-    backLoginBtn.addEventListener('click', function(e) {
-
-        e.preventDefault();
-
-        container.classList.remove('active');
-
-    });
-
-}
