@@ -12,8 +12,7 @@
     <link rel="stylesheet" href="../../asset/css/style.css">
 
     <!-- Google Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
-        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
 
     <link href="https://fonts.googleapis.com/css2?family=Kantumruy+Pro:wght@100;200;300;400;500;600;700&display=swap"
         rel="stylesheet">
@@ -26,92 +25,139 @@
     <link rel="stylesheet"
         href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
 
-    <!-- Swiper CSS -->
-    <link rel="stylesheet" href="asset/css/swiper.css">
-    <link rel="stylesheet" href="asset/css/theme.min.css">
-
-    <!-- AOS CSS -->
-    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
-
-    <style>
-        body {
-            font-family: 'Kantumruy Pro', 'Noto Sans Khmer', 'Poppins', sans-serif;
-        }
-
-        h1, h2, h3, h4, h5, h6, p, a, button, input {
-            font-family: 'Kantumruy Pro', 'Noto Sans Khmer', 'Poppins', sans-serif;
-        }
-
-        .logo-position {
-            position: absolute;
-            top: 10px;
-            left: 20px;
-            width: 100px;
-            height: 30px;
-            object-fit: cover;
-        }
-
-        .logo-position-login {
-            position: absolute;
-            top: 20px;
-            right: 20px;
-            width: 100px;
-            height: 50px;
-            object-fit: cover;
-        }
-        .form-box.login {
-    right: 0;
-}
-
-.form-box.register {
-    right: -50%;
-}
-.login-container.active .form-box.login {
-    right: 50%;
-}
-
-.login-container.active .form-box.register {
-    right: 0;
-}
-    </style>
-
 </head>
+
+<style>
+
+    body {
+        font-family: 'Kantumruy Pro', 'Poppins', sans-serif;
+    }
+     a,h1,h2,h3,h4,h5,h6,p{
+        font-family: 'Kantumruy Pro', 'Poppins', sans-serif;
+    }
+
+    .logo-position {
+        position: absolute;
+        top: 50px;
+        width: 100px;
+        height: 50px;
+        object-fit: cover;
+    }
+
+    .logo-position-login {
+        position: absolute;
+        top: 70px;
+        /* right: 20px; */
+        width: 100px;
+        height: 50px;
+        object-fit: cover;
+    }
+
+     .logo-position-password {
+        position: absolute;
+       top: 50px;
+       left: 160px;
+        width: 100px;
+        height: 50px;
+        object-fit: cover;
+    }
+
+    /* Forgot Password Input */
+
+    .forgot-password .input-box {
+        border: 1px solid #7e8288;
+        border-radius: 8px;
+        background: white;
+    }
+
+    .forgot-password .input-box input {
+        color: #333;
+    }
+
+    .forgot-password .input-box input::placeholder {
+        color: #999;
+    }
+
+    .forgot-password .input-box i {
+        color: #0d6efd;
+    }
+
+    /* Reset Button */
+
+    .btn-forgetpassword {
+        width: 100%;
+        background-color: #3f87f2ed;
+        color: white;
+        border: none;
+        border-radius: 8px;
+        padding: 12px;
+        text-align: center;
+        margin-top: 20px;
+        font-weight: 600;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    .btn-forgetpassword:hover {
+        background-color: #084298;
+    }
+
+    .back-login-btn {
+        color: black;
+        text-decoration: none;
+    }
+
+    .back-login-btn:hover {
+        color: #0d6efd;
+    }
+
+    /* Step Animation */
+
+    @keyframes fadeStep {
+        from {
+            opacity: 0;
+            transform: translateY(10px);
+        }
+
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    .forgot-password .step-content {
+        animation: fadeStep 0.4s ease;
+    }
+
+</style>
 
 <body>
 
     <div class="login-container">
 
-        <!-- Login Form -->
-        <div class="form-box login">
+        <!-- LOGIN FORM -->
+
+        <!-- <div class="form-box login">
 
             <img src="../../asset/css/photo/logo.png"
-                alt="Logo"
-                class="logo-position-login">
+                alt="Logo" class="logo-position-login">
 
-            <form id="loginForm" action="../home-page.html">
+            <form action="../home-page.html">
 
                 <h1>ចូលគណនី</h1>
 
                 <div class="input-box">
-                    <input type="email"
-                        id="loginEmail"
-                        placeholder="បញ្ចូលអ៊ីមែល"
-                        required>
-
+                    <input type="email" placeholder="បញ្ចូលអ៊ីមែល" required>
                     <i class="fa-solid fa-envelope"></i>
                 </div>
 
                 <div class="input-box">
-                    <input type="password"
-                        id="loginPassword"
-                        placeholder="បញ្ចូលពាក្យសម្ងាត់"
-                        required>
-
+                    <input type="password" placeholder="បញ្ចូលពាក្យសម្ងាត់" required>
                     <i class="fa-solid fa-lock"></i>
                 </div>
 
                 <div class="forgot-link">
-                    <a href="#">ភ្លេចពាក្យសំងាត់?</a>
+                    <a href="#">ភ្លេចពាក្យសម្ងាត់?</a>
                 </div>
 
                 <button type="submit" class="btn">
@@ -120,99 +166,250 @@
 
             </form>
 
-        </div>
+        </div> -->
 
 
-        <!-- Register Form -->
-        <div class="form-box register">
+        <!-- REGISTER FORM -->
+
+        <div class="form-box login">
 
             <img src="../../asset/css/photo/logo.png"
-                alt="Logo"
-                class="logo-position">
+                alt="Logo" class="logo-position">
 
-            <form id="registerForm">
+            <form action="#">
 
                 <h1>បង្កើតគណនីថ្មី</h1>
 
                 <div class="input-box">
-                    <input type="text"
-                        id="registerName"
-                        placeholder="ឈ្មោះអ្នកប្រើប្រាស់"
-                        required>
-
+                    <input type="text" placeholder="ឈ្មោះអ្នកប្រើប្រាស់" required>
                     <i class="fa-solid fa-user"></i>
                 </div>
 
                 <div class="input-box">
-                    <input type="email"
-                        id="registerEmail"
-                        placeholder="បញ្ចូលអ៊ីមែល"
-                        required>
-
+                    <input type="email" placeholder="បញ្ចូលអ៊ីមែល" required>
                     <i class="fa-solid fa-envelope"></i>
                 </div>
 
                 <div class="input-box">
-                    <input type="password"
-                        id="registerPassword"
-                        placeholder="បញ្ចូលពាក្យសម្ងាត់"
-                        minlength="6"
-                        required>
-
+                    <input type="password" placeholder="បញ្ចូលពាក្យសម្ងាត់" required>
                     <i class="fa-solid fa-lock"></i>
                 </div>
 
                 <button type="submit" class="btn">
-                    ចុះឈ្មោះ
+                    <a href="login.html" class="text-light">ចុះឈ្មោះ</a>
                 </button>
+
+                <!-- <p class="text-center">
+                    ឬចុះឈ្មោះតាមរយៈគណនីបណ្ដាញសង្គម
+                </p>
+
+                <div class="social-icons">
+
+                    <a href="#" aria-label="Google">
+                        <i class="fa-brands fa-google"></i>
+                    </a>
+
+                    <a href="#" aria-label="Facebook">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+
+                    <a href="#" aria-label="GitHub">
+                        <i class="fa-brands fa-github"></i>
+                    </a>
+
+                </div> -->
 
             </form>
 
         </div>
 
 
-        <!-- Forgot Password Form -->
+        <!-- FORGOT PASSWORD -->
+
         <div class="form-box forgot-password">
 
             <form id="forgotForm">
 
-                <h1>ភ្លេចពាក្យសម្ងាត់មែនទេ?</h1>
+                <img src="../../asset/css/photo/logo.png"
+                    alt="Logo" class="logo-position-password">
 
-                <p class="text-center">
-                    សូមបញ្ចូលអ៊ីមែលរបស់អ្នក ដើម្បីកំណត់ពាក្យសម្ងាត់ឡើងវិញ។
-                </p>
+                <!-- STEP 1: EMAIL -->
 
-                <div class="input-box">
-                    <input type="email"
-                        id="resetEmail"
-                        placeholder="បញ្ចូលអ៊ីមែលរបស់អ្នក"
-                        required>
+                <div id="stepEmail" class="step-content">
 
-                    <i class="fa-solid fa-envelope"></i>
+                    <h1 class="text-primary">
+                        ភ្លេចពាក្យសម្ងាត់មែនទេ?
+                    </h1>
+
+                    <p class="text-center text-secondary">
+                        សូមបញ្ចូលអ៊ីមែលរបស់អ្នក ដើម្បីទទួលលេខកូដ OTP។
+                    </p>
+
+                    <div class="input-box">
+
+                        <input type="email"
+                            id="resetEmail"
+                            placeholder="បញ្ចូលអ៊ីមែល"
+                            required>
+
+                        <i class="fa-solid fa-envelope"></i>
+
+                    </div>
+
+                    <button type="button"
+                        class="btn-forgetpassword"
+                        id="sendOtpBtn">
+
+                        ផ្ញើលេខកូដ OTP
+
+                    </button>
+
                 </div>
 
-                <button type="submit" class="btn">
-                    កំណត់ពាក្យសម្ងាត់ឡើងវិញ
-                </button>
 
-                <div class="forgot-link">
+                <!-- STEP 2: OTP -->
+
+                <div id="stepOTP" class="step-content" style="display:none;">
+                    
+                    <h1 class="text-primary mt-5">
+                        ផ្ទៀងផ្ទាត់ OTP
+                    </h1>
+
+                    <p class="text-center text-secondary">
+                        សូមបញ្ចូលលេខកូដ OTP ចំនួន 6 ខ្ទង់។
+                    </p>
+
+                    <div class="input-box">
+
+                        <input type="text"
+                            id="otpInput"
+                            placeholder="បញ្ចូលលេខកូដ OTP"
+                            maxlength="6"
+                            inputmode="numeric"
+                            autocomplete="one-time-code">
+
+                        <i class="fa-solid fa-key"></i>
+
+                    </div>
+
+                    <button type="button"
+                        class="btn-forgetpassword"
+                        id="verifyOtpBtn">
+
+                        ផ្ទៀងផ្ទាត់ OTP
+
+                    </button>
+
+                    <p class="text-center mt-3">
+                        <a href="#" id="resendOtp">
+                            ផ្ញើ OTP ម្ដងទៀត
+                        </a>
+                    </p>
+
+                </div>
+
+
+                <!-- STEP 3: NEW PASSWORD -->
+
+                <div id="stepPassword" class="step-content" style="display:none;">
+
+                    <h1 class="text-primary mt-5">
+                        កំណត់ពាក្យសម្ងាត់ថ្មី
+                    </h1>
+
+                    <p class="text-center text-secondary">
+                        សូមបញ្ចូលពាក្យសម្ងាត់ថ្មីរបស់អ្នក។
+                    </p>
+
+                    <div class="input-box">
+
+                        <input type="password"
+                            id="newPassword"
+                            placeholder="បញ្ចូលពាក្យសម្ងាត់ថ្មី">
+
+                        <i class="fa-solid fa-lock"></i>
+
+                    </div>
+
+                    <div class="input-box">
+
+                        <input type="password"
+                            id="confirmPassword"
+                            placeholder="បញ្ជាក់ពាក្យសម្ងាត់ថ្មី">
+
+                        <i class="fa-solid fa-lock"></i>
+
+                    </div>
+
+                    <button type="button"
+                        class="btn-forgetpassword"
+                        id="savePasswordBtn">
+
+                        រក្សាទុកពាក្យសម្ងាត់ថ្មី
+
+                    </button>
+
+                </div>
+
+
+                <!-- STEP 4: SUCCESS -->
+
+                <div id="stepSuccess" class="step-content" style="display:none;">
+
+                    <div class="text-center">
+
+                        <i class="fa-solid fa-circle-check text-success"
+                            style="font-size:65px;"></i>
+
+                        <h1 class="text-success mt-3">
+                            ជោគជ័យ!
+                        </h1>
+
+                        <p class="text-secondary">
+                            អ្នកបានកំណត់ពាក្យសម្ងាត់ថ្មីរួចរាល់ហើយ។
+                        </p>
+
+                        <button type="button"
+                            class="btn-forgetpassword"
+                            id="finishBtn">
+
+                            ត្រឡប់ទៅ Login
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <!-- MESSAGE -->
+
+                <p id="resetMessage" class="text-center mt-3"></p>
+
+
+                <!-- BACK TO LOGIN -->
+
+                <div class="forgot-link" id="backLoginArea">
+
                     <a href="#" class="back-login-btn">
-                        <i class="fa-solid fa-arrow-left mt-4"></i>
-                        ត្រឡប់ទៅទំព័រចូលគណនី
-                    </a>
-                </div>
 
-                <p id="resetMessage" class="text-center"></p>
+                        <i class="fa-solid fa-arrow-left mt-4"></i>
+
+                        ត្រឡប់ទៅទំព័រចូលគណនី
+
+                    </a>
+
+                </div>
 
             </form>
 
         </div>
 
 
-        <!-- Toggle Box -->
+        <!-- TOGGLE BOX -->
+
         <div class="toggle-box">
 
-            <!-- Left Panel -->
             <div class="toggle-panel toggle-left">
 
                 <h1>សួស្តី! សូមស្វាគមន៍!</h1>
@@ -226,7 +423,6 @@
             </div>
 
 
-            <!-- Right Panel -->
             <div class="toggle-panel toggle-right">
 
                 <h1>សូមស្វាគមន៍ការត្រឡប់មកវិញ!</h1>
@@ -245,8 +441,8 @@
 
 
     <!-- JavaScript -->
-    <script src="../../asset/js/login.js"></script>
+
+    <!-- <script src="../../asset/bootstrap/js/script.js"></script> -->
 
 </body>
-
 </html>

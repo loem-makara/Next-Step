@@ -1,0 +1,443 @@
+
+/* =====================================
+   LOGIN / REGISTER - NEW CSS
+   Keep Original Layout
+===================================== */
+
+/* Main Container */
+.login-container {
+    position: relative;
+    width: 850px;
+    max-width: calc(100% - 40px);
+    height: 550px;
+    margin: 30px auto;
+    background: #fff;
+    border-radius: 30px;
+    box-shadow: 0 0 30px rgba(0, 0, 0, 0.2);
+    overflow: hidden;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Form Layout */
+.login-container .form-box {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 50%;
+    height: 100%;
+    padding: 35px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #fff;
+    color: #333;
+    z-index: 1;
+    transition: right .6s ease, top .6s ease, opacity .4s ease;
+}
+
+.login-container form {
+    width: 100%;
+}
+
+/* Form Title */
+.login-container h1 {
+    font-size: 36px;
+    margin: 0 0 15px;
+    text-align: center;
+}
+
+.login-container p {
+    font-size: 14px;
+    margin: 15px 0;
+}
+
+/* =====================================
+   DEFAULT: SHOW REGISTER FIRST
+===================================== */
+
+.login-container .form-box.register {
+    right: 50%;
+    opacity: 1;
+    visibility: visible;
+    transition-delay: .6s, 0s;
+}
+
+.login-container .form-box.login {
+    right: -50%;
+    opacity: 0;
+    visibility: hidden;
+    transition-delay: 0s, .6s;
+}
+
+/* =====================================
+   ACTIVE: SHOW LOGIN
+===================================== */
+
+.login-container.active .form-box.login {
+    right: 0;
+    opacity: 1;
+    visibility: visible;
+    transition-delay: .6s, 0s;
+}
+
+.login-container.active .form-box.register {
+    right: -50%;
+    opacity: 0;
+    visibility: hidden;
+    transition-delay: 0s, .6s;
+}
+
+/* Input */
+.login-container .input-box {
+    position: relative;
+    margin: 22px 0;
+}
+
+.login-container .input-box input {
+    width: 100%;
+    height: 50px;
+    padding: 12px 50px 12px 18px;
+    background: #eee;
+    border: none;
+    border-radius: 8px;
+    outline: none;
+    font-size: 15px;
+    color: #333;
+}
+
+.login-container .input-box i {
+    position: absolute;
+    right: 18px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 18px;
+    color: #555;
+}
+
+/* Forgot Link */
+.login-container .forgot-link {
+    margin: -8px 0 15px;
+    text-align: right;
+}
+
+.login-container .forgot-link a {
+    font-size: 13px;
+    color: #333;
+}
+
+/* Buttons */
+.login-container .btn {
+    width: 100%;
+    height: 48px;
+    background: #7494ec;
+    border: none;
+    border-radius: 8px;
+    color: #fff;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+/* Social Icons */
+.login-container .social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+}
+
+.login-container .social-icons a {
+    width: 45px;
+    height: 45px;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid #ccc;
+    border-radius: 8px;
+    font-size: 20px;
+    color: #333;
+}
+
+/* =====================================
+   TOGGLE BACKGROUND
+===================================== */
+
+.login-container .toggle-box {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 2;
+}
+
+.login-container .toggle-box::before {
+    content: '';
+    position: absolute;
+    left: 50%;
+    width: 300%;
+    height: 100%;
+    background: #7494ec;
+    border-radius: 150px;
+    transition: 1.8s ease-in-out;
+}
+
+/* Active Login */
+.login-container.active .toggle-box::before {
+    left: -250%;
+}
+
+/* Toggle Panels */
+.login-container .toggle-panel {
+    position: absolute;
+    width: 50%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+    color: #fff;
+    z-index: 3;
+    transition: .6s ease-in-out;
+    pointer-events: auto;
+}
+
+.login-container .toggle-panel h1,
+.login-container .toggle-panel p {
+    color: #fff;
+    text-align: center;
+}
+
+/* Default: Right Panel */
+.login-container .toggle-panel.toggle-right {
+    right: 0;
+}
+
+.login-container .toggle-panel.toggle-left {
+    left: -50%;
+}
+
+/* Active: Left Panel */
+.login-container.active .toggle-panel.toggle-left {
+    left: 0;
+}
+
+.login-container.active .toggle-panel.toggle-right {
+    right: -50%;
+}
+
+.login-container .toggle-panel .btn {
+    width: 160px;
+    background: transparent;
+    border: 2px solid #fff;
+    box-shadow: none;
+}
+
+/* =====================================
+   FORGOT PASSWORD
+===================================== */
+
+.login-container .form-box.forgot-password {
+    right: -50%;
+    top: 0;
+    width: 50%;
+    height: 100%;
+    background: #fff;
+    color: #333;
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    z-index: 4;
+}
+
+.login-container.show-forgot .form-box.forgot-password {
+    right: 0;
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+}
+
+.login-container.show-forgot .form-box.login,
+.login-container.show-forgot .form-box.register {
+    right: -50%;
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+}
+
+/* =====================================
+   TABLET
+===================================== */
+
+@media screen and (min-width: 651px) and (max-width: 991px) {
+    .login-container {
+        width: 94%;
+        height: 520px;
+    }
+
+    .login-container .form-box {
+        padding: 22px;
+    }
+
+    .login-container h1 {
+        font-size: 29px;
+    }
+
+    .login-container .toggle-panel {
+        padding: 15px;
+    }
+}
+
+/* =====================================
+   MOBILE
+===================================== */
+
+@media screen and (max-width: 650px) {
+
+    body:has(.login-container) {
+        display: block;
+        min-height: 100svh;
+    }
+
+    .login-container {
+        width: 100%;
+        max-width: 100%;
+        height: 100svh;
+        min-height: 650px;
+        margin: 0;
+        border-radius: 0;
+    }
+
+    .login-container .form-box {
+        width: 100%;
+        height: 70%;
+        padding: 25px;
+        right: 0;
+        overflow-y: auto;
+        align-items: flex-start;
+    }
+
+    .login-container .form-box form {
+        margin: auto 0;
+    }
+
+    /* Register First */
+    .login-container .form-box.register {
+        top: 0;
+        right: 0;
+    }
+
+    .login-container .form-box.login {
+        top: 100%;
+        right: 0;
+    }
+
+    /* Login Active */
+    .login-container.active .form-box.login {
+        top: 30%;
+        right: 0;
+    }
+
+    .login-container.active .form-box.register {
+        top: 100%;
+        right: 0;
+    }
+
+    /* Forgot Password */
+    .login-container .form-box.forgot-password {
+        width: 100%;
+        height: 70%;
+        right: 0;
+        top: 100%;
+        padding: 25px;
+    }
+
+    .login-container.show-forgot .form-box.forgot-password {
+        top: 30%;
+        right: 0;
+    }
+
+    .login-container.show-forgot .form-box.login,
+    .login-container.show-forgot .form-box.register {
+        top: 100%;
+        right: 0;
+    }
+
+    /* Toggle Background */
+    .login-container .toggle-box::before {
+        left: 0;
+        top: 70%;
+        width: 100%;
+        height: 300%;
+        border-radius: 20vw;
+    }
+
+    .login-container.active .toggle-box::before {
+        left: 0;
+        top: -270%;
+    }
+
+    /* Toggle Panels */
+    .login-container .toggle-panel {
+        width: 100%;
+        height: 30%;
+        padding: 12px;
+    }
+
+    .login-container .toggle-panel.toggle-right {
+        right: 0;
+        bottom: 0;
+    }
+
+    .login-container .toggle-panel.toggle-left {
+        left: 0;
+        top: -30%;
+    }
+
+    .login-container.active .toggle-panel.toggle-left {
+        left: 0;
+        top: 0;
+    }
+
+    .login-container.active .toggle-panel.toggle-right {
+        right: 0;
+        bottom: -30%;
+    }
+
+    .login-container .toggle-panel h1 {
+        font-size: 25px;
+    }
+
+    .login-container .toggle-panel p {
+        font-size: 13px;
+        margin: 8px 0;
+    }
+
+    .login-container .toggle-panel .btn {
+        width: 140px;
+        height: 42px;
+    }
+
+    .login-container h1 {
+        font-size: 27px;
+    }
+
+    .login-container .input-box {
+        margin: 17px 0;
+    }
+
+    .login-container .input-box input {
+        height: 46px;
+        font-size: 14px;
+    }
+}
+
+@media screen and (max-width: 400px) {
+    .login-container .form-box {
+        padding: 20px;
+    }
+
+    .login-container h1 {
+        font-size: 26px;
+    }
+}
